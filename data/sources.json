@@ -1,0 +1,2473 @@
+[
+  {
+    "id": "oa:improving-language-understanding-with-unsupervised-learning/",
+    "title": "improving-language-understanding-with-unsupervised-learning / ",
+    "url": "https://openai.com/index/improving-language-understanding-with-unsupervised-learning/",
+    "kind": "Official Announcement",
+    "code": "S001"
+  },
+  {
+    "id": "oa:better-language-models/",
+    "title": "better-language-models / ",
+    "url": "https://openai.com/index/better-language-models/",
+    "kind": "Official Announcement",
+    "code": "S002"
+  },
+  {
+    "id": "ar:2005.14165",
+    "title": "2005.14165",
+    "url": "https://arxiv.org/abs/2005.14165",
+    "kind": "Technical Report",
+    "code": "S003"
+  },
+  {
+    "id": "oa:instruction-following/",
+    "title": "instruction-following / ",
+    "url": "https://openai.com/index/instruction-following/",
+    "kind": "Official Announcement",
+    "code": "S004"
+  },
+  {
+    "id": "ar:2203.02155",
+    "title": "2203.02155",
+    "url": "https://arxiv.org/abs/2203.02155",
+    "kind": "Technical Report",
+    "code": "S005"
+  },
+  {
+    "id": "ar:2204.02311",
+    "title": "2204.02311",
+    "url": "https://arxiv.org/abs/2204.02311",
+    "kind": "Technical Report",
+    "code": "S006"
+  },
+  {
+    "id": "gh:THUDM/GLM-130B",
+    "title": "THUDM / GLM-130B",
+    "url": "https://github.com/THUDM/GLM-130B",
+    "kind": "Official Repo",
+    "code": "S007"
+  },
+  {
+    "id": "ar:2210.02414",
+    "title": "2210.02414",
+    "url": "https://arxiv.org/abs/2210.02414",
+    "kind": "Technical Report",
+    "code": "S008"
+  },
+  {
+    "id": "oa:chatgpt/",
+    "title": "chatgpt / ",
+    "url": "https://openai.com/index/chatgpt/",
+    "kind": "Official Announcement",
+    "code": "S009"
+  },
+  {
+    "id": "gh:MiniMax-AI",
+    "title": "MiniMax-AI",
+    "url": "https://github.com/MiniMax-AI",
+    "kind": "Official Repo",
+    "code": "S010"
+  },
+  {
+    "id": "ar:2302.13971",
+    "title": "2302.13971",
+    "url": "https://arxiv.org/abs/2302.13971",
+    "kind": "Technical Report",
+    "code": "S011"
+  },
+  {
+    "id": "llama-history",
+    "title": "Meta Llama Models Repository",
+    "url": "https://github.com/meta-llama/llama-models",
+    "kind": "Official Repo",
+    "code": "S012"
+  },
+  {
+    "id": "gh:THUDM/ChatGLM-6B",
+    "title": "THUDM / ChatGLM-6B",
+    "url": "https://github.com/THUDM/ChatGLM-6B",
+    "kind": "Official Repo",
+    "code": "S013"
+  },
+  {
+    "id": "an:introducing-claude",
+    "title": "introducing-claude",
+    "url": "https://www.anthropic.com/news/introducing-claude",
+    "kind": "Official Announcement",
+    "code": "S014"
+  },
+  {
+    "id": "oa:gpt-4-research/",
+    "title": "gpt-4-research / ",
+    "url": "https://openai.com/index/gpt-4-research/",
+    "kind": "Official Announcement",
+    "code": "S015"
+  },
+  {
+    "id": "gg:technology/ai/google-palm-2-ai-large-language-model/",
+    "title": "technology / ai / google-palm-2-ai-large-language-model / ",
+    "url": "https://blog.google/technology/ai/google-palm-2-ai-large-language-model/",
+    "kind": "Official Blog",
+    "code": "S016"
+  },
+  {
+    "id": "an:100k-context-windows",
+    "title": "100k-context-windows",
+    "url": "https://www.anthropic.com/news/100k-context-windows",
+    "kind": "Official Announcement",
+    "code": "S017"
+  },
+  {
+    "id": "oa:function-calling-and-other-api-updates/",
+    "title": "function-calling-and-other-api-updates / ",
+    "url": "https://openai.com/index/function-calling-and-other-api-updates/",
+    "kind": "Official Announcement",
+    "code": "S018"
+  },
+  {
+    "id": "gh:THUDM/ChatGLM2-6B",
+    "title": "THUDM / ChatGLM2-6B",
+    "url": "https://github.com/THUDM/ChatGLM2-6B",
+    "kind": "Official Repo",
+    "code": "S019"
+  },
+  {
+    "id": "an:claude-2",
+    "title": "claude-2",
+    "url": "https://www.anthropic.com/news/claude-2",
+    "kind": "Official Announcement",
+    "code": "S020"
+  },
+  {
+    "id": "fb:2023/07/llama-2/",
+    "title": "2023 / 07 / llama-2 / ",
+    "url": "https://about.fb.com/news/2023/07/llama-2/",
+    "kind": "Official Announcement",
+    "code": "S021"
+  },
+  {
+    "id": "hf:meta-llama/Llama-2-70b-chat-hf",
+    "title": "meta-llama / Llama-2-70b-chat-hf",
+    "url": "https://huggingface.co/meta-llama/Llama-2-70b-chat-hf",
+    "kind": "Model Card",
+    "code": "S022"
+  },
+  {
+    "id": "gh:QwenLM/Qwen",
+    "title": "QwenLM / Qwen",
+    "url": "https://github.com/QwenLM/Qwen",
+    "kind": "Official Repo",
+    "code": "S023"
+  },
+  {
+    "id": "an:releasing-claude-instant-1-2",
+    "title": "releasing-claude-instant-1-2",
+    "url": "https://www.anthropic.com/news/releasing-claude-instant-1-2",
+    "kind": "Official Announcement",
+    "code": "S024"
+  },
+  {
+    "id": "ar:2308.12950",
+    "title": "2308.12950",
+    "url": "https://arxiv.org/abs/2308.12950",
+    "kind": "Technical Report",
+    "code": "S025"
+  },
+  {
+    "id": "hf:codellama/CodeLlama-34b-Instruct-hf",
+    "title": "codellama / CodeLlama-34b-Instruct-hf",
+    "url": "https://huggingface.co/codellama/CodeLlama-34b-Instruct-hf",
+    "kind": "Model Card",
+    "code": "S026"
+  },
+  {
+    "id": "gh:QwenLM/Qwen-VL",
+    "title": "QwenLM / Qwen-VL",
+    "url": "https://github.com/QwenLM/Qwen-VL",
+    "kind": "Official Repo",
+    "code": "S027"
+  },
+  {
+    "id": "hunyuan-launch",
+    "title": "Tencent Unveils Hunyuan Announcement",
+    "url": "https://www.tencent.com/tencent-unveils-hunyuan-its-proprietary-large-foundation-model-on-tencent-cloud/",
+    "kind": "Official Announcement",
+    "code": "S028"
+  },
+  {
+    "id": "mi:announcing-mistral-7b",
+    "title": "announcing-mistral-7b",
+    "url": "https://mistral.ai/news/announcing-mistral-7b",
+    "kind": "Official Announcement",
+    "code": "S029"
+  },
+  {
+    "id": "hf:mistralai/Mistral-7B-v0.1",
+    "title": "mistralai / Mistral-7B-v0.1",
+    "url": "https://huggingface.co/mistralai/Mistral-7B-v0.1",
+    "kind": "Model Card",
+    "code": "S030"
+  },
+  {
+    "id": "km:",
+    "title": "",
+    "url": "https://www.kimi.com/en/blog/",
+    "kind": "Official Blog",
+    "code": "S031"
+  },
+  {
+    "id": "gh:THUDM/ChatGLM3",
+    "title": "THUDM / ChatGLM3",
+    "url": "https://github.com/THUDM/ChatGLM3",
+    "kind": "Official Repo",
+    "code": "S032"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-Coder",
+    "title": "deepseek-ai / DeepSeek-Coder",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Coder",
+    "kind": "Official Repo",
+    "code": "S033"
+  },
+  {
+    "id": "xa:grok",
+    "title": "grok",
+    "url": "https://x.ai/news/grok",
+    "kind": "Official Announcement",
+    "code": "S034"
+  },
+  {
+    "id": "gh:xai-org/grok-1",
+    "title": "xai-org / grok-1",
+    "url": "https://github.com/xai-org/grok-1",
+    "kind": "Official Repo",
+    "code": "S035"
+  },
+  {
+    "id": "oa:new-models-and-developer-products-announced-at-devday/",
+    "title": "new-models-and-developer-products-announced-at-devday / ",
+    "url": "https://openai.com/index/new-models-and-developer-products-announced-at-devday/",
+    "kind": "Official Announcement",
+    "code": "S036"
+  },
+  {
+    "id": "an:claude-2-1",
+    "title": "claude-2-1",
+    "url": "https://www.anthropic.com/news/claude-2-1",
+    "kind": "Official Announcement",
+    "code": "S037"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-LLM",
+    "title": "deepseek-ai / DeepSeek-LLM",
+    "url": "https://github.com/deepseek-ai/DeepSeek-LLM",
+    "kind": "Official Repo",
+    "code": "S038"
+  },
+  {
+    "id": "gg:technology/ai/google-gemini-ai/",
+    "title": "technology / ai / google-gemini-ai / ",
+    "url": "https://blog.google/technology/ai/google-gemini-ai/",
+    "kind": "Official Blog",
+    "code": "S039"
+  },
+  {
+    "id": "ar:2312.11805",
+    "title": "2312.11805",
+    "url": "https://arxiv.org/abs/2312.11805",
+    "kind": "Technical Report",
+    "code": "S040"
+  },
+  {
+    "id": "mi:mixtral-of-experts",
+    "title": "mixtral-of-experts",
+    "url": "https://mistral.ai/news/mixtral-of-experts",
+    "kind": "Official Announcement",
+    "code": "S041"
+  },
+  {
+    "id": "hf:mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "title": "mistralai / Mixtral-8x7B-Instruct-v0.1",
+    "url": "https://huggingface.co/mistralai/Mixtral-8x7B-Instruct-v0.1",
+    "kind": "Model Card",
+    "code": "S042"
+  },
+  {
+    "id": "glm-api",
+    "title": "Zhipu / Z.ai Model Overview",
+    "url": "https://docs.bigmodel.cn/cn/guide/start/model-overview",
+    "kind": "Official Docs",
+    "code": "S043"
+  },
+  {
+    "id": "gh:THUDM/GLM-4",
+    "title": "THUDM / GLM-4",
+    "url": "https://github.com/THUDM/GLM-4",
+    "kind": "Official Repo",
+    "code": "S044"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-MoE",
+    "title": "deepseek-ai / DeepSeek-MoE",
+    "url": "https://github.com/deepseek-ai/DeepSeek-MoE",
+    "kind": "Official Repo",
+    "code": "S045"
+  },
+  {
+    "id": "ar:2401.06066",
+    "title": "2401.06066",
+    "url": "https://arxiv.org/abs/2401.06066",
+    "kind": "Technical Report",
+    "code": "S046"
+  },
+  {
+    "id": "qb:qwen1.5/",
+    "title": "qwen1.5 / ",
+    "url": "https://qwenlm.github.io/blog/qwen1.5/",
+    "kind": "Official Blog",
+    "code": "S047"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-Math",
+    "title": "deepseek-ai / DeepSeek-Math",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Math",
+    "kind": "Official Repo",
+    "code": "S048"
+  },
+  {
+    "id": "ar:2402.03300",
+    "title": "2402.03300",
+    "url": "https://arxiv.org/abs/2402.03300",
+    "kind": "Technical Report",
+    "code": "S049"
+  },
+  {
+    "id": "gg:products/gemini/bard-gemini-advanced-app/",
+    "title": "products / gemini / bard-gemini-advanced-app / ",
+    "url": "https://blog.google/products/gemini/bard-gemini-advanced-app/",
+    "kind": "Official Blog",
+    "code": "S050"
+  },
+  {
+    "id": "gg:technology/ai/google-gemini-next-generation-model-february-2024/",
+    "title": "technology / ai / google-gemini-next-generation-model-february-2024 / ",
+    "url": "https://blog.google/technology/ai/google-gemini-next-generation-model-february-2024/",
+    "kind": "Official Blog",
+    "code": "S051"
+  },
+  {
+    "id": "ar:2403.05530",
+    "title": "2403.05530",
+    "url": "https://arxiv.org/abs/2403.05530",
+    "kind": "Technical Report",
+    "code": "S052"
+  },
+  {
+    "id": "gg:technology/developers/gemma-open-models/",
+    "title": "technology / developers / gemma-open-models / ",
+    "url": "https://blog.google/technology/developers/gemma-open-models/",
+    "kind": "Official Blog",
+    "code": "S053"
+  },
+  {
+    "id": "hf:google/gemma-7b-it",
+    "title": "google / gemma-7b-it",
+    "url": "https://huggingface.co/google/gemma-7b-it",
+    "kind": "Model Card",
+    "code": "S054"
+  },
+  {
+    "id": "mi:mistral-large",
+    "title": "mistral-large",
+    "url": "https://mistral.ai/news/mistral-large",
+    "kind": "Official Announcement",
+    "code": "S055"
+  },
+  {
+    "id": "an:claude-3-family",
+    "title": "claude-3-family",
+    "url": "https://www.anthropic.com/news/claude-3-family",
+    "kind": "Official Announcement",
+    "code": "S056"
+  },
+  {
+    "id": "an:claude-3-haiku",
+    "title": "claude-3-haiku",
+    "url": "https://www.anthropic.com/news/claude-3-haiku",
+    "kind": "Official Announcement",
+    "code": "S057"
+  },
+  {
+    "id": "xa:grok-os",
+    "title": "grok-os",
+    "url": "https://x.ai/news/grok-os",
+    "kind": "Official Announcement",
+    "code": "S058"
+  },
+  {
+    "id": "xa:grok-1.5",
+    "title": "grok-1.5",
+    "url": "https://x.ai/news/grok-1.5",
+    "kind": "Official Announcement",
+    "code": "S059"
+  },
+  {
+    "id": "qb:qwen-moe/",
+    "title": "qwen-moe / ",
+    "url": "https://qwenlm.github.io/blog/qwen-moe/",
+    "kind": "Official Blog",
+    "code": "S060"
+  },
+  {
+    "id": "hf:Qwen/Qwen1.5-MoE-A2.7B-Chat",
+    "title": "Qwen / Qwen1.5-MoE-A2.7B-Chat",
+    "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat",
+    "kind": "Model Card",
+    "code": "S061"
+  },
+  {
+    "id": "ar:2501.08313",
+    "title": "2501.08313",
+    "url": "https://arxiv.org/abs/2501.08313",
+    "kind": "Technical Report",
+    "code": "S062"
+  },
+  {
+    "id": "openai-log",
+    "title": "OpenAI API Changelog",
+    "url": "https://developers.openai.com/api/docs/changelog",
+    "kind": "Official Docs",
+    "code": "S063"
+  },
+  {
+    "id": "xa:grok-1.5v",
+    "title": "grok-1.5v",
+    "url": "https://x.ai/news/grok-1.5v",
+    "kind": "Official Announcement",
+    "code": "S064"
+  },
+  {
+    "id": "mi:mixtral-8x22b",
+    "title": "mixtral-8x22b",
+    "url": "https://mistral.ai/news/mixtral-8x22b",
+    "kind": "Official Announcement",
+    "code": "S065"
+  },
+  {
+    "id": "hf:mistralai/Mixtral-8x22B-Instruct-v0.1",
+    "title": "mistralai / Mixtral-8x22B-Instruct-v0.1",
+    "url": "https://huggingface.co/mistralai/Mixtral-8x22B-Instruct-v0.1",
+    "kind": "Model Card",
+    "code": "S066"
+  },
+  {
+    "id": "fb:2024/04/meta-ai-assistant-built-with-llama-3/",
+    "title": "2024 / 04 / meta-ai-assistant-built-with-llama-3 / ",
+    "url": "https://about.fb.com/news/2024/04/meta-ai-assistant-built-with-llama-3/",
+    "kind": "Official Announcement",
+    "code": "S067"
+  },
+  {
+    "id": "hf:meta-llama/Meta-Llama-3-70B-Instruct",
+    "title": "meta-llama / Meta-Llama-3-70B-Instruct",
+    "url": "https://huggingface.co/meta-llama/Meta-Llama-3-70B-Instruct",
+    "kind": "Model Card",
+    "code": "S068"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-V2",
+    "title": "deepseek-ai / DeepSeek-V2",
+    "url": "https://github.com/deepseek-ai/DeepSeek-V2",
+    "kind": "Official Repo",
+    "code": "S069"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V2-Chat",
+    "title": "deepseek-ai / DeepSeek-V2-Chat",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2-Chat",
+    "kind": "Model Card",
+    "code": "S070"
+  },
+  {
+    "id": "oa:hello-gpt-4o/",
+    "title": "hello-gpt-4o / ",
+    "url": "https://openai.com/index/hello-gpt-4o/",
+    "kind": "Official Announcement",
+    "code": "S071"
+  },
+  {
+    "id": "gg:technology/ai/google-gemini-update-flash-ai-assistant-io-2024/",
+    "title": "technology / ai / google-gemini-update-flash-ai-assistant-io-2024 / ",
+    "url": "https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/",
+    "kind": "Official Blog",
+    "code": "S072"
+  },
+  {
+    "id": "google-log",
+    "title": "Gemini API Release Notes",
+    "url": "https://aistudio.google.com/docs/changelog?hl=en",
+    "kind": "Official Docs",
+    "code": "S073"
+  },
+  {
+    "id": "mi:codestral",
+    "title": "codestral",
+    "url": "https://mistral.ai/news/codestral",
+    "kind": "Official Announcement",
+    "code": "S074"
+  },
+  {
+    "id": "hf:mistralai/Codestral-22B-v0.1",
+    "title": "mistralai / Codestral-22B-v0.1",
+    "url": "https://huggingface.co/mistralai/Codestral-22B-v0.1",
+    "kind": "Model Card",
+    "code": "S075"
+  },
+  {
+    "id": "hf:zai-org/glm-4-9b-chat",
+    "title": "zai-org / glm-4-9b-chat",
+    "url": "https://huggingface.co/zai-org/glm-4-9b-chat",
+    "kind": "Model Card",
+    "code": "S076"
+  },
+  {
+    "id": "qb:qwen2/",
+    "title": "qwen2 / ",
+    "url": "https://qwenlm.github.io/blog/qwen2/",
+    "kind": "Official Blog",
+    "code": "S077"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-Coder-V2",
+    "title": "deepseek-ai / DeepSeek-Coder-V2",
+    "url": "https://github.com/deepseek-ai/DeepSeek-Coder-V2",
+    "kind": "Official Repo",
+    "code": "S078"
+  },
+  {
+    "id": "an:claude-3-5-sonnet",
+    "title": "claude-3-5-sonnet",
+    "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+    "kind": "Official Announcement",
+    "code": "S079"
+  },
+  {
+    "id": "gg:technology/developers/google-gemma-2/",
+    "title": "technology / developers / google-gemma-2 / ",
+    "url": "https://blog.google/technology/developers/google-gemma-2/",
+    "kind": "Official Blog",
+    "code": "S080"
+  },
+  {
+    "id": "hf:google/gemma-2-27b-it",
+    "title": "google / gemma-2-27b-it",
+    "url": "https://huggingface.co/google/gemma-2-27b-it",
+    "kind": "Model Card",
+    "code": "S081"
+  },
+  {
+    "id": "oa:gpt-4o-mini-advancing-cost-efficient-intelligence/",
+    "title": "gpt-4o-mini-advancing-cost-efficient-intelligence / ",
+    "url": "https://openai.com/index/gpt-4o-mini-advancing-cost-efficient-intelligence/",
+    "kind": "Official Announcement",
+    "code": "S082"
+  },
+  {
+    "id": "fb:2024/07/open-source-ai-is-the-path-forward/",
+    "title": "2024 / 07 / open-source-ai-is-the-path-forward / ",
+    "url": "https://about.fb.com/news/2024/07/open-source-ai-is-the-path-forward/",
+    "kind": "Official Announcement",
+    "code": "S083"
+  },
+  {
+    "id": "hf:meta-llama/Llama-3.1-405B-Instruct",
+    "title": "meta-llama / Llama-3.1-405B-Instruct",
+    "url": "https://huggingface.co/meta-llama/Llama-3.1-405B-Instruct",
+    "kind": "Model Card",
+    "code": "S084"
+  },
+  {
+    "id": "mi:mistral-large-2407",
+    "title": "mistral-large-2407",
+    "url": "https://mistral.ai/news/mistral-large-2407",
+    "kind": "Official Announcement",
+    "code": "S085"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Large-Instruct-2407",
+    "title": "mistralai / Mistral-Large-Instruct-2407",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-Instruct-2407",
+    "kind": "Model Card",
+    "code": "S086"
+  },
+  {
+    "id": "xa:grok-2",
+    "title": "grok-2",
+    "url": "https://x.ai/news/grok-2",
+    "kind": "Official Announcement",
+    "code": "S087"
+  },
+  {
+    "id": "qb:qwen2-vl/",
+    "title": "qwen2-vl / ",
+    "url": "https://qwenlm.github.io/blog/qwen2-vl/",
+    "kind": "Official Blog",
+    "code": "S088"
+  },
+  {
+    "id": "hunyuan-home",
+    "title": "Tencent Hunyuan Model Directory",
+    "url": "https://hunyuan.tencent.com/model/hy-model",
+    "kind": "Official Docs",
+    "code": "S089"
+  },
+  {
+    "id": "mi:pixtral-12b",
+    "title": "pixtral-12b",
+    "url": "https://mistral.ai/news/pixtral-12b",
+    "kind": "Official Announcement",
+    "code": "S090"
+  },
+  {
+    "id": "hf:mistralai/Pixtral-12B-2409",
+    "title": "mistralai / Pixtral-12B-2409",
+    "url": "https://huggingface.co/mistralai/Pixtral-12B-2409",
+    "kind": "Model Card",
+    "code": "S091"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V2.5",
+    "title": "deepseek-ai / DeepSeek-V2.5",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V2.5",
+    "kind": "Model Card",
+    "code": "S092"
+  },
+  {
+    "id": "deepseek-log",
+    "title": "DeepSeek API Updates",
+    "url": "https://api-docs.deepseek.com/updates/",
+    "kind": "Official Docs",
+    "code": "S093"
+  },
+  {
+    "id": "oa:introducing-openai-o1-preview/",
+    "title": "introducing-openai-o1-preview / ",
+    "url": "https://openai.com/index/introducing-openai-o1-preview/",
+    "kind": "Official Announcement",
+    "code": "S094"
+  },
+  {
+    "id": "qb:qwen2.5/",
+    "title": "qwen2.5 / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5/",
+    "kind": "Official Blog",
+    "code": "S095"
+  },
+  {
+    "id": "hf:meta-llama/Llama-3.2-90B-Vision-Instruct",
+    "title": "meta-llama / Llama-3.2-90B-Vision-Instruct",
+    "url": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct",
+    "kind": "Model Card",
+    "code": "S096"
+  },
+  {
+    "id": "mi:ministraux",
+    "title": "ministraux",
+    "url": "https://mistral.ai/news/ministraux",
+    "kind": "Official Announcement",
+    "code": "S097"
+  },
+  {
+    "id": "an:3-5-models-and-computer-use",
+    "title": "3-5-models-and-computer-use",
+    "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+    "kind": "Official Announcement",
+    "code": "S098"
+  },
+  {
+    "id": "claude-cards",
+    "title": "Anthropic System Cards Directory",
+    "url": "https://www.anthropic.com/system-cards",
+    "kind": "Official Docs",
+    "code": "S099"
+  },
+  {
+    "id": "claude-docs",
+    "title": "Anthropic Claude Models Overview",
+    "url": "https://platform.claude.com/docs/en/models/overview",
+    "kind": "Official Docs",
+    "code": "S100"
+  },
+  {
+    "id": "gh:Tencent/Tencent-Hunyuan-Large",
+    "title": "Tencent / Tencent-Hunyuan-Large",
+    "url": "https://github.com/Tencent/Tencent-Hunyuan-Large",
+    "kind": "Official Repo",
+    "code": "S101"
+  },
+  {
+    "id": "hf:tencent/Tencent-Hunyuan-Large",
+    "title": "tencent / Tencent-Hunyuan-Large",
+    "url": "https://huggingface.co/tencent/Tencent-Hunyuan-Large",
+    "kind": "Model Card",
+    "code": "S102"
+  },
+  {
+    "id": "ar:2411.02265",
+    "title": "2411.02265",
+    "url": "https://arxiv.org/abs/2411.02265",
+    "kind": "Technical Report",
+    "code": "S103"
+  },
+  {
+    "id": "qb:qwen2.5-coder-family/",
+    "title": "qwen2.5-coder-family / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-coder-family/",
+    "kind": "Official Blog",
+    "code": "S104"
+  },
+  {
+    "id": "hf:Qwen/Qwen2.5-Coder-32B-Instruct",
+    "title": "Qwen / Qwen2.5-Coder-32B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct",
+    "kind": "Model Card",
+    "code": "S105"
+  },
+  {
+    "id": "mi:pixtral-large",
+    "title": "pixtral-large",
+    "url": "https://mistral.ai/news/pixtral-large",
+    "kind": "Official Announcement",
+    "code": "S106"
+  },
+  {
+    "id": "hf:mistralai/Pixtral-Large-Instruct-2411",
+    "title": "mistralai / Pixtral-Large-Instruct-2411",
+    "url": "https://huggingface.co/mistralai/Pixtral-Large-Instruct-2411",
+    "kind": "Model Card",
+    "code": "S107"
+  },
+  {
+    "id": "qb:qwq-32b-preview/",
+    "title": "qwq-32b-preview / ",
+    "url": "https://qwenlm.github.io/blog/qwq-32b-preview/",
+    "kind": "Official Blog",
+    "code": "S108"
+  },
+  {
+    "id": "oa:introducing-chatgpt-pro/",
+    "title": "introducing-chatgpt-pro / ",
+    "url": "https://openai.com/index/introducing-chatgpt-pro/",
+    "kind": "Official Announcement",
+    "code": "S109"
+  },
+  {
+    "id": "hf:meta-llama/Llama-3.3-70B-Instruct",
+    "title": "meta-llama / Llama-3.3-70B-Instruct",
+    "url": "https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct",
+    "kind": "Model Card",
+    "code": "S110"
+  },
+  {
+    "id": "gg:technology/google-deepmind/google-gemini-ai-update-december-2024/",
+    "title": "technology / google-deepmind / google-gemini-ai-update-december-2024 / ",
+    "url": "https://blog.google/technology/google-deepmind/google-gemini-ai-update-december-2024/",
+    "kind": "Official Blog",
+    "code": "S111"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-V3",
+    "title": "deepseek-ai / DeepSeek-V3",
+    "url": "https://github.com/deepseek-ai/DeepSeek-V3",
+    "kind": "Official Repo",
+    "code": "S112"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3",
+    "title": "deepseek-ai / DeepSeek-V3",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3",
+    "kind": "Model Card",
+    "code": "S113"
+  },
+  {
+    "id": "minimax-log",
+    "title": "MiniMax Model Release Notes",
+    "url": "https://platform.minimax.io/docs/release-notes/models",
+    "kind": "Official Docs",
+    "code": "S114"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-Text-01",
+    "title": "MiniMaxAI / MiniMax-Text-01",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01",
+    "kind": "Model Card",
+    "code": "S115"
+  },
+  {
+    "id": "gh:deepseek-ai/DeepSeek-R1",
+    "title": "deepseek-ai / DeepSeek-R1",
+    "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+    "kind": "Official Repo",
+    "code": "S116"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-R1",
+    "title": "deepseek-ai / DeepSeek-R1",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1",
+    "kind": "Model Card",
+    "code": "S117"
+  },
+  {
+    "id": "ar:2501.12599",
+    "title": "2501.12599",
+    "url": "https://arxiv.org/abs/2501.12599",
+    "kind": "Technical Report",
+    "code": "S118"
+  },
+  {
+    "id": "qb:qwen2.5-1m/",
+    "title": "qwen2.5-1m / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-1m/",
+    "kind": "Official Blog",
+    "code": "S119"
+  },
+  {
+    "id": "qb:qwen2.5-max/",
+    "title": "qwen2.5-max / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-max/",
+    "kind": "Official Blog",
+    "code": "S120"
+  },
+  {
+    "id": "qb:qwen2.5-vl/",
+    "title": "qwen2.5-vl / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-vl/",
+    "kind": "Official Blog",
+    "code": "S121"
+  },
+  {
+    "id": "mi:mistral-small-3",
+    "title": "mistral-small-3",
+    "url": "https://mistral.ai/news/mistral-small-3",
+    "kind": "Official Announcement",
+    "code": "S122"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Small-24B-Instruct-2501",
+    "title": "mistralai / Mistral-Small-24B-Instruct-2501",
+    "url": "https://huggingface.co/mistralai/Mistral-Small-24B-Instruct-2501",
+    "kind": "Model Card",
+    "code": "S123"
+  },
+  {
+    "id": "oa:openai-o3-mini/",
+    "title": "openai-o3-mini / ",
+    "url": "https://openai.com/index/openai-o3-mini/",
+    "kind": "Official Announcement",
+    "code": "S124"
+  },
+  {
+    "id": "xa:grok-3",
+    "title": "grok-3",
+    "url": "https://x.ai/news/grok-3",
+    "kind": "Official Announcement",
+    "code": "S125"
+  },
+  {
+    "id": "aa-board",
+    "title": "Artificial Analysis Model Leaderboard",
+    "url": "https://artificialanalysis.ai/leaderboards/models",
+    "kind": "Independent Eval",
+    "code": "S126"
+  },
+  {
+    "id": "an:claude-3-7-sonnet",
+    "title": "claude-3-7-sonnet",
+    "url": "https://www.anthropic.com/news/claude-3-7-sonnet",
+    "kind": "Official Announcement",
+    "code": "S127"
+  },
+  {
+    "id": "hf:moonshotai/Moonlight-16B-A3B-Instruct",
+    "title": "moonshotai / Moonlight-16B-A3B-Instruct",
+    "url": "https://huggingface.co/moonshotai/Moonlight-16B-A3B-Instruct",
+    "kind": "Model Card",
+    "code": "S128"
+  },
+  {
+    "id": "ar:2502.16982",
+    "title": "2502.16982",
+    "url": "https://arxiv.org/abs/2502.16982",
+    "kind": "Technical Report",
+    "code": "S129"
+  },
+  {
+    "id": "oa:introducing-gpt-4-5/",
+    "title": "introducing-gpt-4-5 / ",
+    "url": "https://openai.com/index/introducing-gpt-4-5/",
+    "kind": "Official Announcement",
+    "code": "S130"
+  },
+  {
+    "id": "qb:qwq-32b/",
+    "title": "qwq-32b / ",
+    "url": "https://qwenlm.github.io/blog/qwq-32b/",
+    "kind": "Official Blog",
+    "code": "S131"
+  },
+  {
+    "id": "hf:Qwen/QwQ-32B",
+    "title": "Qwen / QwQ-32B",
+    "url": "https://huggingface.co/Qwen/QwQ-32B",
+    "kind": "Model Card",
+    "code": "S132"
+  },
+  {
+    "id": "gg:technology/developers/gemma-3/",
+    "title": "technology / developers / gemma-3 / ",
+    "url": "https://blog.google/technology/developers/gemma-3/",
+    "kind": "Official Blog",
+    "code": "S133"
+  },
+  {
+    "id": "hf:google/gemma-3-27b-it",
+    "title": "google / gemma-3-27b-it",
+    "url": "https://huggingface.co/google/gemma-3-27b-it",
+    "kind": "Model Card",
+    "code": "S134"
+  },
+  {
+    "id": "mi:mistral-small-3-1",
+    "title": "mistral-small-3-1",
+    "url": "https://mistral.ai/news/mistral-small-3-1",
+    "kind": "Official Announcement",
+    "code": "S135"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "title": "mistralai / Mistral-Small-3.1-24B-Instruct-2503",
+    "url": "https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503",
+    "kind": "Model Card",
+    "code": "S136"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3-0324",
+    "title": "deepseek-ai / DeepSeek-V3-0324",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324",
+    "kind": "Model Card",
+    "code": "S137"
+  },
+  {
+    "id": "gg:technology/google-deepmind/gemini-model-thinking-updates-march-2025/",
+    "title": "technology / google-deepmind / gemini-model-thinking-updates-march-2025 / ",
+    "url": "https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/",
+    "kind": "Official Blog",
+    "code": "S138"
+  },
+  {
+    "id": "qb:qwen2.5-omni/",
+    "title": "qwen2.5-omni / ",
+    "url": "https://qwenlm.github.io/blog/qwen2.5-omni/",
+    "kind": "Official Blog",
+    "code": "S139"
+  },
+  {
+    "id": "hf:Qwen/Qwen2.5-Omni-7B",
+    "title": "Qwen / Qwen2.5-Omni-7B",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-Omni-7B",
+    "kind": "Model Card",
+    "code": "S140"
+  },
+  {
+    "id": "hf:meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "title": "meta-llama / Llama-4-Maverick-17B-128E-Instruct",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct",
+    "kind": "Model Card",
+    "code": "S141"
+  },
+  {
+    "id": "hf:meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "title": "meta-llama / Llama-4-Scout-17B-16E-Instruct",
+    "url": "https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct",
+    "kind": "Model Card",
+    "code": "S142"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-VL-A3B-Thinking",
+    "title": "moonshotai / Kimi-VL-A3B-Thinking",
+    "url": "https://huggingface.co/moonshotai/Kimi-VL-A3B-Thinking",
+    "kind": "Model Card",
+    "code": "S143"
+  },
+  {
+    "id": "hf:zai-org/GLM-4-32B-0414",
+    "title": "zai-org / GLM-4-32B-0414",
+    "url": "https://huggingface.co/zai-org/GLM-4-32B-0414",
+    "kind": "Model Card",
+    "code": "S144"
+  },
+  {
+    "id": "oa:gpt-4-1/",
+    "title": "gpt-4-1 / ",
+    "url": "https://openai.com/index/gpt-4-1/",
+    "kind": "Official Announcement",
+    "code": "S145"
+  },
+  {
+    "id": "oa:introducing-o3-and-o4-mini/",
+    "title": "introducing-o3-and-o4-mini / ",
+    "url": "https://openai.com/index/introducing-o3-and-o4-mini/",
+    "kind": "Official Announcement",
+    "code": "S146"
+  },
+  {
+    "id": "qb:qwen3/",
+    "title": "qwen3 / ",
+    "url": "https://qwenlm.github.io/blog/qwen3/",
+    "kind": "Official Blog",
+    "code": "S147"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-235B-A22B",
+    "title": "Qwen / Qwen3-235B-A22B",
+    "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B",
+    "kind": "Model Card",
+    "code": "S148"
+  },
+  {
+    "id": "gh:XiaomiMiMo/MiMo",
+    "title": "XiaomiMiMo / MiMo",
+    "url": "https://github.com/XiaomiMiMo/MiMo",
+    "kind": "Official Repo",
+    "code": "S149"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-7B-RL",
+    "title": "XiaomiMiMo / MiMo-7B-RL",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL",
+    "kind": "Model Card",
+    "code": "S150"
+  },
+  {
+    "id": "mi:mistral-medium-3",
+    "title": "mistral-medium-3",
+    "url": "https://mistral.ai/news/mistral-medium-3",
+    "kind": "Official Announcement",
+    "code": "S151"
+  },
+  {
+    "id": "hf:google/gemma-3n-E4B-it",
+    "title": "google / gemma-3n-E4B-it",
+    "url": "https://huggingface.co/google/gemma-3n-E4B-it",
+    "kind": "Model Card",
+    "code": "S152"
+  },
+  {
+    "id": "mi:devstral",
+    "title": "devstral",
+    "url": "https://mistral.ai/news/devstral",
+    "kind": "Official Announcement",
+    "code": "S153"
+  },
+  {
+    "id": "hf:mistralai/Devstral-Small-2505",
+    "title": "mistralai / Devstral-Small-2505",
+    "url": "https://huggingface.co/mistralai/Devstral-Small-2505",
+    "kind": "Model Card",
+    "code": "S154"
+  },
+  {
+    "id": "an:claude-4",
+    "title": "claude-4",
+    "url": "https://www.anthropic.com/news/claude-4",
+    "kind": "Official Announcement",
+    "code": "S155"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-R1-0528",
+    "title": "deepseek-ai / DeepSeek-R1-0528",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528",
+    "kind": "Model Card",
+    "code": "S156"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-7B-RL-0530",
+    "title": "XiaomiMiMo / MiMo-7B-RL-0530",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-7B-RL-0530",
+    "kind": "Model Card",
+    "code": "S157"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-VL-7B-RL",
+    "title": "XiaomiMiMo / MiMo-VL-7B-RL",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL",
+    "kind": "Model Card",
+    "code": "S158"
+  },
+  {
+    "id": "mi:magistral",
+    "title": "magistral",
+    "url": "https://mistral.ai/news/magistral",
+    "kind": "Official Announcement",
+    "code": "S159"
+  },
+  {
+    "id": "hf:mistralai/Magistral-Small-2506",
+    "title": "mistralai / Magistral-Small-2506",
+    "url": "https://huggingface.co/mistralai/Magistral-Small-2506",
+    "kind": "Model Card",
+    "code": "S160"
+  },
+  {
+    "id": "od:o3-pro",
+    "title": "o3-pro",
+    "url": "https://developers.openai.com/api/docs/models/o3-pro",
+    "kind": "Official Docs",
+    "code": "S161"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-Dev-72B",
+    "title": "moonshotai / Kimi-Dev-72B",
+    "url": "https://huggingface.co/moonshotai/Kimi-Dev-72B",
+    "kind": "Model Card",
+    "code": "S162"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M1-80k",
+    "title": "MiniMaxAI / MiniMax-M1-80k",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M1-80k",
+    "kind": "Model Card",
+    "code": "S163"
+  },
+  {
+    "id": "ar:2506.13585",
+    "title": "2506.13585",
+    "url": "https://arxiv.org/abs/2506.13585",
+    "kind": "Technical Report",
+    "code": "S164"
+  },
+  {
+    "id": "hunyuan-api",
+    "title": "Tencent Cloud Hunyuan API Specs",
+    "url": "https://cloud.tencent.com/document/product/1729/104753",
+    "kind": "Official Docs",
+    "code": "S165"
+  },
+  {
+    "id": "gh:Tencent-Hunyuan/Hunyuan-A13B",
+    "title": "Tencent-Hunyuan / Hunyuan-A13B",
+    "url": "https://github.com/Tencent-Hunyuan/Hunyuan-A13B",
+    "kind": "Official Repo",
+    "code": "S166"
+  },
+  {
+    "id": "hf:tencent/Hunyuan-A13B-Instruct",
+    "title": "tencent / Hunyuan-A13B-Instruct",
+    "url": "https://huggingface.co/tencent/Hunyuan-A13B-Instruct",
+    "kind": "Model Card",
+    "code": "S167"
+  },
+  {
+    "id": "xa:grok-4",
+    "title": "grok-4",
+    "url": "https://x.ai/news/grok-4",
+    "kind": "Official Announcement",
+    "code": "S168"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2-Instruct",
+    "title": "moonshotai / Kimi-K2-Instruct",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct",
+    "kind": "Model Card",
+    "code": "S169"
+  },
+  {
+    "id": "gh:MoonshotAI/Kimi-K2",
+    "title": "MoonshotAI / Kimi-K2",
+    "url": "https://github.com/MoonshotAI/Kimi-K2",
+    "kind": "Official Repo",
+    "code": "S170"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "title": "Qwen / Qwen3-235B-A22B-Instruct-2507",
+    "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Instruct-2507",
+    "kind": "Model Card",
+    "code": "S171"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-235B-A22B-Thinking-2507",
+    "title": "Qwen / Qwen3-235B-A22B-Thinking-2507",
+    "url": "https://huggingface.co/Qwen/Qwen3-235B-A22B-Thinking-2507",
+    "kind": "Model Card",
+    "code": "S172"
+  },
+  {
+    "id": "qb:qwen3-coder/",
+    "title": "qwen3-coder / ",
+    "url": "https://qwenlm.github.io/blog/qwen3-coder/",
+    "kind": "Official Blog",
+    "code": "S173"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "title": "Qwen / Qwen3-Coder-480B-A35B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen3-Coder-480B-A35B-Instruct",
+    "kind": "Model Card",
+    "code": "S174"
+  },
+  {
+    "id": "za:glm-4.5",
+    "title": "glm-4.5",
+    "url": "https://z.ai/blog/glm-4.5",
+    "kind": "Official Blog",
+    "code": "S175"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.5",
+    "title": "zai-org / GLM-4.5",
+    "url": "https://huggingface.co/zai-org/GLM-4.5",
+    "kind": "Model Card",
+    "code": "S176"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-VL-7B-RL-2508",
+    "title": "XiaomiMiMo / MiMo-VL-7B-RL-2508",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-VL-7B-RL-2508",
+    "kind": "Model Card",
+    "code": "S177"
+  },
+  {
+    "id": "md:mistral-medium-3-1-25-08",
+    "title": "mistral-medium-3-1-25-08",
+    "url": "https://docs.mistral.ai/models/mistral-medium-3-1-25-08",
+    "kind": "Official Docs",
+    "code": "S178"
+  },
+  {
+    "id": "gg:products/gemini/gemini-2-5-deep-think/",
+    "title": "products / gemini / gemini-2-5-deep-think / ",
+    "url": "https://blog.google/products/gemini/gemini-2-5-deep-think/",
+    "kind": "Official Blog",
+    "code": "S179"
+  },
+  {
+    "id": "an:claude-opus-4-1",
+    "title": "claude-opus-4-1",
+    "url": "https://www.anthropic.com/news/claude-opus-4-1",
+    "kind": "Official Announcement",
+    "code": "S180"
+  },
+  {
+    "id": "oa:introducing-gpt-oss/",
+    "title": "introducing-gpt-oss / ",
+    "url": "https://openai.com/index/introducing-gpt-oss/",
+    "kind": "Official Announcement",
+    "code": "S181"
+  },
+  {
+    "id": "hf:openai/gpt-oss-120b",
+    "title": "openai / gpt-oss-120b",
+    "url": "https://huggingface.co/openai/gpt-oss-120b",
+    "kind": "Model Card",
+    "code": "S182"
+  },
+  {
+    "id": "oa:introducing-gpt-5/",
+    "title": "introducing-gpt-5 / ",
+    "url": "https://openai.com/index/introducing-gpt-5/",
+    "kind": "Official Announcement",
+    "code": "S183"
+  },
+  {
+    "id": "od:gpt-5",
+    "title": "gpt-5",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5",
+    "kind": "Official Docs",
+    "code": "S184"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.5V",
+    "title": "zai-org / GLM-4.5V",
+    "url": "https://huggingface.co/zai-org/GLM-4.5V",
+    "kind": "Model Card",
+    "code": "S185"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3.1",
+    "title": "deepseek-ai / DeepSeek-V3.1",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1",
+    "kind": "Model Card",
+    "code": "S186"
+  },
+  {
+    "id": "hunyuan-vision",
+    "title": "Tencent Hunyuan Vision Model Catalog",
+    "url": "https://hunyuan.tencent.com/modelSquare/home/list?modelKey=VisionUnderstand",
+    "kind": "Official Catalog",
+    "code": "S187"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2-Instruct-0905",
+    "title": "moonshotai / Kimi-K2-Instruct-0905",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct-0905",
+    "kind": "Model Card",
+    "code": "S188"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-Next-80B-A3B-Instruct",
+    "title": "Qwen / Qwen3-Next-80B-A3B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen3-Next-80B-A3B-Instruct",
+    "kind": "Model Card",
+    "code": "S189"
+  },
+  {
+    "id": "oa:introducing-upgrades-to-codex/",
+    "title": "introducing-upgrades-to-codex / ",
+    "url": "https://openai.com/index/introducing-upgrades-to-codex/",
+    "kind": "Official Announcement",
+    "code": "S190"
+  },
+  {
+    "id": "od:gpt-5-codex",
+    "title": "gpt-5-codex",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5-codex",
+    "kind": "Official Docs",
+    "code": "S191"
+  },
+  {
+    "id": "xa:grok-4-fast",
+    "title": "grok-4-fast",
+    "url": "https://x.ai/news/grok-4-fast",
+    "kind": "Official Announcement",
+    "code": "S192"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3.1-Terminus",
+    "title": "deepseek-ai / DeepSeek-V3.1-Terminus",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus",
+    "kind": "Model Card",
+    "code": "S193"
+  },
+  {
+    "id": "qa:qwen3-max",
+    "title": "qwen3-max",
+    "url": "https://qwen.ai/blog?id=qwen3-max",
+    "kind": "Official Blog",
+    "code": "S194"
+  },
+  {
+    "id": "qa:qwen3-omni",
+    "title": "qwen3-omni",
+    "url": "https://qwen.ai/blog?id=qwen3-omni",
+    "kind": "Official Blog",
+    "code": "S195"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-Omni-30B-A3B-Instruct",
+    "title": "Qwen / Qwen3-Omni-30B-A3B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen3-Omni-30B-A3B-Instruct",
+    "kind": "Model Card",
+    "code": "S196"
+  },
+  {
+    "id": "qa:qwen3-vl",
+    "title": "qwen3-vl",
+    "url": "https://qwen.ai/blog?id=qwen3-vl",
+    "kind": "Official Blog",
+    "code": "S197"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "title": "Qwen / Qwen3-VL-235B-A22B-Instruct",
+    "url": "https://huggingface.co/Qwen/Qwen3-VL-235B-A22B-Instruct",
+    "kind": "Model Card",
+    "code": "S198"
+  },
+  {
+    "id": "an:claude-sonnet-4-5",
+    "title": "claude-sonnet-4-5",
+    "url": "https://www.anthropic.com/news/claude-sonnet-4-5",
+    "kind": "Official Announcement",
+    "code": "S199"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3.2-Exp",
+    "title": "deepseek-ai / DeepSeek-V3.2-Exp",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp",
+    "kind": "Model Card",
+    "code": "S200"
+  },
+  {
+    "id": "za:glm-4.6",
+    "title": "glm-4.6",
+    "url": "https://z.ai/blog/glm-4.6",
+    "kind": "Official Blog",
+    "code": "S201"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.6",
+    "title": "zai-org / GLM-4.6",
+    "url": "https://huggingface.co/zai-org/GLM-4.6",
+    "kind": "Model Card",
+    "code": "S202"
+  },
+  {
+    "id": "an:claude-haiku-4-5",
+    "title": "claude-haiku-4-5",
+    "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+    "kind": "Official Announcement",
+    "code": "S203"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M2",
+    "title": "MiniMaxAI / MiniMax-M2",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2",
+    "kind": "Model Card",
+    "code": "S204"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-Linear-48B-A3B-Instruct",
+    "title": "moonshotai / Kimi-Linear-48B-A3B-Instruct",
+    "url": "https://huggingface.co/moonshotai/Kimi-Linear-48B-A3B-Instruct",
+    "kind": "Model Card",
+    "code": "S205"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2-Thinking",
+    "title": "moonshotai / Kimi-K2-Thinking",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2-Thinking",
+    "kind": "Model Card",
+    "code": "S206"
+  },
+  {
+    "id": "km:kimi-k2-thinking",
+    "title": "kimi-k2-thinking",
+    "url": "https://www.kimi.com/en/blog/kimi-k2-thinking",
+    "kind": "Official Blog",
+    "code": "S207"
+  },
+  {
+    "id": "oa:gpt-5-1/",
+    "title": "gpt-5-1 / ",
+    "url": "https://openai.com/index/gpt-5-1/",
+    "kind": "Official Announcement",
+    "code": "S208"
+  },
+  {
+    "id": "xa:grok-4-1",
+    "title": "grok-4-1",
+    "url": "https://x.ai/news/grok-4-1",
+    "kind": "Official Announcement",
+    "code": "S209"
+  },
+  {
+    "id": "oa:gpt-5-1-codex-max/",
+    "title": "gpt-5-1-codex-max / ",
+    "url": "https://openai.com/index/gpt-5-1-codex-max/",
+    "kind": "Official Announcement",
+    "code": "S210"
+  },
+  {
+    "id": "xa:grok-4-1-fast",
+    "title": "grok-4-1-fast",
+    "url": "https://x.ai/news/grok-4-1-fast",
+    "kind": "Official Announcement",
+    "code": "S211"
+  },
+  {
+    "id": "an:claude-opus-4-5",
+    "title": "claude-opus-4-5",
+    "url": "https://www.anthropic.com/news/claude-opus-4-5",
+    "kind": "Official Announcement",
+    "code": "S212"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3.2",
+    "title": "deepseek-ai / DeepSeek-V3.2",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2",
+    "kind": "Model Card",
+    "code": "S213"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V3.2-Speciale",
+    "title": "deepseek-ai / DeepSeek-V3.2-Speciale",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Speciale",
+    "kind": "Model Card",
+    "code": "S214"
+  },
+  {
+    "id": "mi:mistral-3",
+    "title": "mistral-3",
+    "url": "https://mistral.ai/news/mistral-3",
+    "kind": "Official Announcement",
+    "code": "S215"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Large-3-675B-Instruct-2512",
+    "title": "mistralai / Mistral-Large-3-675B-Instruct-2512",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-3-675B-Instruct-2512",
+    "kind": "Model Card",
+    "code": "S216"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.6V",
+    "title": "zai-org / GLM-4.6V",
+    "url": "https://huggingface.co/zai-org/GLM-4.6V",
+    "kind": "Model Card",
+    "code": "S217"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.6V-Flash",
+    "title": "zai-org / GLM-4.6V-Flash",
+    "url": "https://huggingface.co/zai-org/GLM-4.6V-Flash",
+    "kind": "Model Card",
+    "code": "S218"
+  },
+  {
+    "id": "mi:devstral-2-vibe-cli",
+    "title": "devstral-2-vibe-cli",
+    "url": "https://mistral.ai/news/devstral-2-vibe-cli",
+    "kind": "Official Announcement",
+    "code": "S219"
+  },
+  {
+    "id": "hf:mistralai/Devstral-2-123B-Instruct-2512",
+    "title": "mistralai / Devstral-2-123B-Instruct-2512",
+    "url": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512",
+    "kind": "Model Card",
+    "code": "S220"
+  },
+  {
+    "id": "od:gpt-5.2",
+    "title": "gpt-5.2",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.2",
+    "kind": "Official Docs",
+    "code": "S221"
+  },
+  {
+    "id": "gh:XiaomiMiMo/MiMo-V2-Flash",
+    "title": "XiaomiMiMo / MiMo-V2-Flash",
+    "url": "https://github.com/XiaomiMiMo/MiMo-V2-Flash",
+    "kind": "Official Repo",
+    "code": "S222"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2-Flash",
+    "title": "XiaomiMiMo / MiMo-V2-Flash",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2-Flash",
+    "kind": "Model Card",
+    "code": "S223"
+  },
+  {
+    "id": "oa:introducing-gpt-5-2-codex/",
+    "title": "introducing-gpt-5-2-codex / ",
+    "url": "https://openai.com/index/introducing-gpt-5-2-codex/",
+    "kind": "Official Announcement",
+    "code": "S224"
+  },
+  {
+    "id": "za:glm-4.7",
+    "title": "glm-4.7",
+    "url": "https://z.ai/blog/glm-4.7",
+    "kind": "Official Blog",
+    "code": "S225"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.7",
+    "title": "zai-org / GLM-4.7",
+    "url": "https://huggingface.co/zai-org/GLM-4.7",
+    "kind": "Model Card",
+    "code": "S226"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M2.1",
+    "title": "MiniMaxAI / MiniMax-M2.1",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.1",
+    "kind": "Model Card",
+    "code": "S227"
+  },
+  {
+    "id": "grok-docs",
+    "title": "xAI Grok API Models Documentation",
+    "url": "https://docs.x.ai/developers/models",
+    "kind": "Official Docs",
+    "code": "S228"
+  },
+  {
+    "id": "hf:zai-org/GLM-4.7-Flash",
+    "title": "zai-org / GLM-4.7-Flash",
+    "url": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+    "kind": "Model Card",
+    "code": "S229"
+  },
+  {
+    "id": "qa:qwen3-max-thinking",
+    "title": "qwen3-max-thinking",
+    "url": "https://qwen.ai/blog?id=qwen3-max-thinking",
+    "kind": "Official Blog",
+    "code": "S230"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2.5",
+    "title": "moonshotai / Kimi-K2.5",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.5",
+    "kind": "Model Card",
+    "code": "S231"
+  },
+  {
+    "id": "km:kimi-k2-5",
+    "title": "kimi-k2-5",
+    "url": "https://www.kimi.com/en/blog/kimi-k2-5",
+    "kind": "Official Blog",
+    "code": "S232"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M2.5",
+    "title": "MiniMaxAI / MiniMax-M2.5",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.5",
+    "kind": "Model Card",
+    "code": "S233"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.5-122B-A10B",
+    "title": "Qwen / Qwen3.5-122B-A10B",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-122B-A10B",
+    "kind": "Model Card",
+    "code": "S234"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.5-27B",
+    "title": "Qwen / Qwen3.5-27B",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-27B",
+    "kind": "Model Card",
+    "code": "S235"
+  },
+  {
+    "id": "hf:Qwen/Qwen3-Coder-Next",
+    "title": "Qwen / Qwen3-Coder-Next",
+    "url": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+    "kind": "Model Card",
+    "code": "S236"
+  },
+  {
+    "id": "qa:qwen3-coder-next",
+    "title": "qwen3-coder-next",
+    "url": "https://qwen.ai/blog?id=qwen3-coder-next",
+    "kind": "Official Blog",
+    "code": "S237"
+  },
+  {
+    "id": "an:claude-opus-4-6",
+    "title": "claude-opus-4-6",
+    "url": "https://www.anthropic.com/news/claude-opus-4-6",
+    "kind": "Official Announcement",
+    "code": "S238"
+  },
+  {
+    "id": "oa:introducing-gpt-5-3-codex/",
+    "title": "introducing-gpt-5-3-codex / ",
+    "url": "https://openai.com/index/introducing-gpt-5-3-codex/",
+    "kind": "Official Announcement",
+    "code": "S239"
+  },
+  {
+    "id": "glm-history",
+    "title": "Z.ai GLM-5 Repository",
+    "url": "https://github.com/zai-org/GLM-5",
+    "kind": "Official Repo",
+    "code": "S240"
+  },
+  {
+    "id": "hf:zai-org/GLM-5",
+    "title": "zai-org / GLM-5",
+    "url": "https://huggingface.co/zai-org/GLM-5",
+    "kind": "Model Card",
+    "code": "S241"
+  },
+  {
+    "id": "za:glm-5",
+    "title": "glm-5",
+    "url": "https://z.ai/blog/glm-5",
+    "kind": "Official Blog",
+    "code": "S242"
+  },
+  {
+    "id": "oa:introducing-gpt-5-3-codex-spark/",
+    "title": "introducing-gpt-5-3-codex-spark / ",
+    "url": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+    "kind": "Official Announcement",
+    "code": "S243"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.5-397B-A17B",
+    "title": "Qwen / Qwen3.5-397B-A17B",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-397B-A17B",
+    "kind": "Model Card",
+    "code": "S244"
+  },
+  {
+    "id": "qa:qwen3.5",
+    "title": "qwen3.5",
+    "url": "https://qwen.ai/blog?id=qwen3.5",
+    "kind": "Official Blog",
+    "code": "S245"
+  },
+  {
+    "id": "an:claude-sonnet-4-6",
+    "title": "claude-sonnet-4-6",
+    "url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+    "kind": "Official Announcement",
+    "code": "S246"
+  },
+  {
+    "id": "gg:innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+    "title": "innovation-and-ai / models-and-research / gemini-models / gemini-3-1-pro / ",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+    "kind": "Official Blog",
+    "code": "S247"
+  },
+  {
+    "id": "mimo-home",
+    "title": "Xiaomi MiMo Research Hub",
+    "url": "https://mimo.xiaomi.com/",
+    "kind": "Official Site",
+    "code": "S248"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.5-9B",
+    "title": "Qwen / Qwen3.5-9B",
+    "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+    "kind": "Model Card",
+    "code": "S249"
+  },
+  {
+    "id": "od:gpt-5.3-chat-latest",
+    "title": "gpt-5.3-chat-latest",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.3-chat-latest",
+    "kind": "Official Docs",
+    "code": "S250"
+  },
+  {
+    "id": "od:gpt-5.4",
+    "title": "gpt-5.4",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+    "kind": "Official Docs",
+    "code": "S251"
+  },
+  {
+    "id": "mi:mistral-small-4/",
+    "title": "mistral-small-4 / ",
+    "url": "https://mistral.ai/news/mistral-small-4/",
+    "kind": "Official Announcement",
+    "code": "S252"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Small-4-119B-2603",
+    "title": "mistralai / Mistral-Small-4-119B-2603",
+    "url": "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603",
+    "kind": "Model Card",
+    "code": "S253"
+  },
+  {
+    "id": "od:gpt-5.4-mini",
+    "title": "gpt-5.4-mini",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.4-mini",
+    "kind": "Official Docs",
+    "code": "S254"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M2.7",
+    "title": "MiniMaxAI / MiniMax-M2.7",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M2.7",
+    "kind": "Model Card",
+    "code": "S255"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4-Pro",
+    "title": "deepseek-ai / DeepSeek-V4-Pro",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+    "kind": "Model Card",
+    "code": "S256"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2.6",
+    "title": "moonshotai / Kimi-K2.6",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.6",
+    "kind": "Model Card",
+    "code": "S257"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.5",
+    "title": "XiaomiMiMo / MiMo-V2.5",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5",
+    "kind": "Model Card",
+    "code": "S258"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.5-Pro",
+    "title": "XiaomiMiMo / MiMo-V2.5-Pro",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro",
+    "kind": "Model Card",
+    "code": "S259"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.6-35B-A3B",
+    "title": "Qwen / Qwen3.6-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B",
+    "kind": "Model Card",
+    "code": "S260"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.6-27B",
+    "title": "Qwen / Qwen3.6-27B",
+    "url": "https://huggingface.co/Qwen/Qwen3.6-27B",
+    "kind": "Model Card",
+    "code": "S261"
+  },
+  {
+    "id": "hf:google/gemma-4-31B-it",
+    "title": "google / gemma-4-31B-it",
+    "url": "https://huggingface.co/google/gemma-4-31B-it",
+    "kind": "Model Card",
+    "code": "S262"
+  },
+  {
+    "id": "qa:qwen3.6",
+    "title": "qwen3.6",
+    "url": "https://qwen.ai/blog?id=qwen3.6",
+    "kind": "Official Blog",
+    "code": "S263"
+  },
+  {
+    "id": "za:glm-5.1",
+    "title": "glm-5.1",
+    "url": "https://z.ai/blog/glm-5.1",
+    "kind": "Official Blog",
+    "code": "S264"
+  },
+  {
+    "id": "hf:zai-org/GLM-5.1",
+    "title": "zai-org / GLM-5.1",
+    "url": "https://huggingface.co/zai-org/GLM-5.1",
+    "kind": "Model Card",
+    "code": "S265"
+  },
+  {
+    "id": "fb:2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+    "title": "2026 / 04 / introducing-muse-spark-meta-superintelligence-labs / ",
+    "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+    "kind": "Official Announcement",
+    "code": "S266"
+  },
+  {
+    "id": "an:claude-opus-4-7",
+    "title": "claude-opus-4-7",
+    "url": "https://www.anthropic.com/news/claude-opus-4-7",
+    "kind": "Official Announcement",
+    "code": "S267"
+  },
+  {
+    "id": "oa:introducing-gpt-5-5/",
+    "title": "introducing-gpt-5-5 / ",
+    "url": "https://openai.com/index/introducing-gpt-5-5/",
+    "kind": "Official Announcement",
+    "code": "S268"
+  },
+  {
+    "id": "hf:tencent/Hy3-preview",
+    "title": "tencent / Hy3-preview",
+    "url": "https://huggingface.co/tencent/Hy3-preview",
+    "kind": "Model Card",
+    "code": "S269"
+  },
+  {
+    "id": "hy3-news",
+    "title": "Tencent Hy3 GA Announcement",
+    "url": "https://www.tencent.com/en-us/articles/2202386.html",
+    "kind": "Official Announcement",
+    "code": "S270"
+  },
+  {
+    "id": "gg:innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+    "title": "innovation-and-ai / models-and-research / gemini-models / gemini-3-5 / ",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/",
+    "kind": "Official Blog",
+    "code": "S271"
+  },
+  {
+    "id": "qa:qwen3.7",
+    "title": "qwen3.7",
+    "url": "https://qwen.ai/blog?id=qwen3.7",
+    "kind": "Official Blog",
+    "code": "S272"
+  },
+  {
+    "id": "mi:vibe-remote-agents-mistral-medium-3-5",
+    "title": "vibe-remote-agents-mistral-medium-3-5",
+    "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5",
+    "kind": "Official Announcement",
+    "code": "S273"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Medium-3.5-128B",
+    "title": "mistralai / Mistral-Medium-3.5-128B",
+    "url": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
+    "kind": "Model Card",
+    "code": "S274"
+  },
+  {
+    "id": "an:claude-opus-4-8",
+    "title": "claude-opus-4-8",
+    "url": "https://www.anthropic.com/news/claude-opus-4-8",
+    "kind": "Official Announcement",
+    "code": "S275"
+  },
+  {
+    "id": "qa:qwen3.7-plus",
+    "title": "qwen3.7-plus",
+    "url": "https://qwen.ai/blog?id=qwen3.7-plus",
+    "kind": "Official Blog",
+    "code": "S276"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M3",
+    "title": "MiniMaxAI / MiniMax-M3",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3",
+    "kind": "Model Card",
+    "code": "S277"
+  },
+  {
+    "id": "an:redeploying-fable-5",
+    "title": "redeploying-fable-5",
+    "url": "https://www.anthropic.com/news/redeploying-fable-5",
+    "kind": "Official Announcement",
+    "code": "S278"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K2.7-Code",
+    "title": "moonshotai / Kimi-K2.7-Code",
+    "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
+    "kind": "Model Card",
+    "code": "S279"
+  },
+  {
+    "id": "kimi-news",
+    "title": "Kimi Code What’s New",
+    "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+    "kind": "Official Docs",
+    "code": "S280"
+  },
+  {
+    "id": "za:glm-5.2",
+    "title": "glm-5.2",
+    "url": "https://z.ai/blog/glm-5.2",
+    "kind": "Official Blog",
+    "code": "S281"
+  },
+  {
+    "id": "hf:zai-org/GLM-5.2",
+    "title": "zai-org / GLM-5.2",
+    "url": "https://huggingface.co/zai-org/GLM-5.2",
+    "kind": "Model Card",
+    "code": "S282"
+  },
+  {
+    "id": "an:claude-sonnet-5",
+    "title": "claude-sonnet-5",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5",
+    "kind": "Official Announcement",
+    "code": "S283"
+  },
+  {
+    "id": "hf:tencent/Hy3",
+    "title": "tencent / Hy3",
+    "url": "https://huggingface.co/tencent/Hy3",
+    "kind": "Model Card",
+    "code": "S284"
+  },
+  {
+    "id": "od:gpt-5.6-sol",
+    "title": "gpt-5.6-sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+    "kind": "Official Docs",
+    "code": "S285"
+  },
+  {
+    "id": "mr:introducing-muse-spark-meta-model-api",
+    "title": "introducing-muse-spark-meta-model-api",
+    "url": "https://research.meta.ai/blog/introducing-muse-spark-meta-model-api",
+    "kind": "Official Research",
+    "code": "S286"
+  },
+  {
+    "id": "xa:grok-4-5",
+    "title": "grok-4-5",
+    "url": "https://x.ai/news/grok-4-5",
+    "kind": "Official Announcement",
+    "code": "S287"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K3",
+    "title": "moonshotai / Kimi-K3",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3",
+    "kind": "Model Card",
+    "code": "S288"
+  },
+  {
+    "id": "km:kimi-k3",
+    "title": "kimi-k3",
+    "url": "https://www.kimi.com/en/blog/kimi-k3",
+    "kind": "Official Blog",
+    "code": "S289"
+  },
+  {
+    "id": "an:claude-opus-5",
+    "title": "claude-opus-5",
+    "url": "https://www.anthropic.com/news/claude-opus-5",
+    "kind": "Official Announcement",
+    "code": "S290"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4-Flash-0731",
+    "title": "deepseek-ai / DeepSeek-V4-Flash-0731",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+    "kind": "Model Card",
+    "code": "S291"
+  },
+  {
+    "id": "za:glm-5.3-flash",
+    "title": "glm-5.3-flash",
+    "url": "https://z.ai/blog/glm-5.3-flash",
+    "kind": "Official Blog",
+    "code": "S292"
+  },
+  {
+    "id": "hf:zai-org/GLM-5.3-Flash",
+    "title": "zai-org / GLM-5.3-Flash",
+    "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
+    "kind": "Model Card",
+    "code": "S293"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.8-27B",
+    "title": "Qwen / Qwen3.8-27B",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-27B",
+    "kind": "Model Card",
+    "code": "S294"
+  },
+  {
+    "id": "qa:qwen3.8",
+    "title": "qwen3.8",
+    "url": "https://qwen.ai/blog?id=qwen3.8",
+    "kind": "Official Blog",
+    "code": "S295"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.8-Flash-Next",
+    "title": "Qwen / Qwen3.8-Flash-Next",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-Flash-Next",
+    "kind": "Model Card",
+    "code": "S296"
+  },
+  {
+    "id": "qa:qwen3.8-flash-next",
+    "title": "qwen3.8-flash-next",
+    "url": "https://qwen.ai/blog?id=qwen3.8-flash-next",
+    "kind": "Official Blog",
+    "code": "S297"
+  },
+  {
+    "id": "hf:Qwen/Qwen3.8-2.4T-A95B",
+    "title": "Qwen / Qwen3.8-2.4T-A95B",
+    "url": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+    "kind": "Model Card",
+    "code": "S298"
+  },
+  {
+    "id": "mr:introducing-muse-code-and-muse-spark-1-2",
+    "title": "introducing-muse-code-and-muse-spark-1-2",
+    "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
+    "kind": "Official Research",
+    "code": "S299"
+  },
+  {
+    "id": "mr:introducing-muse-glimmer-open-agentic-model",
+    "title": "introducing-muse-glimmer-open-agentic-model",
+    "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+    "kind": "Official Research",
+    "code": "S300"
+  },
+  {
+    "id": "xa:grok-4-6",
+    "title": "grok-4-6",
+    "url": "https://x.ai/news/grok-4-6",
+    "kind": "Official Announcement",
+    "code": "S301"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4-Pro-0813",
+    "title": "deepseek-ai / DeepSeek-V4-Pro-0813",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+    "kind": "Model Card",
+    "code": "S302"
+  },
+  {
+    "id": "za:glm-5.3",
+    "title": "glm-5.3",
+    "url": "https://z.ai/blog/glm-5.3",
+    "kind": "Official Blog",
+    "code": "S303"
+  },
+  {
+    "id": "hf:zai-org/GLM-5.3",
+    "title": "zai-org / GLM-5.3",
+    "url": "https://huggingface.co/zai-org/GLM-5.3",
+    "kind": "Model Card",
+    "code": "S304"
+  },
+  {
+    "id": "hf:tencent/Hy4-preview",
+    "title": "tencent / Hy4-preview",
+    "url": "https://huggingface.co/tencent/Hy4-preview",
+    "kind": "Model Card",
+    "code": "S305"
+  },
+  {
+    "id": "hy4-news",
+    "title": "Tencent Hy4 Preview Announcement",
+    "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
+    "kind": "Official Announcement",
+    "code": "S306"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+    "title": "deepseek-ai / DeepSeek-V4-Flash-Vision-Exp",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp",
+    "kind": "Model Card",
+    "code": "S307"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.6-Pro-MOPD",
+    "title": "XiaomiMiMo / MiMo-V2.6-Pro-MOPD",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD",
+    "kind": "Model Card",
+    "code": "S308"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+    "title": "XiaomiMiMo / MiMo-V2.6-Flash-MOPD",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD",
+    "kind": "Model Card",
+    "code": "S309"
+  },
+  {
+    "id": "mr:introducing-muse-spark-1-3",
+    "title": "introducing-muse-spark-1-3",
+    "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+    "kind": "Official Research",
+    "code": "S310"
+  },
+  {
+    "id": "od:gpt-6-astra",
+    "title": "gpt-6-astra",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+    "kind": "Official Docs",
+    "code": "S311"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash",
+    "title": "deepseek-ai / DeepSeek-V4.1-Flash",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
+    "kind": "Model Card",
+    "code": "S312"
+  },
+  {
+    "id": "xa:grok-4-7",
+    "title": "grok-4-7",
+    "url": "https://x.ai/news/grok-4-7",
+    "kind": "Official Announcement",
+    "code": "S313"
+  },
+  {
+    "id": "an:claude-opus-5-5",
+    "title": "claude-opus-5-5",
+    "url": "https://www.anthropic.com/news/claude-opus-5-5",
+    "kind": "Official Announcement",
+    "code": "S314"
+  },
+  {
+    "id": "od:gpt-6-sol",
+    "title": "gpt-6-sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-sol",
+    "kind": "Official Docs",
+    "code": "S315"
+  },
+  {
+    "id": "mimo-v2-6",
+    "title": "Xiaomi MiMo-V2.6 Release Announcement",
+    "url": "https://mimo.xiaomi.com/mimo-v2-6",
+    "kind": "Official Announcement",
+    "code": "S316"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.6-Pro-RL",
+    "title": "XiaomiMiMo / MiMo-V2.6-Pro-RL",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
+    "kind": "Model Card",
+    "code": "S317"
+  },
+  {
+    "id": "hf:XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "title": "XiaomiMiMo / MiMo-V2.6-Flash-RL",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+    "kind": "Model Card",
+    "code": "S318"
+  },
+  {
+    "id": "an:claude-sonnet-5-5",
+    "title": "claude-sonnet-5-5",
+    "url": "https://www.anthropic.com/news/claude-sonnet-5-5",
+    "kind": "Official Announcement",
+    "code": "S319"
+  },
+  {
+    "id": "od:gpt-6.1-sol",
+    "title": "gpt-6.1-sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.1-sol",
+    "kind": "Official Docs",
+    "code": "S320"
+  },
+  {
+    "id": "mi:mistral-large-4/",
+    "title": "mistral-large-4 / ",
+    "url": "https://mistral.ai/news/mistral-large-4/",
+    "kind": "Official Announcement",
+    "code": "S321"
+  },
+  {
+    "id": "an:claude-haiku-5-5",
+    "title": "claude-haiku-5-5",
+    "url": "https://www.anthropic.com/news/claude-haiku-5-5",
+    "kind": "Official Announcement",
+    "code": "S322"
+  },
+  {
+    "id": "fb:2026/10/introducing-muse-wonder-models/",
+    "title": "2026 / 10 / introducing-muse-wonder-models / ",
+    "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+    "kind": "Official Announcement",
+    "code": "S323"
+  },
+  {
+    "id": "argon-docs",
+    "title": "Gemini 4 Argon Model Docs",
+    "url": "https://ai.google.dev/gemini-api/docs/models/gemini-4-argon?hl=en",
+    "kind": "Official Docs",
+    "code": "S324"
+  },
+  {
+    "id": "mr:muse-spark-open",
+    "title": "muse-spark-open",
+    "url": "https://research.meta.ai/blog/muse-spark-open",
+    "kind": "Official Research",
+    "code": "S325"
+  },
+  {
+    "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "title": "deepseek-ai / DeepSeek-V4.1-Flash-1017",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "kind": "Model Card",
+    "code": "S326"
+  },
+  {
+    "id": "hf:MiniMaxAI/MiniMax-M3.1-Flash",
+    "title": "MiniMaxAI / MiniMax-M3.1-Flash",
+    "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash",
+    "kind": "Model Card",
+    "code": "S327"
+  },
+  {
+    "id": "km:kimi-k3-1-pro",
+    "title": "kimi-k3-1-pro",
+    "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+    "kind": "Official Blog",
+    "code": "S328"
+  },
+  {
+    "id": "hf:moonshotai/Kimi-K3.1-Pro",
+    "title": "moonshotai / Kimi-K3.1-Pro",
+    "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+    "kind": "Model Card",
+    "code": "S329"
+  },
+  {
+    "id": "od:gpt-6.1-terra",
+    "title": "gpt-6.1-terra",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "kind": "Official Docs",
+    "code": "S330"
+  },
+  {
+    "id": "gg:innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "title": "innovation-and-ai / models-and-research / gemini-models / introducing-gemini-4-carbon / ",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+    "kind": "Official Blog",
+    "code": "S331"
+  },
+  {
+    "id": "mi:mistral-large-4-oss/",
+    "title": "mistral-large-4-oss / ",
+    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+    "kind": "Official Announcement",
+    "code": "S332"
+  },
+  {
+    "id": "hf:mistralai/Mistral-Large-4-1T-A52B",
+    "title": "mistralai / Mistral-Large-4-1T-A52B",
+    "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+    "kind": "Model Card",
+    "code": "S333"
+  },
+  {
+    "id": "hy4-ga-news",
+    "title": "Tencent Launches Hy4 GA Announcement",
+    "url": "https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
+    "kind": "Official Announcement",
+    "code": "S334"
+  },
+  {
+    "id": "od:gpt-6-cyber",
+    "title": "gpt-6-cyber",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
+    "kind": "Official Docs",
+    "code": "S335"
+  },
+  {
+    "id": "fable52",
+    "title": "Introducing Claude Fable 5.2 & Mythos 5.2",
+    "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+    "kind": "Official Announcement",
+    "code": "S336"
+  },
+  {
+    "id": "mr:muse-ember",
+    "title": "muse-ember",
+    "url": "https://research.meta.ai/blog/muse-ember",
+    "kind": "Official Research",
+    "code": "S337"
+  },
+  {
+    "id": "carbon-docs",
+    "title": "Gemini 4 Carbon Model Docs",
+    "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
+    "kind": "Official Docs",
+    "code": "S338"
+  },
+  {
+    "id": "hydrogen-docs",
+    "title": "Gemini 4 Hydrogen Model Docs",
+    "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
+    "kind": "Official Docs",
+    "code": "S339"
+  },
+  {
+    "id": "hy4-flash-news",
+    "title": "Tencent Launches Hy4 flash Announcement",
+    "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+    "kind": "Official Announcement",
+    "code": "S340"
+  },
+  {
+    "id": "hy4-flash-research",
+    "title": "Tencent Hy4 flash Research Note",
+    "url": "https://hy.tencent.com/research/hy4-flash",
+    "kind": "Official Research",
+    "code": "S341"
+  },
+  {
+    "id": "qwen4-release",
+    "title": "Alibaba Cloud Unveils Qwen4-Max",
+    "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
+    "kind": "Official Announcement",
+    "code": "S342"
+  },
+  {
+    "id": "qwen4-docs",
+    "title": "Qwen4-Max API Specs & Pricing",
+    "url": "https://www.qwencloud.com/models/qwen4-max",
+    "kind": "Official Docs",
+    "code": "S343"
+  },
+  {
+    "id": "qa:qwen4-max",
+    "title": "qwen4-max",
+    "url": "https://qwen.ai/blog?id=qwen4-max",
+    "kind": "Official Blog",
+    "code": "S344"
+  },
+  {
+    "id": "oa:introducing-gpt-6-2-astra-sol/",
+    "title": "introducing-gpt-6-2-astra-sol / ",
+    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+    "kind": "Official Announcement",
+    "code": "S345"
+  },
+  {
+    "id": "neon-blog",
+    "title": "Introducing Gemini 4 Neon (Google Blog)",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+    "kind": "Official Announcement",
+    "code": "S346"
+  },
+  {
+    "id": "neon-card",
+    "title": "Gemini 4 Neon Model Card (DeepMind)",
+    "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+    "kind": "Model Card",
+    "code": "S347"
+  },
+  {
+    "id": "za:glm-5.4",
+    "title": "glm-5.4",
+    "url": "https://z.ai/blog/glm-5.4",
+    "kind": "Official Blog",
+    "code": "S348"
+  },
+  {
+    "id": "glm-5-4-docs",
+    "title": "Z.ai GLM-5.4 Developer Overview",
+    "url": "https://docs.z.ai/guides/llm/glm-5.4",
+    "kind": "Official Docs",
+    "code": "S349"
+  },
+  {
+    "id": "minimax-m4-gh",
+    "title": "MiniMax-AI/MiniMax-M4 Official Repository",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "kind": "Official Repo",
+    "code": "S350"
+  },
+  {
+    "id": "amazon-ergo",
+    "title": "Introducing Amazon Ergo (About Amazon)",
+    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "kind": "Official Announcement",
+    "code": "S351"
+  },
+  {
+    "id": "step5-eval",
+    "title": "Step 5 vs Kimi K3.1 Pro AA v5 Analysis",
+    "url": "https://www.openlux.ai/ai-news/397",
+    "kind": "Independent Analysis",
+    "code": "S352"
+  },
+  {
+    "id": "aa-method",
+    "title": "AA Intelligence Index v5.0.1 Methodology",
+    "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
+    "kind": "Independent Eval",
+    "code": "S353"
+  }
+]

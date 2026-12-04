@@ -1,0 +1,20 @@
+name: Validate Frontier Models Horizon
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify data schema, generated catalog, and exports
+        run: node scripts/build.mjs --check
+      - name: Syntax-check scripts and client JS
+        run: |
+          node --check scripts/build.mjs
+          node --check scripts/render-svgs.mjs
+          node --check assets/app.js
+          node --check assets/bundle.js

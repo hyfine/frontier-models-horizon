@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1198 638" width="1198" height="638" role="img" aria-labelledby="aa-t aa-d">
+  <title id="aa-t">Architectural Blueprints of Four Landmark 2026 Frontier Models</title>
+  <desc id="aa-d">Side-by-side internal anatomy of DeepSeek-V4.1-Flash, GLM-5.4 Loop Transformer, Kimi K3.1 Pro, and MiniMax M4.</desc>
+  <defs>
+    <linearGradient id="aa-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1e2b"/><stop offset="100%" stop-color="#111927"/></linearGradient>
+  </defs>
+  <style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif}</style>
+  <rect width="1198" height="638" rx="18" fill="url(#aa-bg)"/>
+  <text x="28" y="34" font-family="ui-monospace,monospace" font-size="13" fill="#7ec4cf" letter-spacing="2">INTERNAL ARCHITECTURE ANATOMY  /  FOUR LANDMARK 2026 DESIGNS</text>
+  <text x="28" y="70" font-size="29" font-weight="750" fill="#edf5f8">Inside the Frontier: Four Distinct Solutions to the 1M-Context Cost Wall</text>
+  <text x="28" y="92" font-size="13" fill="#99b3c2">Compare how asymmetric MoE, recurrent depth looping, 3:1 linear-sparse hybrids, and SSD KV offloading attack memory &amp; FLOPs</text>
+  
+    <g transform="translate(28 106)">
+      <rect width="272" height="504" rx="14" fill="#132331" stroke="#2d4a5e" stroke-width="1.3"/>
+      <rect width="272" height="6" rx="3" fill="#4c59cf"/>
+      <rect x="14" y="18" width="244" height="22" rx="6" fill="#1a3142"/>
+      <text x="136" y="33" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#9fdbe4" text-anchor="middle">MIT OPEN WEIGHTS</text>
+      <text x="14" y="68" font-size="20" font-weight="750" fill="#f1f7fa">DeepSeek-V4.1-Flash</text>
+      <text x="14" y="89" font-size="12" fill="#9cb6c5">552B + 196B Engram · 8B / 16B CED</text>
+      
+        <g transform="translate(14 106)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">INPUT LAYER</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">Native Text + Vision · 1M Context</text>
+        </g>
+      
+        <g transform="translate(14 170)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">STATIC MEMORY</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">196B Engram O(1) Lookup Table</text>
+        </g>
+      
+        <g transform="translate(14 234)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">ATTENTION</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">CSA2 Sparse Attn + FP4 KV Cache</text>
+        </g>
+      
+        <g transform="translate(14 298)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">ASYMMETRIC MOE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">CED: 8B Prefill / 16B Decode Active</text>
+        </g>
+      
+        <g transform="translate(14 362)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">RESIDUALS &amp; DRAFT</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">mHC Hyper-Connections + DSpark</text>
+        </g>
+      
+        <g transform="translate(14 426)">
+          <rect width="244" height="54" rx="8" fill="#19323c" stroke="#4c59cf" stroke-width="1.5"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#fde68a">SERVING PROFILE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">AA 33 · $0.60/task · 13.0 min</text>
+        </g>
+      
+    </g>
+  
+    <g transform="translate(318 106)">
+      <rect width="272" height="504" rx="14" fill="#132331" stroke="#2d4a5e" stroke-width="1.3"/>
+      <rect width="272" height="6" rx="3" fill="#3c5e9c"/>
+      <rect x="14" y="18" width="244" height="22" rx="6" fill="#1a3142"/>
+      <text x="136" y="33" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#9fdbe4" text-anchor="middle">FIRST LOOP FLAGSHIP</text>
+      <text x="14" y="68" font-size="20" font-weight="750" fill="#f1f7fa">GLM-5.4</text>
+      <text x="14" y="89" font-size="12" fill="#9cb6c5">GLM-5 Base · 28 Layers × 2 Passes</text>
+      
+        <g transform="translate(14 106)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">INPUT &amp; PREFIX</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">1M Context · 128K Output · Multimodal</text>
+        </g>
+      
+        <g transform="translate(14 170)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">PASS 1 (GLOBAL)</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">28 MoE Layers · Conservative Write</text>
+        </g>
+      
+        <g transform="translate(14 234)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">PASS 2 (REFINE)</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">Same 28 Layers · Dynamic Gate βΔ</text>
+        </g>
+      
+        <g transform="translate(14 298)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">CROSS-LOOP KV</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">Reuse Pass-1 Sparse KV + Local SWA</text>
+        </g>
+      
+        <g transform="translate(14 362)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">ZERO-COST INDEX</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">DSA Indexer Reused Across Loops</text>
+        </g>
+      
+        <g transform="translate(14 426)">
+          <rect width="244" height="54" rx="8" fill="#19323c" stroke="#3c5e9c" stroke-width="1.5"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#fde68a">SERVING PROFILE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">70–200 tok/s · $1.40/$4.40 API</text>
+        </g>
+      
+    </g>
+  
+    <g transform="translate(608 106)">
+      <rect width="272" height="504" rx="14" fill="#132331" stroke="#2d4a5e" stroke-width="1.3"/>
+      <rect width="272" height="6" rx="3" fill="#2c4a82"/>
+      <rect x="14" y="18" width="244" height="22" rx="6" fill="#1a3142"/>
+      <text x="136" y="33" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#9fdbe4" text-anchor="middle">#1 OPEN WEIGHTS (AA 46.6)</text>
+      <text x="14" y="68" font-size="20" font-weight="750" fill="#f1f7fa">Kimi K3.1 Pro</text>
+      <text x="14" y="89" font-size="12" fill="#9cb6c5">2.8T Total / 104B Active · 896 Experts</text>
+      
+        <g transform="translate(14 106)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">INPUT LAYER</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">Native Text + Image + Video · 1M</text>
+        </g>
+      
+        <g transform="translate(14 170)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">LINEAR STACK</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">69 Kimi Delta Attention (KDA) Layers</text>
+        </g>
+      
+        <g transform="translate(14 234)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">GLOBAL SPARSE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">24 Gated DSA Layers (≈3:1 Ratio)</text>
+        </g>
+      
+        <g transform="translate(14 298)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">SPARSE FFN</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">LatentMoE · Top-16 of 896 Experts</text>
+        </g>
+      
+        <g transform="translate(14 362)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">RESIDUALS</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">AttnRes Cross-Layer Attention</text>
+        </g>
+      
+        <g transform="translate(14 426)">
+          <rect width="244" height="54" rx="8" fill="#19323c" stroke="#2c4a82" stroke-width="1.5"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#fde68a">SERVING PROFILE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">AA 46.6 · $3.68/task · Highspeed 3×</text>
+        </g>
+      
+    </g>
+  
+    <g transform="translate(898 106)">
+      <rect width="272" height="504" rx="14" fill="#132331" stroke="#2d4a5e" stroke-width="1.3"/>
+      <rect width="272" height="6" rx="3" fill="#d45b5f"/>
+      <rect x="14" y="18" width="244" height="22" rx="6" fill="#1a3142"/>
+      <text x="136" y="33" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#9fdbe4" text-anchor="middle">2.74T + ASCEND CO-DESIGN</text>
+      <text x="14" y="68" font-size="20" font-weight="750" fill="#f1f7fa">MiniMax M4</text>
+      <text x="14" y="89" font-size="12" fill="#9cb6c5">2.74T Total / 66B Active · 68 Layers</text>
+      
+        <g transform="translate(14 106)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">INPUT LAYER</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">631M ViT + Text/Image/Video · 1M</text>
+        </g>
+      
+        <g transform="translate(14 170)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">ATTENTION</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">MiniMax Sparse Attention 2 (MSA2)</text>
+        </g>
+      
+        <g transform="translate(14 234)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">KV MEMORY TIER</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">MFlashKV · Cold Blocks → NVMe SSD</text>
+        </g>
+      
+        <g transform="translate(14 298)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">EXTREME SPARSITY</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">68 × 384 Experts (Top-4 + 1 Shared)</text>
+        </g>
+      
+        <g transform="translate(14 362)">
+          <rect width="244" height="54" rx="8" fill="#182b3a" stroke="#2e4c60" stroke-width="1"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#7cc7d4">POST-TRAINING</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">28 Domain RL Experts → MOPD Merge</text>
+        </g>
+      
+        <g transform="translate(14 426)">
+          <rect width="244" height="54" rx="8" fill="#19323c" stroke="#d45b5f" stroke-width="1.5"/>
+          <text x="12" y="21" font-family="ui-monospace,monospace" font-size="11" font-weight="700" fill="#fde68a">SERVING PROFILE</text>
+          <text x="12" y="41" font-size="12.5" fill="#e8f1f5">1,589 tok/s Ascend 950DT · $0.80/$3.10</text>
+        </g>
+      
+    </g>
+  
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="1120" height="420" role="img" aria-labelledby="if-t if-d">
+  <title id="if-t">2026 Frontier Model Training, Serving, and Agentic Feedback Flowchart</title>
+  <desc id="if-d">Animated five-stage flowchart from pretraining and 1M mid-training through multi-domain verifiable RL, disaggregated serving, and agentic execution with an immutable verification gate.</desc>
+  <defs>
+    <linearGradient id="if-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e202c"/>
+      <stop offset="100%" stop-color="#131c2b"/>
+    </linearGradient>
+    <marker id="if-arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#9bc2d0"/>
+    </marker>
+    <marker id="if-arr-gold" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto">
+      <path d="M0 0 7 3.5 0 7Z" fill="#fbbf24"/>
+    </marker>
+  </defs>
+  <style>
+    text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif;fill:#edf5f8}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .sub{fill:#9bb4c2;font-size:12.5px}
+    .st{fill:#162938;stroke:#35566a;stroke-width:1.4}
+    .hd{font-size:16px;font-weight:700}
+    .wire{fill:none;stroke:#7aa4b5;stroke-width:2;marker-end:url(#if-arr)}
+    .fb{fill:none;stroke:#fbbf24;stroke-width:2;stroke-dasharray:6 5;marker-end:url(#if-arr-gold)}
+    .pulse{fill:none;stroke:#2dd4bf;stroke-width:3.8;stroke-dasharray:12 120;stroke-linecap:round;animation:iflow 4s linear infinite}
+    .pulse-fb{fill:none;stroke:#fbbf24;stroke-width:3.5;stroke-dasharray:10 130;stroke-linecap:round;animation:iflow 4.5s linear infinite;animation-delay:-1.5s}
+    @keyframes iflow{from{stroke-dashoffset:12}to{stroke-dashoffset:-120}}
+    @media(prefers-reduced-motion:reduce){.pulse,.pulse-fb{display:none}}
+  </style>
+  <rect width="1120" height="420" rx="18" fill="url(#if-bg)"/>
+  <text class="mono" x="30" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">END-TO-END LIFECYCLE FLOWCHART  /  PRETRAIN → RL → SERVE → VERIFY</text>
+  <text x="30" y="68" font-size="27" font-weight="750">How a 2026 Frontier Model Is Built, Served, and Verified</text>
+
+  <!-- 5 pipeline boxes -->
+  <g transform="translate(30 105)">
+    <rect class="st" x="0" y="0" width="186" height="156" rx="12"/><rect x="0" y="0" width="186" height="5" rx="2" fill="#38bdf8"/>
+    <text class="mono" x="14" y="27" font-size="12" fill="#38bdf8">01 · PRETRAIN</text>
+    <text class="hd" x="14" y="50">Sparse Foundation</text>
+    <text class="sub" x="14" y="76">• 0.5T–2.8T MoE + ViT</text>
+    <text class="sub" x="14" y="96">• FP8 / Muon optimizer</text>
+    <text class="sub" x="14" y="116">• Hybrid KDA/DSA/mHC</text>
+    <text class="sub" x="14" y="136">• Engram / n-gram table</text>
+
+    <path class="wire" d="M187 78H215"/>
+
+    <rect class="st" x="219" y="0" width="186" height="156" rx="12"/><rect x="219" y="0" width="186" height="5" rx="2" fill="#2dd4bf"/>
+    <text class="mono" x="233" y="27" font-size="12" fill="#2dd4bf">02 · MID-TRAIN</text>
+    <text class="hd" x="233" y="50">1M Context &amp; Loop</text>
+    <text class="sub" x="233" y="76">• 24K → 192K → 1M ctx</text>
+    <text class="sub" x="233" y="96">• Repo/PDF/video data</text>
+    <text class="sub" x="233" y="116">• Optional 2× Loop gate</text>
+    <text class="sub" x="233" y="136">• Trajectory SFT warmup</text>
+
+    <path class="wire" d="M406 78H434"/>
+
+    <rect class="st" x="438" y="0" width="186" height="156" rx="12"/><rect x="438" y="0" width="186" height="5" rx="2" fill="#34d399"/>
+    <text class="mono" x="452" y="27" font-size="12" fill="#34d399">03 · POST-TRAIN</text>
+    <text class="hd" x="452" y="50">Verifiable RL+MOPD</text>
+    <text class="sub" x="452" y="76">• Async GRPO / CISPO</text>
+    <text class="sub" x="452" y="96">• 28+ domain sandboxes</text>
+    <text class="sub" x="452" y="116">• Multi-teacher MOPD</text>
+    <text class="sub" x="452" y="136">• Token-concise rewards</text>
+
+    <path class="wire" d="M625 78H653"/>
+
+    <rect class="st" x="657" y="0" width="186" height="156" rx="12"/><rect x="657" y="0" width="186" height="5" rx="2" fill="#c084fc"/>
+    <text class="mono" x="671" y="27" font-size="12" fill="#c084fc">04 · SERVING</text>
+    <text class="hd" x="671" y="50">Disaggregated Run</text>
+    <text class="sub" x="671" y="76">• Prefill / Decode split</text>
+    <text class="sub" x="671" y="96">• FP4 KV + MFlashKV</text>
+    <text class="sub" x="671" y="116">• DFly2/DSpark drafter</text>
+    <text class="sub" x="671" y="136">• Prompt cache (90%+)</text>
+
+    <path class="wire" d="M844 78H872"/>
+
+    <rect class="st" x="876" y="0" width="184" height="156" rx="12"/><rect x="876" y="0" width="184" height="5" rx="2" fill="#fbbf24"/>
+    <text class="mono" x="890" y="27" font-size="12" fill="#fbbf24">05 · AGENT LOOP</text>
+    <text class="hd" x="890" y="50">Planner + Executor</text>
+    <text class="sub" x="890" y="76">• Flagship plans steps</text>
+    <text class="sub" x="890" y="96">• $0.10 tier runs tools</text>
+    <text class="sub" x="890" y="116">• Sandboxed CLI / GUI</text>
+    <text class="sub" x="890" y="136">• Cost &amp; latency cap</text>
+
+    <!-- Animated forward signal -->
+    <path class="pulse" d="M187 78H215 M406 78H434 M625 78H653 M844 78H872" pathLength="100"/>
+
+    <!-- Immutable verification feedback loop -->
+    <rect x="275" y="196" width="510" height="72" rx="12" fill="#1a2634" stroke="#fbbf24" stroke-width="1.4"/>
+    <text class="mono" x="295" y="220" font-size="12" fill="#fbbf24">IMMUTABLE HELD-OUT VERIFICATION GATE (SEPARATES θ, H, AND COMPUTE)</text>
+    <text class="sub" x="295" y="242">Verified trajectories feed Stage 03 RL only after passing held-out evals, cost/task checks, and regression gates.</text>
+    <text class="sub" x="295" y="259">Unverified self-grades or harness-only edits do NOT update model weights θ.</text>
+
+    <path class="fb" d="M968 157V232H789"/>
+    <path class="fb" d="M275 232H115V161"/>
+    <path class="pulse-fb" d="M968 157V232H789 M275 232H115V161" pathLength="100"/>
+  </g>
+</svg>

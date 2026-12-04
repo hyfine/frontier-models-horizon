@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1132 540" width="1132" height="540" role="img" aria-labelledby="rsi-t rsi-d">
+  <title id="rsi-t">RSI Taxonomy: What Actually Updates?</title>
+  <desc id="rsi-d">Animated diagram separating Recursive Self-Improvement into Weight Post-Training, Automated Model R&amp;D, and Frozen-Base Harness Evolution above an immutable five-stage verification gate.</desc>
+  <defs>
+    <linearGradient id="rsi-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1e2b"/><stop offset="100%" stop-color="#111927"/></linearGradient>
+    <marker id="rsi-arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#9ac1cf"/></marker>
+  </defs>
+  <style>
+    text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif;fill:#eef6f9}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .muted{fill:#9bb4c2}
+    .wire{fill:none;stroke:#7aa4b5;stroke-width:2;marker-end:url(#rsi-arr)}
+    .pulse{fill:none;stroke:#2dd4bf;stroke-width:3.6;stroke-dasharray:10 115;stroke-linecap:round;animation:rflow 3.8s linear infinite}
+    @keyframes rflow{from{stroke-dashoffset:10}to{stroke-dashoffset:-115}}
+    @media(prefers-reduced-motion:reduce){.pulse{display:none}}
+  </style>
+  <rect width="1132" height="540" rx="18" fill="url(#rsi-bg)"/>
+  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  14 AUDITED SYSTEMS</text>
+  <text x="28" y="70" font-size="28" font-weight="750">Tool Use Is Not Self-Training: Separate θ, R, and H</text>
+  <text class="muted" x="28" y="94" font-size="13">Self-grading alone correlates near zero with held-out gains (Aspire: 1/30 retained). Every claim must name what updated.</text>
+
+  
+    <g transform="translate(28 116)">
+      <rect width="340" height="222" rx="13" fill="#132330" stroke="#2c485b" stroke-width="1.3"/>
+      <rect width="340" height="5" rx="2" fill="#2dd4bf"/>
+      <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#2dd4bf">ROUTE 01</text>
+      <text x="18" y="60" font-size="19" font-weight="750">Weight Post-Training (θ)</text>
+      <text class="muted" x="18" y="82" font-size="12">Updates model parameters via verified RL / distillation</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Frontis-MA1 (OpenRSI / OpenMLE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">DCE + SRCL (On-Policy Self-Distill)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">Evo² / EvoTIDE (Weight × Harness)</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">R²Orch (Skill Internalization)</text>
+    </g>
+  
+    <g transform="translate(396 116)">
+      <rect width="340" height="222" rx="13" fill="#132330" stroke="#2c485b" stroke-width="1.3"/>
+      <rect width="340" height="5" rx="2" fill="#fbbf24"/>
+      <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#fbbf24">ROUTE 02</text>
+      <text x="18" y="60" font-size="19" font-weight="750">Automated Model R&amp;D (R)</text>
+      <text class="muted" x="18" y="82" font-size="12">Agents accelerate data, recipes &amp; training of target models</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Recursive Flint (39.8B/2.5B MoE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">GAIR 801-30B-A3B (Pretrain Loop)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">CoworkOS (GLM-5.3 → Qwen3.6)</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">MiniMax M4 / Hy4 / MiMo R&amp;D Loops</text>
+    </g>
+  
+    <g transform="translate(764 116)">
+      <rect width="340" height="222" rx="13" fill="#132330" stroke="#2c485b" stroke-width="1.3"/>
+      <rect width="340" height="5" rx="2" fill="#a78bfa"/>
+      <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#a78bfa">ROUTE 03</text>
+      <text x="18" y="60" font-size="19" font-weight="750">Frozen-Base Evolution (H)</text>
+      <text class="muted" x="18" y="82" font-size="12">Base LLM stays frozen; harness, search or memory evolves</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Dream-RSI (Offline Replay Search)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">NVIDIA SoL-Pi (−49% Token Traffic)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">AReaL-RSI · SwarmRSI · RSIHub</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">Aspire Audit · CogRSI Principles</text>
+    </g>
+  
+
+  <text class="mono" x="28" y="376" font-size="12.5" fill="#fbbf24" letter-spacing="1.5">MANDATORY CLOSED-LOOP GATE (EVALUATOR MUST REMAIN OUTSIDE THE MUTABLE SURFACE)</text>
+  
+    <rect x="28" y="394" width="196" height="54" rx="10" fill="#162938" stroke="#35566a" stroke-width="1.3"/>
+    <text x="126" y="426" font-size="14.5" font-weight="700" text-anchor="middle" fill="#eef6f9">1. Hypothesize</text>
+    <path class="wire" d="M225 421H245"/>
+  
+    <rect x="248" y="394" width="196" height="54" rx="10" fill="#162938" stroke="#35566a" stroke-width="1.3"/>
+    <text x="346" y="426" font-size="14.5" font-weight="700" text-anchor="middle" fill="#eef6f9">2. Sandbox Run</text>
+    <path class="wire" d="M445 421H465"/>
+  
+    <rect x="468" y="394" width="196" height="54" rx="10" fill="#162938" stroke="#fbbf24" stroke-width="1.8"/>
+    <text x="566" y="426" font-size="14.5" font-weight="700" text-anchor="middle" fill="#fde68a">3. Immutable Eval</text>
+    <path class="wire" d="M665 421H685"/>
+  
+    <rect x="688" y="394" width="196" height="54" rx="10" fill="#162938" stroke="#35566a" stroke-width="1.3"/>
+    <text x="786" y="426" font-size="14.5" font-weight="700" text-anchor="middle" fill="#eef6f9">4. Retain / Rollback</text>
+    <path class="wire" d="M885 421H905"/>
+  
+    <rect x="908" y="394" width="196" height="54" rx="10" fill="#162938" stroke="#35566a" stroke-width="1.3"/>
+    <text x="1006" y="426" font-size="14.5" font-weight="700" text-anchor="middle" fill="#eef6f9">5. Reuse Memory</text>
+    
+  
+  <path class="wire" d="M1006 449V484H126V452"/>
+  <path class="pulse" d="M225 421H245 M445 421H465 M665 421H685 M885 421H905 M1006 449V484H126V452" pathLength="100"/>
+  <text class="muted" x="28" y="514" font-size="12.5">Epistemic rule: Higher self-score ≠ true gain · More search budget ≠ learned weights · Harness edit ≠ weight training · Bounded gain ≠ unbounded RSI.</text>
+</svg>

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 676" width="1040" height="676" role="img" aria-labelledby="hm-t hm-d">
+  <title id="hm-t">Six Architectural Pillars of the 2026 Frontier</title>
+  <desc id="hm-d">Animated technical diagram showing six core frontier LLM mechanisms in late 2026: asymmetric MoE prefill/decode split, hybrid linear and sparse attention, gated recurrent loop depth, parametric Engram and SSD KV offload, multi-domain verifiable RL with MOPD distillation, and disaggregated silicon with speculative decoding.</desc>
+  <defs>
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1e2b"/>
+      <stop offset="100%" stop-color="#111927"/>
+    </linearGradient>
+    <pattern id="hm-dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#2a4658" opacity="0.7"/>
+    </pattern>
+    <marker id="hm-arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto">
+      <path d="M0 0 6 3 0 6Z" fill="#9cc2cf"/>
+    </marker>
+    <rect id="hm-card" class="card" width="484" height="168" rx="13"/>
+  </defs>
+  <style>
+    text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif;fill:#edf5f8}
+    .card{fill:#132330;stroke:#2d4a5d;stroke-width:1.2}
+    .eyebrow,.code,.micro{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .eyebrow{fill:#7ec4cf;font-size:13px;letter-spacing:2px;font-weight:600}
+    .code{fill:var(--c);font-size:21px;font-weight:700}
+    .hd{font-size:19px;font-weight:700}
+    .micro{fill:#9fb8c5;font-size:11.5px}
+    .cap{fill:#9fb8c5;font-size:11.8px;font-family:Inter,system-ui,-apple-system,sans-serif}
+    .box{fill:#182f3f;stroke:var(--c);stroke-width:1.4}
+    .box2{fill:#1a2938;stroke:#4f7083;stroke-width:1.1}
+    .lbl{font-size:13.5px;text-anchor:middle;font-weight:600}
+    .wire,.pulse{fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .wire{stroke:#7aa3b4;stroke-width:1.8;marker-end:url(#hm-arr)}
+    .pulse{stroke:var(--c);stroke-width:3.6;stroke-dasharray:10 110;animation:flow 3.4s linear infinite;animation-delay:var(--d,0s)}
+    @keyframes flow{from{stroke-dashoffset:10}to{stroke-dashoffset:-110}}
+    @media(prefers-reduced-motion:reduce){.pulse{display:none}}
+  </style>
+  <rect width="1040" height="676" rx="18" fill="url(#hm-bg)"/>
+  <rect width="1040" height="676" rx="18" fill="url(#hm-dots)"/>
+  <text class="eyebrow" x="28" y="34">FRONTIER MODELS HORIZON  /  2026 ARCHITECTURAL CONVERGENCE</text>
+  <text x="28" y="72" font-size="31" font-weight="750">Six Mechanisms Redefining Frontier LLMs</text>
+  <text class="micro" x="28" y="96">Animated signal paths show active dataflow; static labels remain readable with reduced motion · As of 2026-12-04</text>
+
+  <!-- Card A -->
+  <g transform="translate(28 114)" style="--c:#2dd4bf;--d:0s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M1</text><text class="hd" x="58" y="33">Asymmetric Sparse MoE &amp; CED</text>
+    <text class="micro" x="18" y="55">DeepSeek-V4.1-Flash · 552B backbone · 1.5%–3% active</text>
+    <rect class="box2" x="18" y="74" width="76" height="36" rx="7"/><text class="lbl" x="56" y="97">1M Input</text>
+    <path class="wire" d="M95 92H132"/>
+    <rect class="box" x="136" y="72" width="112" height="40" rx="7"/><text class="lbl" x="192" y="90">Prefill Route</text><text class="micro" x="192" y="106" text-anchor="middle">8B active / tok</text>
+    <path class="wire" d="M249 92H286"/>
+    <rect class="box" x="290" y="72" width="112" height="40" rx="7"/><text class="lbl" x="346" y="90">Decode Route</text><text class="micro" x="346" y="106" text-anchor="middle">16B active / tok</text>
+    <path class="wire" d="M403 92H432"/>
+    <text class="lbl" x="456" y="97" fill="#2dd4bf">yₜ</text>
+    <path class="pulse" d="M95 92H132 M249 92H286 M403 92H432" pathLength="100"/>
+    <text class="cap" x="18" y="146">Phase-aware sparsity halves prefill FLOPs while preserving decode capacity</text>
+  </g>
+
+  <!-- Card B -->
+  <g transform="translate(528 114)" style="--c:#38bdf8;--d:-.55s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M2</text><text class="hd" x="58" y="33">Hybrid Linear + Sparse Global</text>
+    <text class="micro" x="18" y="55">Kimi K3.1 (69 KDA + 24 DSA) · Qwen4 · MiniMax M4</text>
+    <g transform="translate(20 75)">
+      <rect class="box" x="0" y="0" width="54" height="34" rx="6"/><text class="lbl" x="27" y="22">KDA</text>
+      <rect class="box" x="66" y="0" width="54" height="34" rx="6"/><text class="lbl" x="93" y="22">KDA</text>
+      <rect class="box" x="132" y="0" width="54" height="34" rx="6"/><text class="lbl" x="159" y="22">KDA</text>
+      <rect x="200" y="-2" width="84" height="38" rx="7" fill="#243a4d" stroke="#fbbf24" stroke-width="1.6"/><text class="lbl" x="242" y="22" fill="#fde68a">Gated DSA</text>
+      <rect class="box" x="298" y="0" width="54" height="34" rx="6"/><text class="lbl" x="325" y="22">KDA</text>
+      <rect x="366" y="-2" width="76" height="38" rx="7" fill="#1b3c4b" stroke="#38bdf8" stroke-width="1.4"/><text class="lbl" x="404" y="22">AttnRes</text>
+      <path class="wire" d="M54 17H65 M120 17H131 M186 17H199 M284 17H297 M352 17H365"/>
+      <path class="pulse" d="M0 17H442" pathLength="100"/>
+    </g>
+    <text class="cap" x="18" y="146">~75% O(1)-state linear layers + ~25% learned top-k sparse global retrieval</text>
+  </g>
+
+  <!-- Card C -->
+  <g transform="translate(28 298)" style="--c:#fbbf24;--d:-1.1s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M3</text><text class="hd" x="58" y="33">Gated Loop Transformer Depth</text>
+    <text class="micro" x="18" y="55">GLM-5.4 · First Loop flagship · 28 layers × 2 passes</text>
+    <text class="lbl" x="42" y="98">Prefix</text>
+    <path class="wire" d="M68 93H104"/>
+    <rect class="box" x="108" y="74" width="114" height="38" rx="7"/><text class="lbl" x="165" y="98">28-Layer Block</text>
+    <path class="wire" d="M223 93H258"/>
+    <rect class="box" x="262" y="74" width="90" height="38" rx="7"/><text class="lbl" x="307" y="98">+ Gate βΔ</text>
+    <path class="wire" d="M353 93H392"/>
+    <text class="lbl" x="424" y="98">Suffix</text>
+    <path id="loop-back" class="wire" d="M307 113v18H165v-16"/>
+    <path class="pulse" d="M307 113v18H165v-16" pathLength="100"/>
+    <text class="cap" x="18" y="152">Pass 1 builds global context; Pass 2 reuses sparse indices + 1 SWA window</text>
+  </g>
+
+  <!-- Card D -->
+  <g transform="translate(528 298)" style="--c:#c084fc;--d:-1.65s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M4</text><text class="hd" x="58" y="33">Engram Tables &amp; MFlashKV Offload</text>
+    <text class="micro" x="18" y="55">Qwen4 328B · DeepSeek 196B · Hy4 64B · M4 SSD</text>
+    <rect class="box" x="18" y="72" width="132" height="44" rx="7"/><text class="lbl" x="84" y="91">O(1) Engram</text><text class="cap" x="84" y="107" text-anchor="middle">Static lexical lookup</text>
+    <path class="wire" d="M151 94H188"/>
+    <rect class="box2" x="192" y="72" width="112" height="44" rx="7"/><text class="lbl" x="248" y="91">Active HBM</text><text class="cap" x="248" y="107" text-anchor="middle">Hot sparse KV</text>
+    <path class="wire" d="M305 94H342"/>
+    <rect class="box" x="346" y="72" width="118" height="44" rx="7"/><text class="lbl" x="405" y="91">MFlashKV</text><text class="cap" x="405" y="107" text-anchor="middle">Cold NVMe SSD</text>
+    <path class="pulse" d="M151 94H188 M305 94H342" pathLength="100"/>
+    <text class="cap" x="18" y="146">Decouples static factual recall &amp; cold 1M KV from scarce GPU HBM</text>
+  </g>
+
+  <!-- Card E -->
+  <g transform="translate(28 482)" style="--c:#34d399;--d:-2.2s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M5</text><text class="hd" x="58" y="33">Multi-Domain RL → MOPD Fusion</text>
+    <text class="micro" x="18" y="55">MiniMax M4 (28 experts) · MiMo V2.6 (MOPD2)</text>
+    <g transform="translate(18 68)">
+      <rect class="box2" x="0" y="0" width="94" height="22" rx="5"/><text class="cap" x="47" y="15" text-anchor="middle">Code / SWE RL</text>
+      <rect class="box2" x="0" y="27" width="94" height="22" rx="5"/><text class="cap" x="47" y="42" text-anchor="middle">GUI / 3D RL</text>
+      <rect class="box2" x="0" y="54" width="94" height="22" rx="5"/><text class="cap" x="47" y="69" text-anchor="middle">Science / Math</text>
+      <path class="wire" d="M95 11H138L165 38 M95 38H165 M95 65H138L165 38"/>
+      <rect class="box" x="169" y="16" width="122" height="44" rx="7"/><text class="lbl" x="230" y="35">MOPD Distill</text><text class="cap" x="230" y="51" text-anchor="middle">On-policy merge</text>
+      <path class="wire" d="M292 38H332"/>
+      <rect class="box" x="336" y="16" width="112" height="44" rx="7"/><text class="lbl" x="392" y="35">Unified Model</text><text class="cap" x="392" y="51" text-anchor="middle">Concise CoT</text>
+      <path class="pulse" d="M95 38H165 M292 38H332" pathLength="100"/>
+    </g>
+    <text class="cap" x="18" y="156">Parallel verifiable RL specialists fused into one token-concise model</text>
+  </g>
+
+  <!-- Card F -->
+  <g transform="translate(528 482)" style="--c:#fb7185;--d:-2.75s">
+    <use href="#hm-card"/>
+    <text class="code" x="18" y="33">M6</text><text class="hd" x="58" y="33">Disaggregated Silicon &amp; Drafters</text>
+    <text class="micro" x="18" y="55">Ergo (Trainium3SR 2,200 tok/s) · M4 (Ascend 950DT)</text>
+    <rect class="box2" x="18" y="74" width="116" height="42" rx="7"/><text class="lbl" x="76" y="92">HBM Prefill</text><text class="cap" x="76" y="108" text-anchor="middle">Trainium3 / GPU</text>
+    <path class="wire" d="M135 95H174"/>
+    <rect class="box" x="178" y="74" width="132" height="42" rx="7"/><text class="lbl" x="244" y="92">SRAM / Fast Dec</text><text class="cap" x="244" y="108" text-anchor="middle">Trainium3SR / 950DT</text>
+    <path class="wire" d="M311 95H346"/>
+    <rect class="box" x="350" y="74" width="114" height="42" rx="7"/><text class="lbl" x="407" y="92">DFly2 / DSpark</text><text class="cap" x="407" y="108" text-anchor="middle">3–7 tok/pass</text>
+    <path class="pulse" d="M135 95H174 M311 95H346" pathLength="100"/>
+    <text class="cap" x="18" y="146">Built-in drafters + SRAM decode hardware unlock 400–2,200 tok/s</text>
+  </g>
+</svg>

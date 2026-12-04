@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Frontier Models Horizon — Bilingual Atlas &amp; Observatory (2018–2026)</title>
+  <meta name="description" content="An evidence-grounded bilingual atlas & interactive observatory of frontier LLMs (2018–2026): 13 lineages, 285 verified milestones, animated architectural diagrams, swimlane timeline replay, and AA v5.0.1 Pareto economics.">
+  <meta name="theme-color" content="#0d1e2b">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-bar">
+      <a class="brand" href="#overview">
+        <img src="assets/mark.svg" width="36" height="36" alt="Frontier Models Horizon emblem">
+        <div class="brand-text">
+          <strong>FRONTIER MODELS HORIZON</strong>
+          <small id="brand-sub">Bilingual Observatory · As of 2026-12-04</small>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a class="pill-link" href="https://github.com/hyfine/frontier-models-horizon" target="_blank" rel="noreferrer">GitHub ↗</a>
+        <a class="pill-link" href="CATALOG.md" data-i18n="nav_catalog_md">Catalog MD</a>
+        <button id="lang-toggle" class="pill-btn accent" type="button" aria-label="Switch language">中文</button>
+        <button id="theme-toggle" class="pill-btn" type="button" aria-label="Toggle color theme">☀ / ☾</button>
+      </div>
+    </div>
+    <nav class="subnav" aria-label="Observatory sections">
+      <div class="shell subnav-inner" id="main-nav">
+        <a href="#overview" data-section="overview" class="active" data-i18n="tab_overview">01 Overview</a>
+        <a href="#swimlanes" data-section="swimlanes" data-i18n="tab_swimlanes">02 Swimlanes &amp; Replay</a>
+        <a href="#family-tree" data-section="family-tree" data-i18n="tab_tree">03 Family Tree</a>
+        <a href="#architectures" data-section="architectures" data-i18n="tab_arch">04 Architecture Lab</a>
+        <a href="#benchmarks" data-section="benchmarks" data-i18n="tab_bench">05 Benchmarks &amp; Pareto</a>
+        <a href="#trends" data-section="trends" data-i18n="tab_trends">06 2026–2027 Trends</a>
+        <a href="#rsi" data-section="rsi" data-i18n="tab_rsi">07 RSI Track</a>
+        <a href="#catalog" data-section="catalog" data-i18n="tab_catalog">08 Master Catalog</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="shell">
+    <!-- 01 OVERVIEW -->
+    <section id="overview" class="section hero-section">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="hero_eyebrow">EVIDENCE-GROUNDED FIELD ATLAS · 2018 — 2026-12-04</span>
+          <h1 data-i18n="hero_title">Mapping the <span>Frontier Model</span> Horizon</h1>
+          <p class="lead" data-i18n="hero_lead">
+            From 117M dense pretraining to 2.8T sparse MoE, gated Loop Transformers, million-token hybrid attention, and hardware-codesigned serving. One verified bilingual observatory separating facts, licenses, and per-task economics.
+          </p>
+          <div class="hero-cta">
+            <a class="btn-primary" href="#swimlanes" data-i18n="cta_swimlanes">Replay 2018–2026 Timeline →</a>
+            <a class="btn-ghost" href="#benchmarks" data-i18n="cta_pareto">Explore AA v5.0.1 Pareto</a>
+            <a class="btn-ghost" href="#architectures" data-i18n="cta_arch">Inspect 2026 Blueprints</a>
+          </div>
+          <div class="kpi-grid" id="hero-kpis"></div>
+        </div>
+        <figure class="plate-card hero-plate">
+          <div class="plate-bar">
+            <span class="mono" data-i18n="plate_hero_tag">FIG 01 · ANIMATED MECHANISMS</span>
+            <a href="assets/hero-frontier-flow.svg" target="_blank" rel="noreferrer" data-i18n="open_svg">Open SVG ↗</a>
+          </div>
+          <img src="assets/hero-frontier-flow.svg" alt="Six Architectural Pillars of the 2026 Frontier" width="1040" height="676">
+        </figure>
+      </div>
+
+      <!-- Interactive Decision Recommender -->
+      <div class="panel recommender-panel">
+        <div class="panel-head">
+          <div>
+            <span class="eyebrow" data-i18n="rec_eyebrow">DECISION COMPASS · DEC 2026</span>
+            <h2 data-i18n="rec_title">What Are You Optimizing For?</h2>
+          </div>
+          <div class="chip-row" id="rec-tabs" role="tablist"></div>
+        </div>
+        <div id="rec-output" class="rec-output"></div>
+      </div>
+
+      <!-- Late Nov - Dec 2026 Frontier Pulse -->
+      <div class="subsection">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-i18n="pulse_eyebrow">FRONTIER PULSE · 2026-11-04 → 2026-12-04</span>
+            <h2 data-i18n="pulse_title">What Changed in the Last 30 Days</h2>
+          </div>
+          <p class="muted" data-i18n="pulse_note">Primary-source verified breakthroughs including GPT-6.2, Gemini 4 Neon &amp; Live, GLM-5.4 Loop, MiniMax M4, Hy4 GA/flash, Amazon Ergo 1.0, and Step 5.</p>
+        </div>
+        <div id="pulse-grid" class="card-grid three-col"></div>
+      </div>
+    </section>
+
+    <!-- 02 INTERACTIVE SWIMLANES & REPLAY -->
+    <section id="swimlanes" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="sw_eyebrow">02 · SYNCHRONIZED SWIMLANES &amp; TIMELINE REPLAY</span>
+          <h2 data-i18n="sw_title">Cross-Family Release Trajectory (True Calendar Scale)</h2>
+        </div>
+        <div class="controls-row">
+          <div class="segmented" id="sw-range">
+            <button type="button" data-range="2018" data-i18n="range_all">2018–2026</button>
+            <button type="button" data-range="2023" class="active" data-i18n="range_main">2023–2026</button>
+            <button type="button" data-range="2026" data-i18n="range_2026">2026 Sprint</button>
+          </div>
+          <div class="segmented" id="sw-filter">
+            <button type="button" data-filter="all" class="active" data-i18n="flt_all">All</button>
+            <button type="button" data-filter="open" data-i18n="flt_open">Open Weights</button>
+            <button type="button" data-filter="closed" data-i18n="flt_closed">Proprietary</button>
+            <button type="button" data-filter="1m" data-i18n="flt_1m">1M+ Context</button>
+            <button type="button" data-filter="moe" data-i18n="flt_moe">MoE / Hybrid / Loop</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Replay Bar -->
+      <div class="replay-bar">
+        <button id="replay-btn" class="btn-primary sm" type="button">▶ Replay</button>
+        <input id="replay-slider" type="range" min="0" max="100" value="100" aria-label="Timeline cutoff date">
+        <div class="replay-readout">
+          <strong id="replay-date" class="mono">2026-12-04</strong>
+          <span id="replay-count" class="muted">285 models</span>
+        </div>
+        <a class="pill-link" href="assets/swimlanes-2023-2026.svg" target="_blank" rel="noreferrer" data-i18n="dl_svg">Static SVG ↗</a>
+      </div>
+
+      <div class="interactive-stage">
+        <div id="swimlane-canvas" class="svg-viewport"></div>
+        <div id="node-inspector" class="inspector-drawer" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 03 FAMILY TREE & LINEAGE EXPLORER -->
+    <section id="family-tree" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="ft_eyebrow">03 · PHYLOGENY &amp; LINEAGE DEEP DIVE</span>
+          <h2 data-i18n="ft_title">Evolutionary Family Tree &amp; 13+2 Lab Profiles</h2>
+        </div>
+        <a class="pill-link" href="assets/family-tree.svg" target="_blank" rel="noreferrer" data-i18n="open_svg">Open SVG ↗</a>
+      </div>
+
+      <figure class="plate-card">
+        <img src="assets/family-tree.svg" alt="Evolutionary Family Tree of Frontier LLMs (2018–2026)" width="1242" height="782">
+      </figure>
+
+      <div class="panel lineage-panel">
+        <div class="chip-row" id="lineage-tabs" role="tablist"></div>
+        <div id="lineage-detail" class="lineage-detail"></div>
+      </div>
+
+      <div class="subsection">
+        <h3 data-i18n="entrants_title">December 2026 Emerging Frontier Entrants</h3>
+        <div id="entrants-grid" class="card-grid two-col"></div>
+      </div>
+    </section>
+
+    <!-- 04 ARCHITECTURE LAB & LIFECYCLE FLOW -->
+    <section id="architectures" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="ar_eyebrow">04 · ARCHITECTURE LAB &amp; FLOWCHARTS</span>
+          <h2 data-i18n="ar_title">Inside the 2026 Frontier Stack: Anatomy &amp; End-to-End Flow</h2>
+        </div>
+        <div class="header-actions">
+          <a class="pill-link" href="assets/architecture-anatomy.svg" target="_blank" rel="noreferrer" data-i18n="open_anatomy">Anatomy SVG ↗</a>
+          <a class="pill-link" href="assets/inference-flow.svg" target="_blank" rel="noreferrer" data-i18n="open_flow">Flowchart SVG ↗</a>
+        </div>
+      </div>
+
+      <div id="mechanisms-grid" class="card-grid three-col"></div>
+
+      <figure class="plate-card spaced">
+        <div class="plate-bar">
+          <span class="mono" data-i18n="plate_anat_tag">FIG 04 · INTERNAL ARCHITECTURE BLUEPRINTS</span>
+          <span class="muted" data-i18n="plate_anat_sub">DeepSeek-V4.1-Flash vs GLM-5.4 Loop vs Kimi K3.1 Pro vs MiniMax M4</span>
+        </div>
+        <img src="assets/architecture-anatomy.svg" alt="Architectural Blueprints of Four Landmark 2026 Frontier Models" width="1198" height="638">
+      </figure>
+
+      <figure class="plate-card spaced">
+        <div class="plate-bar">
+          <span class="mono" data-i18n="plate_flow_tag">FIG 05 · ANIMATED LIFECYCLE FLOWCHART</span>
+          <span class="muted" data-i18n="plate_flow_sub">Pretraining → 1M Mid-Training → Verifiable RL &amp; MOPD → Disaggregated Serving → Verification Gate</span>
+        </div>
+        <img src="assets/inference-flow.svg" alt="2026 Frontier Model Training, Serving, and Agentic Feedback Flowchart" width="1120" height="420">
+      </figure>
+    </section>
+
+    <!-- 05 BENCHMARKS & PARETO OBSERVATORY -->
+    <section id="benchmarks" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="bm_eyebrow">05 · INDEPENDENT BENCHMARKS · AA INTELLIGENCE INDEX v5.0.1</span>
+          <h2 data-i18n="bm_title">Intelligence, Cost per Task &amp; Speed Pareto Frontier</h2>
+        </div>
+        <div class="controls-row">
+          <div class="segmented" id="pareto-axis">
+            <button type="button" data-axis="cost" class="active" data-i18n="axis_cost">X: $/Task (Log)</button>
+            <button type="button" data-axis="time" data-i18n="axis_time">X: Min/Task</button>
+          </div>
+          <div class="segmented" id="pareto-filter">
+            <button type="button" data-pf="all" class="active" data-i18n="flt_all">All</button>
+            <button type="button" data-pf="open" data-i18n="flt_open">Open Weights</button>
+            <button type="button" data-pf="closed" data-i18n="flt_closed">Proprietary</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="notice-banner" data-i18n="bm_notice">
+        Same $8/$40 list price ≠ same bill: on AA v5.0.1 (Dec 4, 2026), GPT-6.2 Astra scores 62.2 for $4.00/task (65.8M output tokens) while Claude Fable 5.2 scores 64.8 for $26.54/task (275M output tokens). Never compare v5.0.1 directly against legacy v4.3.2.
+      </div>
+
+      <div class="panel">
+        <div id="live-pareto" class="svg-viewport"></div>
+      </div>
+
+      <figure class="plate-card spaced">
+        <div class="plate-bar">
+          <span class="mono" data-i18n="plate_traj_tag">FIG 06 · 2018–2026 SCALING TRAJECTORY &amp; PARETO PLATE</span>
+          <a href="assets/trajectory-frontier.svg" target="_blank" rel="noreferrer" data-i18n="open_svg">Open SVG ↗</a>
+        </div>
+        <img src="assets/trajectory-frontier.svg" alt="Frontier Scaling Trajectory and Dec 2026 Pareto Map" width="1240" height="580">
+      </figure>
+
+      <div class="table-wrap">
+        <table class="data-table" id="bench-table">
+          <thead>
+            <tr>
+              <th data-sort="label" data-i18n="th_lineage">Lineage</th>
+              <th data-sort="model" data-i18n="th_config">Evaluated Configuration</th>
+              <th data-sort="score" class="num" data-i18n="th_score">AA v5.0.1 ▾</th>
+              <th data-sort="cost" class="num" data-i18n="th_cost">$/Task</th>
+              <th data-sort="timeMinutes" class="num" data-i18n="th_time">Min/Task ↓</th>
+              <th data-i18n="th_rate">API $/1M</th>
+              <th data-i18n="th_open">Open</th>
+              <th data-i18n="th_notes">Key Note</th>
+            </tr>
+          </thead>
+          <tbody id="bench-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 06 TRENDS & FALSIFIABLE CALLS -->
+    <section id="trends" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="tr_eyebrow">06 · STRATEGIC OUTLOOK · 2026–2027</span>
+          <h2 data-i18n="tr_title">Six Structural Frontier Trends &amp; Falsifiable Calls</h2>
+        </div>
+        <div class="header-actions">
+          <a class="pill-link" href="docs/trends-2026.en.md" data-i18n="doc_trends_en">Trends Essay (EN)</a>
+          <a class="pill-link" href="docs/trends-2026.zh-CN.md" data-i18n="doc_trends_zh">趋势专论 (中文)</a>
+        </div>
+      </div>
+      <div id="trends-grid" class="card-grid two-col"></div>
+    </section>
+
+    <!-- 07 RSI TRAINING TRACK -->
+    <section id="rsi" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="rsi_eyebrow">07 · SPECIAL TRACK · RECURSIVE SELF-IMPROVEMENT</span>
+          <h2 data-i18n="rsi_title">Tool Use Is Not Self-Training: 14 Audited RSI Systems</h2>
+        </div>
+        <div class="segmented" id="rsi-filter">
+          <button type="button" data-route="all" class="active" data-i18n="flt_all">All (14)</button>
+          <button type="button" data-route="weights" data-i18n="rsi_w">Weight θ (4)</button>
+          <button type="button" data-route="auto-rd" data-i18n="rsi_r">Auto R&amp;D (3)</button>
+          <button type="button" data-route="harness" data-i18n="rsi_h">Frozen Harness H (7)</button>
+        </div>
+      </div>
+
+      <figure class="plate-card">
+        <div class="plate-bar">
+          <span class="mono" data-i18n="plate_rsi_tag">FIG 07 · ANIMATED RSI VERIFICATION BOUNDARY</span>
+          <a href="assets/rsi-triad.svg" target="_blank" rel="noreferrer" data-i18n="open_svg">Open SVG ↗</a>
+        </div>
+        <img src="assets/rsi-triad.svg" alt="RSI Taxonomy: Weight Training vs Automated R&D vs Frozen-Base Harness Evolution" width="1132" height="540">
+      </figure>
+
+      <div class="panel principles-panel">
+        <h3 data-i18n="rsi_rules_title">Five Epistemic Rules for Auditing Self-Improvement Claims</h3>
+        <ol id="rsi-principles"></ol>
+      </div>
+
+      <div id="rsi-grid" class="card-grid two-col"></div>
+    </section>
+
+    <!-- 08 MASTER CATALOG, GLOSSARY & METHODOLOGY -->
+    <section id="catalog" class="section">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow" data-i18n="cat_eyebrow">08 · SEARCHABLE EVIDENCE LEDGER</span>
+          <h2 data-i18n="cat_title">Complete Master Catalog (285 Verified Releases)</h2>
+        </div>
+        <div class="header-actions">
+          <a class="pill-link" href="data/models.json" download>models.json</a>
+          <a class="pill-link" href="data/models.csv" download>models.csv</a>
+          <a class="pill-link" href="data/benchmarks.json" download>benchmarks.json</a>
+          <a class="pill-link" href="EVIDENCE.md">EVIDENCE.md</a>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <input id="cat-search" type="search" placeholder="Search model, architecture (KDA, Loop, Engram, MoE), year, feature…" aria-label="Search models">
+        <select id="cat-family" aria-label="Filter by lineage"></select>
+        <select id="cat-arch" aria-label="Filter by architecture">
+          <option value="all">All Architectures</option>
+          <option value="Loop-MoE">Loop-MoE</option>
+          <option value="Hybrid-MoE">Hybrid / Sparse MoE</option>
+          <option value="MoE">MoE</option>
+          <option value="Dense">Dense</option>
+          <option value="Undisclosed">Undisclosed</option>
+        </select>
+        <select id="cat-access" aria-label="Filter by access">
+          <option value="all">All Access</option>
+          <option value="open">Open Weights Only</option>
+          <option value="closed">Proprietary / Pending</option>
+        </select>
+        <span id="cat-count" class="mono muted"></span>
+      </div>
+
+      <div class="table-wrap catalog-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th data-i18n="th_date">Date</th>
+              <th data-i18n="th_lineage">Lineage</th>
+              <th data-i18n="th_model">Model</th>
+              <th data-i18n="th_params">Total / Active</th>
+              <th data-i18n="th_arch">Architecture</th>
+              <th data-i18n="th_ctx">Context</th>
+              <th data-i18n="th_access">Access / License</th>
+              <th data-i18n="th_feat">Key Feature &amp; Evidence</th>
+              <th data-i18n="th_src">Sources</th>
+            </tr>
+          </thead>
+          <tbody id="cat-tbody"></tbody>
+        </table>
+      </div>
+
+      <details class="accordion" id="glossary-box">
+        <summary data-i18n="gloss_title">Frontier Architecture &amp; Benchmark Glossary (18 Core Terms)</summary>
+        <div id="glossary-grid" class="glossary-grid"></div>
+      </details>
+
+      <details class="accordion" id="method-box">
+        <summary data-i18n="method_title">Methodology, Inclusion Rules &amp; Epistemic Boundaries</summary>
+        <ol id="method-list" class="method-list"></ol>
+      </details>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>
+        <strong>FRONTIER MODELS HORIZON</strong> · <span class="mono">Snapshot 2026-12-04</span>
+        <p class="muted" data-i18n="footer_note">Independent evidence-grounded synthesis by hyfine. Text &amp; diagrams CC BY 4.0 · Code MIT · Linked model weights retain vendor licenses.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/hyfine/frontier-models-horizon" target="_blank" rel="noreferrer">Repository</a>
+        <a href="README.md">README (EN)</a>
+        <a href="README.zh-CN.md">README (中文)</a>
+        <a href="EVIDENCE.md">Evidence</a>
+        <a href="CITATION.cff">Citation</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="tooltip" class="floating-tooltip" hidden></div>
+
+  <script src="assets/bundle.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
