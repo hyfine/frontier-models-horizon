@@ -1,0 +1,23 @@
+name: Data / License / Evidence Correction
+description: Report a factual, date-precision, licensing, or benchmark discrepancy with primary-source evidence.
+labels: ["correction"]
+body:
+  - type: input
+    id: record_id
+    attributes:
+      label: Affected Record ID / File
+      placeholder: "e.g., hy4 in data/models-seed.json"
+    validations:
+      required: true
+  - type: textarea
+    id: discrepancy
+    attributes:
+      label: What is inaccurate or outdated?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary Source Evidence (HTTPS)
+    validations:
+      required: true

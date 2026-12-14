@@ -10,11 +10,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Verify data schema, generated catalog, and exports
-        run: node scripts/build.mjs --check
+      - name: Verify schema, SVGs, exports, catalog, glossary & README sync
+        run: npm run check
+      - name: Run unit & determinism test suite
+        run: npm test
+      - name: Run repository health & internal link audit
+        run: npm run audit:health
       - name: Syntax-check scripts and client JS
         run: |
           node --check scripts/build.mjs
           node --check scripts/render-svgs.mjs
+          node --check scripts/audit-health.mjs
           node --check assets/app.js
           node --check assets/bundle.js

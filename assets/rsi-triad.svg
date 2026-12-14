@@ -15,7 +15,7 @@
     @media(prefers-reduced-motion:reduce){.pulse{display:none}}
   </style>
   <rect width="1132" height="540" rx="18" fill="url(#rsi-bg)"/>
-  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  14 AUDITED SYSTEMS</text>
+  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  18 AUDITED SYSTEMS (2026-12-14)</text>
   <text x="28" y="70" font-size="28" font-weight="750">Tool Use Is Not Self-Training: Separate θ, R, and H</text>
   <text class="muted" x="28" y="94" font-size="13">Self-grading alone correlates near zero with held-out gains (Aspire: 1/30 retained). Every claim must name what updated.</text>
 
@@ -26,7 +26,7 @@
       <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#2dd4bf">ROUTE 01</text>
       <text x="18" y="60" font-size="19" font-weight="750">Weight Post-Training (θ)</text>
       <text class="muted" x="18" y="82" font-size="12">Updates model parameters via verified RL / distillation</text>
-      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Frontis-MA1 (OpenRSI / OpenMLE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">DCE + SRCL (On-Policy Self-Distill)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">Evo² / EvoTIDE (Weight × Harness)</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">R²Orch (Skill Internalization)</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Frontis-MA1 (OpenRSI / OpenMLE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">RSI-Env (H0/M0 → H1/M1 Self-Loop)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">Evo² / EvoTIDE · DCE + SRCL</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">R²Orch (Skill Internalization)</text>
     </g>
   
     <g transform="translate(396 116)">
@@ -35,7 +35,7 @@
       <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#fbbf24">ROUTE 02</text>
       <text x="18" y="60" font-size="19" font-weight="750">Automated Model R&amp;D (R)</text>
       <text class="muted" x="18" y="82" font-size="12">Agents accelerate data, recipes &amp; training of target models</text>
-      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Recursive Flint (39.8B/2.5B MoE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">GAIR 801-30B-A3B (Pretrain Loop)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">CoworkOS (GLM-5.3 → Qwen3.6)</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">MiniMax M4 / Hy4 / MiMo R&amp;D Loops</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Recursive Flint (39.8B/2.5B MoE)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">GAIR 801-30B-A3B (Pretrain Loop)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">CoworkOS (GLM-5.3 → Qwen3.6)</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">RSI-Dojo (+16.9 PostTrainBench)</text>
     </g>
   
     <g transform="translate(764 116)">
@@ -43,8 +43,8 @@
       <rect width="340" height="5" rx="2" fill="#a78bfa"/>
       <text class="mono" x="18" y="34" font-size="13" font-weight="700" fill="#a78bfa">ROUTE 03</text>
       <text x="18" y="60" font-size="19" font-weight="750">Frozen-Base Evolution (H)</text>
-      <text class="muted" x="18" y="82" font-size="12">Base LLM stays frozen; harness, search or memory evolves</text>
-      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">Dream-RSI (Offline Replay Search)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">NVIDIA SoL-Pi (−49% Token Traffic)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">AReaL-RSI · SwarmRSI · RSIHub</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">Aspire Audit · CogRSI Principles</text>
+      <text class="muted" x="18" y="82" font-size="12">Base LLM stays frozen; harness, infra or search evolves</text>
+      <rect x="18" y="98" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="113" font-size="12.5" fill="#deedf3">InfraRSI (1.83× Training MFU)</text><rect x="18" y="126" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="141" font-size="12.5" fill="#deedf3">NVIDIA SoL-Pi (−49% Token Traffic)</text><rect x="18" y="154" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="169" font-size="12.5" fill="#deedf3">Dream-RSI · AReaL-RSI · SwarmRSI</text><rect x="18" y="182" width="304" height="22" rx="5" fill="#192e3d"/><text x="28" y="197" font-size="12.5" fill="#deedf3">Aspire · CogRSI · Causal-RSI · RSIHub</text>
     </g>
   
 

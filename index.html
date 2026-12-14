@@ -4,7 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Frontier Models Horizon — Bilingual Atlas &amp; Observatory (2018–2026)</title>
-  <meta name="description" content="An evidence-grounded bilingual atlas & interactive observatory of frontier LLMs (2018–2026): 13 lineages, 285 verified milestones, animated architectural diagrams, swimlane timeline replay, and AA v5.0.1 Pareto economics.">
+  <meta name="description" content="An evidence-grounded bilingual atlas & interactive observatory of frontier LLMs (2018–2026): 13+3 lineages, 287 verified milestones, animated architecture & flow diagrams, swimlane timeline replay, and AA v5.0.2 Pareto economics.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Frontier Models Horizon — Bilingual Atlas & Observatory (2018–2026)">
+  <meta property="og:description" content="Evidence-grounded bilingual atlas of frontier LLMs: 13 core lineages + 3 late-2026 entrants, 287 verified milestones, 18 RSI audits, and AA v5.0.2 $/task Pareto frontier.">
+  <meta property="og:url" content="https://hyfine.github.io/frontier-models-horizon/">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0d1e2b">
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
@@ -18,7 +23,7 @@
         <img src="assets/mark.svg" width="36" height="36" alt="Frontier Models Horizon emblem">
         <div class="brand-text">
           <strong>FRONTIER MODELS HORIZON</strong>
-          <small id="brand-sub">Bilingual Observatory · As of 2026-12-04</small>
+          <small id="brand-sub">Bilingual Observatory · As of 2026-12-14</small>
         </div>
       </a>
       <div class="header-actions">
@@ -173,6 +178,11 @@
 
       <div id="mechanisms-grid" class="card-grid three-col"></div>
 
+      <div class="subsection">
+        <h3 data-i18n="blueprints_title">Four Landmark 2026 Architecture Blueprints</h3>
+        <div id="blueprints-grid" class="card-grid two-col"></div>
+      </div>
+
       <figure class="plate-card spaced">
         <div class="plate-bar">
           <span class="mono" data-i18n="plate_anat_tag">FIG 04 · INTERNAL ARCHITECTURE BLUEPRINTS</span>
@@ -268,10 +278,10 @@
           <h2 data-i18n="rsi_title">Tool Use Is Not Self-Training: 14 Audited RSI Systems</h2>
         </div>
         <div class="segmented" id="rsi-filter">
-          <button type="button" data-route="all" class="active" data-i18n="flt_all">All (14)</button>
-          <button type="button" data-route="weights" data-i18n="rsi_w">Weight θ (4)</button>
-          <button type="button" data-route="auto-rd" data-i18n="rsi_r">Auto R&amp;D (3)</button>
-          <button type="button" data-route="harness" data-i18n="rsi_h">Frozen Harness H (7)</button>
+          <button type="button" data-route="all" class="active" data-i18n="rsi_all">All</button>
+          <button type="button" data-route="weights" data-i18n="rsi_w">Weight θ</button>
+          <button type="button" data-route="auto-rd" data-i18n="rsi_r">Auto R&amp;D</button>
+          <button type="button" data-route="harness" data-i18n="rsi_h">Frozen Harness H</button>
         </div>
       </div>
 
@@ -359,7 +369,7 @@
   <footer class="site-footer">
     <div class="shell footer-inner">
       <div>
-        <strong>FRONTIER MODELS HORIZON</strong> · <span class="mono">Snapshot 2026-12-04</span>
+        <strong>FRONTIER MODELS HORIZON</strong> · <span id="footer-snapshot" class="mono">Snapshot 2026-12-14</span>
         <p class="muted" data-i18n="footer_note">Independent evidence-grounded synthesis by hyfine. Text &amp; diagrams CC BY 4.0 · Code MIT · Linked model weights retain vendor licenses.</p>
       </div>
       <div class="footer-links">

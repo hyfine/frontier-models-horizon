@@ -2,6 +2,14 @@
   const DATA = window.HORIZON_DATA;
   if (!DATA) return;
 
+  const aaVer = DATA.benchmarks.version;
+  const rsiCounts = {
+    all: DATA.rsiData.entries.length,
+    weights: DATA.rsiData.entries.filter(e => e.route === 'weights').length,
+    autoRd: DATA.rsiData.entries.filter(e => e.route === 'auto-rd').length,
+    harness: DATA.rsiData.entries.filter(e => e.route === 'harness').length
+  };
+
   const I18N = {
     en: {
       brand_sub: `Bilingual Observatory · As of ${DATA.asOf}`,
@@ -18,50 +26,51 @@
       hero_title: 'Mapping the <span>Frontier Model</span> Horizon',
       hero_lead: 'From 117M dense pretraining to 2.8T sparse MoE, gated Loop Transformers, million-token hybrid attention, and hardware-codesigned serving. One verified bilingual observatory separating facts, licenses, and per-task economics.',
       cta_swimlanes: 'Replay 2018–2026 Timeline →',
-      cta_pareto: 'Explore AA v5.0.1 Pareto',
+      cta_pareto: `Explore AA v${aaVer} Pareto`,
       cta_arch: 'Inspect 2026 Blueprints',
       plate_hero_tag: 'FIG 01 · ANIMATED MECHANISMS',
       open_svg: 'Open SVG ↗',
-      rec_eyebrow: 'DECISION COMPASS · DEC 2026',
+      rec_eyebrow: `DECISION COMPASS · ${DATA.asOf}`,
       rec_title: 'What Are You Optimizing For?',
-      pulse_eyebrow: 'FRONTIER PULSE · 2026-11-04 → 2026-12-04',
+      pulse_eyebrow: `FRONTIER PULSE · ${DATA.pulseWindow.from} → ${DATA.pulseWindow.through}`,
       pulse_title: 'What Changed in the Last 30 Days',
-      pulse_note: 'Primary-source verified breakthroughs including GPT-6.2, Gemini 4 Neon & Live, GLM-5.4 Loop, MiniMax M4, Hy4 GA/flash, Amazon Ergo 1.0, and Step 5.',
+      pulse_note: 'Primary-source verified breakthroughs including GPT-6.3 Astra, Qwen4-35B-A3B, MiniMax M4 & GLM-5.4 AA v5.0.2 scores, Hy4 license update, Gemini 4 Live, Amazon Ergo 1.0, Step 5, and Inkling 2.',
       sw_eyebrow: '02 · SYNCHRONIZED SWIMLANES & TIMELINE REPLAY',
       sw_title: 'Cross-Family Release Trajectory (True Calendar Scale)',
       range_all: '2018–2026', range_main: '2023–2026', range_2026: '2026 Sprint',
       flt_all: 'All', flt_open: 'Open Weights', flt_closed: 'Proprietary', flt_1m: '1M+ Context', flt_moe: 'MoE / Hybrid / Loop',
       dl_svg: 'Static SVG ↗',
       ft_eyebrow: '03 · PHYLOGENY & LINEAGE DEEP DIVE',
-      ft_title: 'Evolutionary Family Tree & 13+2 Lab Profiles',
-      entrants_title: 'December 2026 Emerging Frontier Entrants',
+      ft_title: `Evolutionary Family Tree & ${DATA.families.length}+${DATA.entrants.length} Lab Profiles`,
+      entrants_title: 'Late-2026 Emerging Frontier Entrants',
       ar_eyebrow: '04 · ARCHITECTURE LAB & FLOWCHARTS',
       ar_title: 'Inside the 2026 Frontier Stack: Anatomy & End-to-End Flow',
+      blueprints_title: 'Four Landmark 2026 Architecture Blueprints',
       open_anatomy: 'Anatomy SVG ↗', open_flow: 'Flowchart SVG ↗',
       plate_anat_tag: 'FIG 04 · INTERNAL ARCHITECTURE BLUEPRINTS',
       plate_anat_sub: 'DeepSeek-V4.1-Flash vs GLM-5.4 Loop vs Kimi K3.1 Pro vs MiniMax M4',
       plate_flow_tag: 'FIG 05 · ANIMATED LIFECYCLE FLOWCHART',
       plate_flow_sub: 'Pretraining → 1M Mid-Training → Verifiable RL & MOPD → Disaggregated Serving → Verification Gate',
-      bm_eyebrow: '05 · INDEPENDENT BENCHMARKS · AA INTELLIGENCE INDEX v5.0.1',
+      bm_eyebrow: `05 · INDEPENDENT BENCHMARKS · AA INTELLIGENCE INDEX v${aaVer}`,
       bm_title: 'Intelligence, Cost per Task & Speed Pareto Frontier',
       axis_cost: 'X: $/Task (Log)', axis_time: 'X: Min/Task',
-      bm_notice: 'Same $8/$40 list price ≠ same bill: on AA v5.0.1 (Dec 4, 2026), GPT-6.2 Astra scores 62.2 for $4.00/task (65.8M output tokens) while Claude Fable 5.2 scores 64.8 for $26.54/task (275M output tokens). Never compare v5.0.1 directly against legacy v4.3.2.',
+      bm_notice: `Same $8/$40 list price ≠ same bill: on AA v${aaVer} (${DATA.asOf}), GPT-6.3 Astra scores 64.0 for $6.13/task (GPT-6.2 Astra: 62.2 for $4.00/task) while Claude Fable 5.2 scores 64.8 for $26.54/task. Never compare v5 directly against legacy v4.3.2.`,
       plate_traj_tag: 'FIG 06 · 2018–2026 SCALING TRAJECTORY & PARETO PLATE',
-      th_lineage: 'Lineage', th_config: 'Evaluated Configuration', th_score: 'AA v5.0.1', th_cost: '$/Task',
+      th_lineage: 'Lineage', th_config: 'Evaluated Configuration', th_score: `AA v${aaVer}`, th_cost: '$/Task',
       th_time: 'Min/Task ↓', th_rate: 'API $/1M', th_open: 'Open', th_notes: 'Key Note',
       tr_eyebrow: '06 · STRATEGIC OUTLOOK · 2026–2027',
       tr_title: 'Six Structural Frontier Trends & Falsifiable Calls',
       doc_trends_en: 'Trends Essay (EN)', doc_trends_zh: '趋势专论 (中文)',
       rsi_eyebrow: '07 · SPECIAL TRACK · RECURSIVE SELF-IMPROVEMENT',
-      rsi_title: 'Tool Use Is Not Self-Training: 14 Audited RSI Systems',
-      rsi_w: 'Weight θ (4)', rsi_r: 'Auto R&D (3)', rsi_h: 'Frozen Harness H (7)',
+      rsi_title: `Tool Use Is Not Self-Training: ${rsiCounts.all} Audited RSI Systems`,
+      rsi_all: `All (${rsiCounts.all})`, rsi_w: `Weight θ (${rsiCounts.weights})`, rsi_r: `Auto R&D (${rsiCounts.autoRd})`, rsi_h: `Frozen Harness H (${rsiCounts.harness})`,
       plate_rsi_tag: 'FIG 07 · ANIMATED RSI VERIFICATION BOUNDARY',
       rsi_rules_title: 'Five Epistemic Rules for Auditing Self-Improvement Claims',
       cat_eyebrow: '08 · SEARCHABLE EVIDENCE LEDGER',
       cat_title: `Complete Master Catalog (${DATA.models.length} Verified Releases)`,
       th_date: 'Date', th_model: 'Model', th_params: 'Total / Active', th_arch: 'Architecture',
       th_ctx: 'Context', th_access: 'Access / License', th_feat: 'Key Feature & Evidence', th_src: 'Sources',
-      gloss_title: 'Frontier Architecture & Benchmark Glossary (18 Core Terms)',
+      gloss_title: `Frontier Architecture & Benchmark Glossary (${DATA.glossary.length} Core Terms)`,
       method_title: 'Methodology, Inclusion Rules & Epistemic Boundaries',
       footer_note: 'Independent evidence-grounded synthesis by hyfine. Text & diagrams CC BY 4.0 · Code MIT · Linked model weights retain vendor licenses.'
     },
@@ -80,147 +89,67 @@
       hero_title: '测绘<span>前沿大模型</span>演进视界',
       hero_lead: '从 117M 稠密预训练到 2.8T 稀疏 MoE、门控 Loop Transformer、百万窗口线性-稀疏混合注意力与软硬协同推理。一座把版本日期、许可证边界与单任务经济学彻底讲清的中英双语观测站。',
       cta_swimlanes: '回放 2018–2026 发版轨迹 →',
-      cta_pareto: '查看 AA v5.0.1 帕累托前沿',
+      cta_pareto: `查看 AA v${aaVer} 帕累托前沿`,
       cta_arch: '拆解 2026 核心架构蓝图',
       plate_hero_tag: '图 01 · 2026 六大前沿机制动态图',
       open_svg: '查看高清 SVG ↗',
-      rec_eyebrow: '选型罗盘 · 2026 年 12 月',
+      rec_eyebrow: `选型罗盘 · ${DATA.asOf}`,
       rec_title: '你的工程场景优先优化什么？',
-      pulse_eyebrow: '前沿脉搏 · 2026-11-04 → 2026-12-04',
+      pulse_eyebrow: `前沿脉搏 · ${DATA.pulseWindow.from} → ${DATA.pulseWindow.through}`,
       pulse_title: '最近 30 天重磅发布与格局变化',
-      pulse_note: '全部核验至一手公告与独立评测：涵盖 GPT-6.2、Gemini 4 Neon & Live、GLM-5.4 Loop、MiniMax M4、腾讯 Hy4 正式版/flash、Amazon Ergo 1.0 与阶跃 Step 5。',
+      pulse_note: '全部核验至一手公告与独立评测：涵盖 GPT-6.3 Astra、Qwen4-35B-A3B、MiniMax M4 与 GLM-5.4 AA v5.0.2 实测分、Hy4 许可变更、Gemini 4 Live、Amazon Ergo 1.0、Step 5 与 Inkling 2。',
       sw_eyebrow: '02 · 跨系列同步泳道图与时间回放',
       sw_title: '13 大系列真实时间轴发版泳道',
       range_all: '2018–2026 全史', range_main: '2023–2026 主线', range_2026: '2026 冲刺',
       flt_all: '全部', flt_open: '开放权重', flt_closed: '闭源 API', flt_1m: '1M+ 窗口', flt_moe: 'MoE / 混合 / Loop',
       dl_svg: '静态高清 SVG ↗',
       ft_eyebrow: '03 · 演化家族树与厂商档案',
-      ft_title: '前沿大模型演化家族树（13 核心系列 + 2 新晋势力）',
-      entrants_title: '2026 年 12 月新晋前沿势力专栏',
+      ft_title: `前沿大模型演化家族树（${DATA.families.length} 核心系列 + ${DATA.entrants.length} 新晋势力）`,
+      entrants_title: '2026 年底新晋前沿势力专栏',
       ar_eyebrow: '04 · 架构对比图与端到端流程图',
       ar_title: '2026 前沿技术栈拆解：内部解剖与全链路闭环',
+      blueprints_title: '四大 2026 标志性前沿架构卡片',
       open_anatomy: '架构解剖 SVG ↗', open_flow: '全链路流程图 SVG ↗',
       plate_anat_tag: '图 04 · 四大 2026 标志性架构内部对比',
       plate_anat_sub: 'DeepSeek-V4.1-Flash vs GLM-5.4 Loop vs Kimi K3.1 Pro vs MiniMax M4',
       plate_flow_tag: '图 05 · 动态全生命周期流程图',
       plate_flow_sub: '预训练 → 1M 中期扩展 → 多领域可验证 RL & MOPD → 异构分离服务 → 不可篡改验证门禁',
-      bm_eyebrow: '05 · 独立评测快照 · AA INTELLIGENCE INDEX v5.0.1',
+      bm_eyebrow: `05 · 独立评测快照 · AA INTELLIGENCE INDEX v${aaVer}`,
       bm_title: '智能度 × 单任务成本 × 耗时帕累托前沿',
       axis_cost: '横轴：美元/任务（对数）', axis_time: '横轴：分钟/任务',
-      bm_notice: '同样 $8/$40 单价，账单相差 6.6 倍：在 2026-12-04 AA v5.0.1 中，GPT-6.2 Astra 拿到 62.2 分仅花 $4.00/任务（6580 万输出 token），Claude Fable 5.2 拿到 64.8 分花 $26.54/任务（2.75 亿输出 token）。严禁与旧版 v4.3.2 直接相减。',
+      bm_notice: `同样 $8/$40 单价，账单相差 4–6 倍：在 ${DATA.asOf} AA v${aaVer} 中，GPT-6.3 Astra 拿到 64.0 分仅花 $6.13/任务（6.2 为 $4.00），Claude Fable 5.2 拿到 64.8 分花 $26.54/任务。严禁与旧版 v4.3.2 直接相减。`,
       plate_traj_tag: '图 06 · 2018–2026 扩展轨迹与帕累托全景图',
-      th_lineage: '系列', th_config: '评测配置', th_score: 'AA v5.0.1', th_cost: '美元/任务',
+      th_lineage: '系列', th_config: '评测配置', th_score: `AA v${aaVer}`, th_cost: '美元/任务',
       th_time: '分钟/任务 ↓', th_rate: 'API 单价', th_open: '开放权重', th_notes: '关键说明',
       tr_eyebrow: '06 · 前沿趋势研判 · 2026–2027',
       tr_title: '六大结构性趋势与可证伪工程判断',
       doc_trends_en: '英文趋势专论', doc_trends_zh: '中文趋势专论',
       rsi_eyebrow: '07 · 专题审计 · 递归自我改进（RSI）',
-      rsi_title: '模型会用工具，不等于模型会训练自己（14 项实证审计）',
-      rsi_w: '权重训练 θ (4)', rsi_r: '自动化研发 (3)', rsi_h: '冻结底座框架 H (7)',
+      rsi_title: `模型会用工具，不等于模型会训练自己（${rsiCounts.all} 项实证审计）`,
+      rsi_all: `全部 (${rsiCounts.all})`, rsi_w: `权重训练 θ (${rsiCounts.weights})`, rsi_r: `自动化研发 (${rsiCounts.autoRd})`, rsi_h: `冻结底座框架 H (${rsiCounts.harness})`,
       plate_rsi_tag: '图 07 · 动态 RSI 三路线与验证门禁图',
       rsi_rules_title: '审视“自我改进”宣称的五条硬边界',
       cat_eyebrow: '08 · 可检索全量证据库',
       cat_title: `全量发版总表（${DATA.models.length} 个核验节点）`,
       th_date: '日期', th_lineage: '系列', th_model: '模型 / 版本', th_params: '总参 / 激活', th_arch: '架构',
       th_ctx: '窗口', th_access: '开放与许可', th_feat: '核心特征与证据说明', th_src: '来源',
-      gloss_title: '前沿架构与评测术语词表（18 个高频核心词）',
+      gloss_title: `前沿架构与评测术语词表（${DATA.glossary.length} 个高频核心词）`,
       method_title: '口径说明、收录边界与证据规范',
       footer_note: 'hyfine 独立整理的证据驱动前沿图谱。正文与原创图表 CC BY 4.0 · 代码 MIT · 外链模型权重沿用原厂许可。'
     }
   };
 
-  const RECOMMENDATIONS = [
-    {
-      id: 'max-iq',
-      label: { en: 'Max Intelligence', zh: '极致能力上限' },
-      pick: {
-        en: 'Claude Fable 5.2 (AA 64.8) · GPT-6.2 Astra (AA 62.2) · Gemini 4 Neon (AA 61.5)',
-        zh: 'Claude Fable 5.2（AA 64.8）· GPT-6.2 Astra（62.2）· Gemini 4 Neon（61.5）'
-      },
-      why: {
-        en: 'Fable 5.2 sets the absolute reasoning & formal-verification ceiling with $0.20 cache reads and flat 1M pricing. GPT-6.2 Astra trails by 2.6 pts at 1/6th the per-task bill ($4.00 vs $26.54) and 3.5× faster task completion (11.5 min).',
-        zh: 'Fable 5.2 稳居推理与长程重构天花板（缓存读 $0.20、1M 无阶梯加价）；GPT-6.2 Astra 仅差 2.6 分但单任务便宜逾 6 倍（$4.00 vs $26.54）且快 3.5 倍（11.5 分钟）。'
-      },
-      caution: {
-        en: 'Do not judge cost by $/1M token rate alone—measure total solved-task cost under your actual agent harness and prompt cache hit rate.',
-        zh: '切勿只看每百万 token 标价——务必在真实 Agent harness 与缓存命中率下实测“每通过任务美元成本”。'
-      }
-    },
-    {
-      id: 'best-value',
-      label: { en: 'Best $/Task Coding', zh: '最高性价比编程' },
-      pick: {
-        en: 'GPT-6.2 Sol ($1.86/task, AA 57.3) · DeepSeek-V4.1-Flash ($0.60/task) · MiMo-V2.6-Pro ($0.26/task)',
-        zh: 'GPT-6.2 Sol（$1.86/任务，57.3）· DeepSeek-V4.1-Flash（$0.60）· MiMo-V2.6-Pro（$0.26）'
-      },
-      why: {
-        en: 'GPT-6.2 Sol delivers prior-flagship intelligence in 7.9 min/task. For ultra-high-volume open/low-cost loops, DeepSeek-V4.1-Flash (8B prefill / 16B decode) and MiMo-V2.6-Pro cut task bills by 10×–40×.',
-        zh: 'GPT-6.2 Sol 以 7.9 分钟/任务追平上代旗舰；超大并发与开放低价链路中，DeepSeek V4.1-Flash（8B 预填/16B 解码）与 MiMo-V2.6-Pro 将单任务成本再压低 10–40 倍。'
-      },
-      caution: {
-        en: 'Pair a flagship planner (Opus 5.5 / Astra / Neon) with a $0.10–$0.28 executor (Muse Ember / Hy4 flash / Haiku 5.5) for multi-step repos.',
-        zh: '多步仓库任务强烈建议“旗舰规划 + 轻量高频执行（Muse Ember / Hy4 flash / Haiku 5.5）”分层路由。'
-      }
-    },
-    {
-      id: 'open-weights',
-      label: { en: 'Self-Hosted Open Weights', zh: '私有化开放权重' },
-      pick: {
-        en: 'Kimi K3.1 Pro (AA 46.6, #1 Open) · Amazon Ergo 1.0 (AA 38, #1 US Open) · Tencent Hy4 / DeepSeek V4.1 / MiMo V2.6 (Apache-2.0 / MIT)',
-        zh: 'Kimi K3.1 Pro（AA 46.6，全球开放第一）· Amazon Ergo 1.0（38，美国第一）· 腾讯 Hy4 / DeepSeek V4.1 / MiMo V2.6（MIT / Apache-2.0）'
-      },
-      why: {
-        en: 'Kimi K3.1 Pro (2.8T/104B) leads global open intelligence; Amazon Ergo (1.1T/55B) leads US open weights. Need strict OSI-permissive terms? Choose MIT (DeepSeek V4.1, MiMo V2.6, GLM-5.3-Flash) or Apache-2.0 (Tencent Hy4, Gemma 4, Muse Glimmer).',
-        zh: '追求最高能力选 Kimi K3.1 Pro（2.8T/104B）或 Amazon Ergo（1.1T/55B）；若法务要求纯宽松开源许可，优先选 MIT（DeepSeek V4.1、MiMo V2.6、GLM-5.3-Flash）或 Apache-2.0（腾讯 Hy4、Gemma 4）。'
-      },
-      caution: {
-        en: 'Check license clauses before commercial hosting: Mistral Large 4 restricts MaaS, and MiniMax M4 / Step 5 weights are still pending release as of Dec 4, 2026.',
-        zh: '商用托管务必核查许可：Mistral Large 4 限制商业 MaaS，MiniMax M4 与 Step 5 权重截至 2026-12-04 尚未公开下载。'
-      }
-    },
-    {
-      id: 'multimodal',
-      label: { en: '1M Multimodal & Voice', zh: '百万全模态与实时语音' },
-      pick: {
-        en: 'Gemini 4 Neon & Live · MiniMax M4 · Step 5 · MiMo-V2.6 · Qwen4-Max',
-        zh: 'Gemini 4 Neon & Live · MiniMax M4 · Step 5 · MiMo-V2.6 · Qwen4-Max'
-      },
-      why: {
-        en: 'Gemini 4 Neon leads dense PDF/video/image analysis at $3/$15 with 95% cache discount, while Gemini 4 Live unifies sub-second voice and background thinking. Step 5 (8.1 min/task) and MiniMax M4 bring strong native image+video coding & 3D.',
-        zh: 'Gemini 4 Neon 领跑高密度 PDF/图文/视频分析（95% 缓存折扣），Gemini 4 Live 实现实时语音+后台异步思考合一；Step 5（8.1 分钟）与 MiniMax M4 在多图/视频与 3D 编码表现突出。'
-      },
-      caution: {
-        en: 'Gemini 4 shares one 1,048,576 window across input and output; verify video frame-rate sampling and max output caps per endpoint.',
-        zh: 'Gemini 4 输入输出共享 1M 总窗口；视频抽帧率与单次输出上限需按实际端点核验。'
-      }
-    },
-    {
-      id: 'edge-loop',
-      label: { en: 'Edge & Arch Research', zh: '端侧本地与架构研究' },
-      pick: {
-        en: 'Gemma 4 (26B/A4B & E4B) · Muse Glimmer 30B · Qwen3.8-27B · GLM-5.4 (Loop) · Hy4 flash (Engram)',
-        zh: 'Gemma 4（26B/A4B 与 E4B）· Muse Glimmer 30B · Qwen3.8-27B · GLM-5.4（Loop 架构）· Hy4 flash（Engram）'
-      },
-      why: {
-        en: 'For single-GPU local agents, Apache-2.0 Gemma 4, Muse Glimmer 30B, and Qwen3.8-27B provide strong tool use. For frontier systems research, study GLM-5.4 (2-pass Loop), DeepSeek V4.1 (CED+Engram), and Hy4 flash (6× KV reduction).',
-        zh: '单卡本地部署首选 Apache-2.0 的 Gemma 4、Muse Glimmer 30B 与 Qwen3.8-27B；系统与架构前沿研究重点关注 GLM-5.4（2 轮 Loop）、DeepSeek V4.1（CED）与 Hy4 flash（6× KV 压缩）。'
-      },
-      caution: {
-        en: 'Active parameter count alone does not predict single-card throughput—check total VRAM footprint including Engram/n-gram tables and KV precision.',
-        zh: '激活参数少不代表单卡能装下——务必连同总权重、Engram 查表与 KV 量化显存一并核算。'
-      }
-    }
-  ];
+  const RECOMMENDATIONS = DATA.recommendations || [];
 
   const state = {
     lang: new URLSearchParams(location.search).get('lang') || localStorage.getItem('horizon_lang') || 'en',
     theme: localStorage.getItem('horizon_theme') || 'light',
-    recId: 'max-iq',
+    recId: RECOMMENDATIONS[0]?.id || 'max-iq',
     swRange: 2023,
     swFilter: 'all',
     replayPct: 100,
     replayTimer: null,
-    selectedModelId: 'minimax-m4',
+    selectedModelId: DATA.models.at(-1)?.id || 'gpt-6-3-astra',
     selectedLineage: 'openai',
     paretoAxis: 'cost',
     paretoFilter: 'all',
@@ -258,6 +187,14 @@
     });
     document.getElementById('brand-sub').textContent = dict.brand_sub;
     document.getElementById('lang-toggle').textContent = isZh() ? 'EN' : '中文';
+    const footSnap = document.getElementById('footer-snapshot');
+    if (footSnap) footSnap.textContent = isZh() ? `数据快照 ${DATA.asOf}` : `Snapshot ${DATA.asOf}`;
+    const replayBtn = document.getElementById('replay-btn');
+    if (replayBtn) {
+      replayBtn.textContent = state.replayTimer
+        ? (isZh() ? '⏸ 暂停' : '⏸ Pause')
+        : (isZh() ? '▶ 回放' : '▶ Replay');
+    }
     document.getElementById('cat-search').placeholder = isZh()
       ? '搜索模型名、架构（KDA、Loop、Engram、MoE）、年份或特性…'
       : 'Search model, architecture (KDA, Loop, Engram, MoE), year, feature…';
@@ -500,6 +437,23 @@
         <p style="font-size:12.5px;border-top:1px solid var(--line);padding-top:8px"><strong>${isZh() ? '工程权衡：' : 'Trade-off:'}</strong> ${esc(isZh() ? m.tradeoffZh : m.tradeoff)}</p>
       </article>
     `).join('');
+
+    const bpGrid = document.getElementById('blueprints-grid');
+    if (bpGrid && DATA.blueprints) {
+      bpGrid.innerHTML = DATA.blueprints.map(b => `
+        <article class="card" style="border-top:3px solid ${b.color}">
+          <div class="card-top">
+            <span class="mono muted" style="font-size:12px">${esc(b.lab)}</span>
+            <span class="badge">${esc(b.license)}</span>
+          </div>
+          <h3>${esc(b.name)}</h3>
+          <p><strong>${isZh() ? '规模：' : 'Scale:'}</strong> ${esc(b.scale)}</p>
+          <p><strong>${isZh() ? '注意力：' : 'Attention:'}</strong> ${esc(b.attention)}</p>
+          <p><strong>${isZh() ? '服务与评测：' : 'Serving:'}</strong> ${esc(b.serving)}</p>
+          <div class="call-box">${esc(isZh() ? b.takeawayZh : b.takeaway)}</div>
+        </article>
+      `).join('');
+    }
   }
 
   function renderLivePareto() {
@@ -548,19 +502,32 @@
       svg += `<polyline fill="none" stroke="#f59e0b" stroke-width="2.4" stroke-dasharray="6 4" points="${pareto.map(r => `${xPos(r).toFixed(1)},${yPos(r.score).toFixed(1)}`).join(' ')}"/>`;
     }
 
+    const placedLabels = [];
     for (const r of rows) {
       const cx = xPos(r), cy = yPos(r.score);
       const fill = r.open ? '#14b8a6' : r.entrant ? '#f59e0b' : '#ec4899';
       const onPareto = pareto.includes(r);
       svg += `<circle class="pt-dot" data-model="${esc(r.model)}" cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${onPareto ? 7.5 : 5.8}" fill="${fill}" stroke="${bg}" stroke-width="2" style="cursor:pointer"/>`;
       const shortName = r.model.replace(/ \(.*\)/, '').replace('DeepSeek-V4.1-Flash-1017', 'DeepSeek V4.1');
-      const dx = cx > x1 - 120 ? -8 : 10;
-      const anchor = cx > x1 - 120 ? 'end' : 'start';
-      svg += `<text x="${(cx + dx).toFixed(1)}" y="${(cy + 4).toFixed(1)}" font-size="11.5" font-weight="${onPareto ? 700 : 500}" fill="${text}" text-anchor="${anchor}">${esc(shortName)} (${r.score})</text>`;
+      const lbl = `${shortName} (${r.score})`;
+      const flipLeft = cx > x1 - 155;
+      const dx = flipLeft ? -10 : 10;
+      const anchor = flipLeft ? 'end' : 'start';
+      const estW = lbl.length * 6.4;
+      const lx0 = flipLeft ? cx + dx - estW : cx + dx;
+      const lx1 = lx0 + estW;
+      let ly = cy + 4;
+      for (let tries = 0; tries < 6; tries++) {
+        const hit = placedLabels.some(([a0, a1, ay]) => !(lx1 < a0 || lx0 > a1) && Math.abs(ly - ay) < 13);
+        if (!hit) break;
+        ly += (tries % 2 === 0 ? -13 : 14);
+      }
+      placedLabels.push([lx0, lx1, ly]);
+      svg += `<text x="${(cx + dx).toFixed(1)}" y="${ly.toFixed(1)}" font-size="11.5" font-weight="${onPareto ? 700 : 500}" fill="${text}" text-anchor="${anchor}">${esc(lbl)}</text>`;
     }
 
-    svg += `<text x="${x0}" y="20" font-size="12" font-weight="700" fill="${muted}">${isZh() ? '纵轴：AA Intelligence Index v5.0.1（越高越强）' : 'Y: AA Intelligence Index v5.0.1 (Higher is better)'} · ${isCost ? (isZh() ? '横轴：每任务美元成本（越左越省）' : 'X: Cost per Task $, log (Left is cheaper)') : (isZh() ? '横轴：每任务耗时分钟（越左越快）' : 'X: Time per Task min (Left is faster)')}</text>`;
-    document.getElementById('live-pareto').innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Interactive AA v5.0.1 Pareto Plot">${svg}</svg>`;
+    svg += `<text x="${x0}" y="20" font-size="12" font-weight="700" fill="${muted}">${isZh() ? `纵轴：AA Intelligence Index v${aaVer}（越高越强）` : `Y: AA Intelligence Index v${aaVer} (Higher is better)`} · ${isCost ? (isZh() ? '横轴：每任务美元成本（越左越省）' : 'X: Cost per Task $, log (Left is cheaper)') : (isZh() ? '横轴：每任务耗时分钟（越左越快）' : 'X: Time per Task min (Left is faster)')}</text>`;
+    document.getElementById('live-pareto').innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" role="img" aria-label="Interactive AA v${aaVer} Pareto Plot">${svg}</svg>`;
   }
 
   function renderBenchTable() {
@@ -581,7 +548,7 @@
         <td class="num">${r.timeMinutes !== null ? `${r.timeMinutes.toFixed(1)}m` : 'N/A'}</td>
         <td class="mono" style="font-size:12px">${r.priceIn !== null ? `$${r.priceIn} / $${r.priceOut}` : '—'}</td>
         <td><span class="badge ${r.open ? '' : 'gold'}">${r.open ? (isZh() ? '开放' : 'Open') : (isZh() ? '闭源' : 'Closed')}</span></td>
-        <td class="muted" style="font-size:12.5px">${esc(r.note)}</td>
+        <td class="muted" style="font-size:12.5px">${esc(isZh() ? (r.noteZh || r.note) : r.note)}</td>
       </tr>
     `).join('');
   }
@@ -662,11 +629,11 @@
   }
 
   function renderGlossaryAndMethod() {
-    document.getElementById('glossary-grid').innerHTML = DATA.glossary.map(([en, zh, desc]) => `
+    document.getElementById('glossary-grid').innerHTML = DATA.glossary.map(([en, zh, descEn, descZh]) => `
       <div class="gloss-item">
         <strong>${esc(en)}</strong>
         <small>${esc(zh)}</small>
-        <p>${esc(desc)}</p>
+        <p>${esc(isZh() ? (descZh || descEn) : descEn)}</p>
       </div>
     `).join('');
     document.getElementById('method-list').innerHTML = (isZh() ? DATA.methodology.zh : DATA.methodology.en)
@@ -780,7 +747,9 @@
     if (!dot) { tip.hidden = true; return; }
     const r = DATA.benchmarks.rows.find(x => x.model === dot.dataset.model);
     if (!r) return;
-    tip.innerHTML = `<strong>${esc(r.model)}</strong><div>AA v5.0.1: <b>${r.score}</b> · Cost: <b>$${r.cost.toFixed(2)}/task</b> · Time: <b>${r.timeMinutes} min</b></div><div style="opacity:.85;margin-top:3px">${esc(r.note)}</div>`;
+    const costStr = r.cost !== null ? `$${r.cost.toFixed(2)}/task` : 'N/A';
+    const timeStr = r.timeMinutes !== null ? `${r.timeMinutes} min` : 'N/A';
+    tip.innerHTML = `<strong>${esc(r.model)}</strong><div>AA v${aaVer}: <b>${r.score}</b> · Cost: <b>${costStr}</b> · Time: <b>${timeStr}</b></div><div style="opacity:.85;margin-top:3px">${esc(isZh() ? (r.noteZh || r.note) : r.note)}</div>`;
     tip.style.left = `${Math.min(window.innerWidth - 356, e.clientX + 14)}px`;
     tip.style.top = `${Math.min(window.innerHeight - 130, e.clientY + 14)}px`;
     tip.hidden = false;

@@ -1,5 +1,6 @@
 import { writeFile, mkdir } from 'node:fs/promises';
-import { asOf, families, models, benchmarks } from '../data/catalog.mjs';
+import { asOf, families, models, entrants, benchmarks } from '../data/catalog.mjs';
+import { rsiData } from '../data/insights.mjs';
 
 const esc = v => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 
@@ -113,24 +114,24 @@ export function renderHeroMechanismsSVG() {
   <g transform="translate(28 298)" style="--c:#fbbf24;--d:-1.1s">
     <use href="#hm-card"/>
     <text class="code" x="18" y="33">M3</text><text class="hd" x="58" y="33">Gated Loop Transformer Depth</text>
-    <text class="micro" x="18" y="55">GLM-5.4 · First Loop flagship · 28 layers × 2 passes</text>
+    <text class="micro" x="18" y="55">GLM-5.4 (28L×2, AA 41.7) · Inkling 2 Mini (12L×3, 20GB)</text>
     <text class="lbl" x="42" y="98">Prefix</text>
     <path class="wire" d="M68 93H104"/>
-    <rect class="box" x="108" y="74" width="114" height="38" rx="7"/><text class="lbl" x="165" y="98">28-Layer Block</text>
+    <rect class="box" x="108" y="74" width="114" height="38" rx="7"/><text class="lbl" x="165" y="98">Shared Block</text>
     <path class="wire" d="M223 93H258"/>
     <rect class="box" x="262" y="74" width="90" height="38" rx="7"/><text class="lbl" x="307" y="98">+ Gate βΔ</text>
     <path class="wire" d="M353 93H392"/>
     <text class="lbl" x="424" y="98">Suffix</text>
     <path id="loop-back" class="wire" d="M307 113v18H165v-16"/>
     <path class="pulse" d="M307 113v18H165v-16" pathLength="100"/>
-    <text class="cap" x="18" y="152">Pass 1 builds global context; Pass 2 reuses sparse indices + 1 SWA window</text>
+    <text class="cap" x="18" y="152">Recurrent depth adds +9.7 AA pts without doubling stored weights</text>
   </g>
 
   <!-- Card D -->
   <g transform="translate(528 298)" style="--c:#c084fc;--d:-1.65s">
     <use href="#hm-card"/>
-    <text class="code" x="18" y="33">M4</text><text class="hd" x="58" y="33">Engram Tables &amp; MFlashKV Offload</text>
-    <text class="micro" x="18" y="55">Qwen4 328B · DeepSeek 196B · Hy4 64B · M4 SSD</text>
+    <text class="code" x="18" y="33">M4</text><text class="hd" x="58" y="33">Engram / PLE &amp; MFlashKV Offload</text>
+    <text class="micro" x="18" y="55">Qwen4 328B/20B PLE · DeepSeek 196B · Hy4 64B · M4 SSD</text>
     <rect class="box" x="18" y="72" width="132" height="44" rx="7"/><text class="lbl" x="84" y="91">O(1) Engram</text><text class="cap" x="84" y="107" text-anchor="middle">Static lexical lookup</text>
     <path class="wire" d="M151 94H188"/>
     <rect class="box2" x="192" y="72" width="112" height="44" rx="7"/><text class="lbl" x="248" y="91">Active HBM</text><text class="cap" x="248" y="107" text-anchor="middle">Hot sparse KV</text>
@@ -143,8 +144,8 @@ export function renderHeroMechanismsSVG() {
   <!-- Card E -->
   <g transform="translate(28 482)" style="--c:#34d399;--d:-2.2s">
     <use href="#hm-card"/>
-    <text class="code" x="18" y="33">M5</text><text class="hd" x="58" y="33">Multi-Domain RL → MOPD Fusion</text>
-    <text class="micro" x="18" y="55">MiniMax M4 (28 experts) · MiMo V2.6 (MOPD2)</text>
+    <text class="code" x="18" y="33">M5</text><text class="hd" x="58" y="33">Verifiable RL → MOPD &amp; Persistent</text>
+    <text class="micro" x="18" y="55">MiniMax M4 (28 experts) · MiMo MOPD2 · GPT-6.3 24h Mode</text>
     <g transform="translate(18 68)">
       <rect class="box2" x="0" y="0" width="94" height="22" rx="5"/><text class="cap" x="47" y="15" text-anchor="middle">Code / SWE RL</text>
       <rect class="box2" x="0" y="27" width="94" height="22" rx="5"/><text class="cap" x="47" y="42" text-anchor="middle">GUI / 3D RL</text>
@@ -288,19 +289,19 @@ export function renderArchitectureAnatomySVG() {
       ]
     },
     {
-      x: 318, color: '#3c5e9c', badge: 'FIRST LOOP FLAGSHIP', name: 'GLM-5.4',
-      scale: 'GLM-5 Base · 28 Layers × 2 Passes',
+      x: 318, color: '#3c5e9c', badge: 'FIRST LOOP FLAGSHIP (AA 41.7)', name: 'GLM-5.4',
+      scale: 'GLM-5 Base · 28 of 78 Layers × 2',
       blocks: [
-        ['Input & Prefix', '1M Context · 128K Output · Multimodal'],
+        ['Input & Prefix', '1M Context · 128K Out · Multimodal'],
         ['Pass 1 (Global)', '28 MoE Layers · Conservative Write'],
         ['Pass 2 (Refine)', 'Same 28 Layers · Dynamic Gate βΔ'],
         ['Cross-Loop KV', 'Reuse Pass-1 Sparse KV + Local SWA'],
         ['Zero-Cost Index', 'DSA Indexer Reused Across Loops'],
-        ['Serving Profile', '70–200 tok/s · $1.40/$4.40 API']
+        ['Serving Profile', 'AA 41.7 (+9.7) · 11.9% hall. · 13.2m']
       ]
     },
     {
-      x: 608, color: '#2c4a82', badge: '#1 OPEN WEIGHTS (AA 46.6)', name: 'Kimi K3.1 Pro',
+      x: 608, color: '#2c4a82', badge: '#1 LIVE OPEN WEIGHTS (46.6)', name: 'Kimi K3.1 Pro',
       scale: '2.8T Total / 104B Active · 896 Experts',
       blocks: [
         ['Input Layer', 'Native Text + Image + Video · 1M'],
@@ -312,7 +313,7 @@ export function renderArchitectureAnatomySVG() {
       ]
     },
     {
-      x: 898, color: '#d45b5f', badge: '2.74T + ASCEND CO-DESIGN', name: 'MiniMax M4',
+      x: 898, color: '#d45b5f', badge: 'AA 46.7 · $1.74/TASK', name: 'MiniMax M4',
       scale: '2.74T Total / 66B Active · 68 Layers',
       blocks: [
         ['Input Layer', '631M ViT + Text/Image/Video · 1M'],
@@ -320,7 +321,7 @@ export function renderArchitectureAnatomySVG() {
         ['KV Memory Tier', 'MFlashKV · Cold Blocks → NVMe SSD'],
         ['Extreme Sparsity', '68 × 384 Experts (Top-4 + 1 Shared)'],
         ['Post-Training', '28 Domain RL Experts → MOPD Merge'],
-        ['Serving Profile', '1,589 tok/s Ascend 950DT · $0.80/$3.10']
+        ['Serving Profile', 'AA 46.7 · $1.74/task · Ascend 950DT']
       ]
     }
   ];
@@ -363,7 +364,7 @@ export function renderFamilyTreeSVG() {
     {
       y: 120, color: '#0e8590', title: 'BRANCH I · PROPRIETARY REASONING & CONCISE DELIVERY',
       nodes: [
-        { lab: 'OpenAI', col: '#0e8590', path: 'GPT-1/3 → GPT-4/4o → o1/o3 → GPT-5 → GPT-6.2 Astra & Sol (AA 62.2 · $4/task)' },
+        { lab: 'OpenAI', col: '#0e8590', path: 'GPT-1/3 → GPT-4/4o → o1/o3 → GPT-5 → GPT-6.2 → GPT-6.3 Astra (AA 64.0 · 24h Persistent)' },
         { lab: 'Anthropic', col: '#c4683f', path: 'Claude 1/2 → 3.5 Sonnet → 3.7 Hybrid → 4–5.5 → Fable 5.2 / Mythos 5.2 (AA #1 · 64.8)' },
         { lab: 'xAI / Grok', col: '#7d8499', path: 'Grok-1 (314B Open) → Grok 2/3 → Grok 4/4.20 → Grok 4.7 (500K RL · AA 35)' }
       ]
@@ -379,19 +380,19 @@ export function renderFamilyTreeSVG() {
       y: 382, color: '#6366f1', title: 'BRANCH III · SYSTEMS-FIRST OPEN MoE & LINEAR-SPARSE HYBRIDS',
       nodes: [
         { lab: 'DeepSeek', col: '#6366f1', path: 'LLM/MoE/Math(GRPO) → V2(MLA) → V3/R1(MIT) → V4(CSA/mHC) → V4.1-Flash (8B/16B CED · $0.60)' },
-        { lab: 'Qwen', col: '#a855f7', path: 'Qwen 1–2.5/QwQ → Qwen3/Next(DeltaNet) → Qwen3.8 (2.4T/95B Open) → Qwen4-Max (2.4T/71B · AA 43)' },
-        { lab: 'Kimi', col: '#3b6cb7', path: 'Kimi 200K → k1.5/Moonlight → K2 (1T) / Linear(KDA) → K3 → K3.1 Pro (2.8T/104B · Open #1 · AA 46.6)' },
-        { lab: 'MiniMax', col: '#e06368', path: 'abab → Text-01 (Lightning) / M1 → M2 (230B/10B) → M3/M3.1(MSA) → M4 (2.74T/66B · MFlashKV)' }
+        { lab: 'Qwen', col: '#a855f7', path: 'Qwen 1–2.5/QwQ → Qwen3/Next → Qwen3.8 → Qwen4-Max (AA 43) & Qwen4-35B-A3B (Apache-2.0 #1 <150B)' },
+        { lab: 'Kimi', col: '#3b6cb7', path: 'Kimi 200K → k1.5/Moonlight → K2 (1T) / Linear(KDA) → K3 → K3.1 Pro (2.8T/104B · Open #1 · 46.6)' },
+        { lab: 'MiniMax', col: '#e06368', path: 'abab → Text-01 (Lightning) / M1 → M2 (230B/10B) → M3/M3.1(MSA) → M4 (2.74T · AA 46.7 · $1.74)' }
       ]
     },
     {
-      y: 558, color: '#f59e0b', title: 'BRANCH IV · LOOP DEPTH, ENTERPRISE AGENTS & DEC 2026 ENTRANTS',
+      y: 558, color: '#f59e0b', title: 'BRANCH IV · LOOP DEPTH, ENTERPRISE AGENTS & LATE-2026 ENTRANTS',
       nodes: [
-        { lab: 'GLM / Z.ai', col: '#4a76bd', path: 'GLM-130B → ChatGLM → GLM-4.5/5 (DSA) → 5.3-Flash → GLM-5.4 (First 2-Pass Loop Transformer)' },
-        { lab: 'Tencent Hy', col: '#14b8a6', path: 'Hunyuan → Large(389B) → A13B → Hy3 → Hy4 GA (770B Apache-2.0) & Hy4 flash (LatentMoE+Engram)' },
+        { lab: 'GLM / Z.ai', col: '#4a76bd', path: 'GLM-130B → ChatGLM → GLM-4.5/5 (DSA) → 5.3-Flash → GLM-5.4 (Loop Flagship · AA 41.7 · +9.7)' },
+        { lab: 'Tencent Hy', col: '#14b8a6', path: 'Hunyuan → Large(389B) → A13B → Hy3 → Hy4 (770B Tencent Hy Lic.) & Hy4 flash (LatentMoE+Engram)' },
         { lab: 'Xiaomi MiMo', col: '#ea8635', path: 'MiMo-7B/VL (MIT) → V2-Flash (5:1 SWA) → V2.5 → V2.6 Pro/Flash (1.02T MIT · $0.26/task)' },
         { lab: 'Mistral AI', col: '#c78a47', path: 'Mistral 7B → Mixtral 8x7B → Large 2/3 → Devstral/Small 4 → Large 4 (1T/52B Open Weights)' },
-        { lab: 'Dec 2026 ★', col: '#fbbf24', path: 'Amazon Ergo 1.0 (1.1T/55B Open US #1 · AA 38 · Trainium3SR) · StepFun Step 5 (600B/27B · AA 40.4)' }
+        { lab: 'Entrants ★', col: '#fbbf24', path: 'Amazon Ergo 1.0 (38, US Open #1) · Step 5 (40.4, 8.1m) · Thinking Machines Inkling 2 (Apache-2.0)' }
       ]
     }
   ];
@@ -431,7 +432,7 @@ export function renderFamilyTreeSVG() {
   </defs>
   <style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif}</style>
   <rect width="1242" height="782" rx="18" fill="url(#ft-bg)"/>
-  <text x="28" y="34" font-family="ui-monospace,monospace" font-size="13" fill="#7ec4cf" letter-spacing="2">FRONTIER PHYLOGENY  /  13 CORE LINEAGES + 2 DEC 2026 ENTRANTS</text>
+  <text x="28" y="34" font-family="ui-monospace,monospace" font-size="13" fill="#7ec4cf" letter-spacing="2">FRONTIER PHYLOGENY  /  ${families.length} CORE LINEAGES + ${entrants.length} LATE-2026 ENTRANTS</text>
   <text x="28" y="70" font-size="30" font-weight="750" fill="#eef6f9">Evolutionary Family Tree of Frontier LLMs (2018–2026)</text>
   <text x="28" y="94" font-size="13" fill="#9ab3c2">Grouped by architectural &amp; ecosystem trajectory rather than hype · Edges show lineage progression, not weight inheritance across vendors</text>
   ${body}
@@ -447,12 +448,12 @@ export function renderSwimlanesSVG(startYear = 2023) {
   const pos = t => left + (t - start) / (end - start) * (right - left);
 
   const callouts = {
-    'gpt-4': 'GPT-4', 'gpt-4o': '4o', 'gpt-5': 'GPT-5', 'gpt-6-2-astra': '6.2 Astra',
+    'gpt-4': 'GPT-4', 'gpt-4o': '4o', 'gpt-5': 'GPT-5', 'gpt-6-3-astra': '6.3 Astra',
     'claude-2': 'C2', 'claude-3-5-sonnet': '3.5S', 'claude-4': 'C4', 'claude-fable-5-2': 'Fable 5.2',
     'gemini-1': '1.0', 'gemini-1-5-pro': '1.5', 'gemini-2-5-ga': '2.5', 'gemini-4-neon': '4 Neon',
     'llama-2': 'L2', 'llama-3-1': '3.1', 'llama-4-maverick': 'L4', 'muse-wonder': 'Wonder',
     'deepseek-v2': 'V2', 'deepseek-r1': 'R1', 'deepseek-v4': 'V4', 'deepseek-v4-1-flash-1017': 'V4.1',
-    'qwen2': 'Q2', 'qwen3': 'Q3', 'qwen3-8-max': '3.8', 'qwen4-max': 'Q4-Max',
+    'qwen2': 'Q2', 'qwen3': 'Q3', 'qwen3-8-max': '3.8', 'qwen4-max': 'Q4-Max', 'qwen4-35b-a3b': '35B-A3B',
     'glm4-9b': 'G4', 'glm4-5': '4.5', 'glm5': 'G5', 'glm-5-4': '5.4 Loop',
     'minimax-text01': 'T01', 'minimax-m2': 'M2', 'minimax-m3': 'M3', 'minimax-m4': 'M4',
     'mimo7b': '7B', 'mimo-v2-flash': 'V2F', 'mimo-v2-6-pro': 'V2.6',
@@ -585,7 +586,7 @@ export function renderTrajectoryParetoSVG() {
   const yScore = s => ry1 - ((s - 20) / 50) * (ry1 - ry0);
 
   let rightSvg = `<rect x="626" y="106" width="586" height="444" rx="14" fill="#132330" stroke="#2c485b"/>`;
-  rightSvg += `<text x="646" y="136" font-size="16" font-weight="700" fill="#eef6f9">B. AA v5.0.1 Pareto Frontier: Intelligence vs. $/Task (Dec 2026)</text>`;
+  rightSvg += `<text x="646" y="136" font-size="16" font-weight="700" fill="#eef6f9">B. AA v${benchmarks.version} Pareto Frontier: Intelligence vs. $/Task (Dec 2026)</text>`;
   for (const s of [25, 35, 45, 55, 65]) {
     const yy = yScore(s);
     rightSvg += `<line x1="${rx0}" y1="${yy.toFixed(1)}" x2="${rx1}" y2="${yy.toFixed(1)}" stroke="#233b4c" stroke-dasharray="3 3"/>`;
@@ -608,21 +609,24 @@ export function renderTrajectoryParetoSVG() {
   rightSvg += `<polyline fill="none" stroke="#fbbf24" stroke-width="2.2" stroke-dasharray="6 4" opacity="0.85" points="${pareto.map(r => `${xCost(r.cost).toFixed(1)},${yScore(r.score).toFixed(1)}`).join(' ')}"/>`;
 
   const labelOffsets = {
-    'Claude Fable 5.2 (Max, Default Fallback)': [-125, -10, 'Fable 5.2 (64.8)'],
-    'GPT-6.2 Astra (Max)': [-38, -14, 'GPT-6.2 Astra (62.2 · $4)'],
+    'Claude Fable 5.2 (Max, Default Fallback)': [-126, -10, 'Fable 5.2 (64.8)'],
+    'GPT-6.3 Astra (Max)': [-12, -13, 'GPT-6.3 Astra (64.0 · $6.13)'],
+    'GPT-6.2 Astra (Max)': [-128, -8, '6.2 Astra (62.2 · $4)'],
     'Gemini 4 Neon (Xhigh)': [10, 14, 'Gemini 4 Neon (61.5)'],
-    'GPT-6.2 Sol (Max)': [-48, -12, 'GPT-6.2 Sol (57.3)'],
+    'GPT-6.2 Sol (Max)': [-68, -12, 'GPT-6.2 Sol (57.3)'],
+    'MiniMax M4 (Max)': [-116, -10, 'MiniMax M4 (46.7 · $1.74)'],
     'Kimi K3.1 Pro': [10, -4, 'Kimi K3.1 (46.6 · Open #1)'],
     'Qwen4-Max': [10, 12, 'Qwen4-Max (43)'],
-    'Step 5 (Dec 1)': [-66, -11, 'Step 5 ★ (40.4)'],
-    'Amazon Ergo 1.0 (Dec 1)': [-98, -11, 'Ergo 1.0 ★ (38)'],
+    'GLM-5.4 (Max)': [10, 4, 'GLM-5.4 Loop (41.7)'],
+    'Step 5 (Dec 1)': [-66, 15, 'Step 5 ★ (40.4)'],
+    'Amazon Ergo 1.0 (Dec 1)': [-92, 16, 'Ergo 1.0 ★ (38)'],
     'Grok 4.7 (Xhigh)': [10, 4, 'Grok 4.7 (35)'],
-    'Tencent Hy4': [10, 12, 'Hy4 (34.6)'],
-    'DeepSeek-V4.1-Flash-1017 (Max)': [-76, -12, 'DeepSeek V4.1 ($0.60)'],
-    'GLM-5.3 (Max)': [10, 14, 'GLM-5.3 (32)'],
+    'Tencent Hy4': [-62, -11, 'Hy4 (34.6)'],
+    'DeepSeek-V4.1-Flash-1017 (Max)': [-84, -12, 'DeepSeek V4.1 ($0.60)'],
+    'Inkling 2 Small': [10, 4, 'Inkling 2 ★ (31)'],
     'MiMo-V2.6-Pro': [10, 4, 'MiMo V2.6 ($0.26)'],
-    'MiniMax-M3.1-Flash': [-4, 18, 'M3.1-Flash'],
-    'Mistral Large 4 (High)': [10, 6, 'Large 4 (26)']
+    'Mistral Large 4 (High)': [10, 5, 'Large 4 (26)'],
+    'Qwen4-35B-A3B (Xhigh)': [10, 12, 'Qwen4-35B (25)']
   };
 
   for (const r of pts) {
@@ -631,7 +635,7 @@ export function renderTrajectoryParetoSVG() {
     rightSvg += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${pareto.includes(r) ? 6.5 : 5}" fill="${fill}" stroke="#0d1e2b" stroke-width="1.6"/>`;
     const off = labelOffsets[r.model];
     if (off) {
-      rightSvg += `<text x="${(cx + off[0]).toFixed(1)}" y="${(cy + off[1]).toFixed(1)}" font-size="10.8" font-weight="${pareto.includes(r) ? 700 : 500}" fill="${pareto.includes(r) ? '#fff6d6' : '#c7dce6'}">${esc(off[2])}</text>`;
+      rightSvg += `<text x="${(cx + off[0]).toFixed(1)}" y="${(cy + off[1]).toFixed(1)}" font-size="10.4" font-weight="${pareto.includes(r) ? 700 : 500}" fill="${pareto.includes(r) ? '#fff6d6' : '#c7dce6'}">${esc(off[2])}</text>`;
     }
   }
   rightSvg += `<circle cx="654" cy="528" r="5" fill="#f472b6"/><text x="665" y="532" font-size="11.5" fill="#9fb8c5">Proprietary API</text>`;
@@ -640,22 +644,22 @@ export function renderTrajectoryParetoSVG() {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-labelledby="tp-t tp-d">
   <title id="tp-t">Frontier Scaling Trajectory &amp; Dec 2026 Pareto Map</title>
-  <desc id="tp-d">Dual-panel figure showing 2018-2026 context window scaling and the December 2026 Artificial Analysis Intelligence Index v5.0.1 Intelligence versus Cost per Task Pareto frontier.</desc>
+  <desc id="tp-d">Dual-panel figure showing 2018-2026 context window scaling and the December 2026 Artificial Analysis Intelligence Index v${benchmarks.version} Intelligence versus Cost per Task Pareto frontier.</desc>
   <defs><linearGradient id="tp-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0c1c29"/><stop offset="100%" stop-color="#111927"/></linearGradient></defs>
   <style>text{font-family:Inter,system-ui,-apple-system,"Segoe UI","PingFang SC",sans-serif}</style>
   <rect width="${w}" height="${h}" rx="18" fill="url(#tp-bg)"/>
-  <text x="28" y="34" font-family="ui-monospace,monospace" font-size="13" fill="#7ec4cf" letter-spacing="2">TIME TRAJECTORY &amp; PARETO FRONTIER  /  AA INTELLIGENCE INDEX v5.0.1 (${asOf})</text>
+  <text x="28" y="34" font-family="ui-monospace,monospace" font-size="13" fill="#7ec4cf" letter-spacing="2">TIME TRAJECTORY &amp; PARETO FRONTIER  /  AA INTELLIGENCE INDEX v${benchmarks.version} (${asOf})</text>
   <text x="28" y="70" font-size="29" font-weight="750" fill="#eef6f9">Eight Years of Context Scaling &amp; the New Cost-per-Task Frontier</text>
-  <text x="28" y="92" font-size="13" fill="#99b3c2">Same $8/$40 list price yields $4.00/task (GPT-6.2 Astra) vs $26.54/task (Fable 5.2) — output conciseness now decides economics</text>
+  <text x="28" y="92" font-size="13" fill="#99b3c2">Same $8/$40 list price yields $6.13/task (GPT-6.3 Astra, 64.0) vs $26.54/task (Fable 5.2, 64.8) — conciseness decides economics</text>
   ${leftSvg}${rightSvg}
 </svg>`;
 }
 
 export function renderRSITriadSVG() {
   const routes = [
-    { x: 28, c: '#2dd4bf', num: '01', title: 'Weight Post-Training (θ)', sub: 'Updates model parameters via verified RL / distillation', items: ['Frontis-MA1 (OpenRSI / OpenMLE)', 'DCE + SRCL (On-Policy Self-Distill)', 'Evo² / EvoTIDE (Weight × Harness)', 'R²Orch (Skill Internalization)'] },
-    { x: 396, c: '#fbbf24', num: '02', title: 'Automated Model R&D (R)', sub: 'Agents accelerate data, recipes & training of target models', items: ['Recursive Flint (39.8B/2.5B MoE)', 'GAIR 801-30B-A3B (Pretrain Loop)', 'CoworkOS (GLM-5.3 → Qwen3.6)', 'MiniMax M4 / Hy4 / MiMo R&D Loops'] },
-    { x: 764, c: '#a78bfa', num: '03', title: 'Frozen-Base Evolution (H)', sub: 'Base LLM stays frozen; harness, search or memory evolves', items: ['Dream-RSI (Offline Replay Search)', 'NVIDIA SoL-Pi (−49% Token Traffic)', 'AReaL-RSI · SwarmRSI · RSIHub', 'Aspire Audit · CogRSI Principles'] }
+    { x: 28, c: '#2dd4bf', num: '01', title: 'Weight Post-Training (θ)', sub: 'Updates model parameters via verified RL / distillation', items: ['Frontis-MA1 (OpenRSI / OpenMLE)', 'RSI-Env (H0/M0 → H1/M1 Self-Loop)', 'Evo² / EvoTIDE · DCE + SRCL', 'R²Orch (Skill Internalization)'] },
+    { x: 396, c: '#fbbf24', num: '02', title: 'Automated Model R&D (R)', sub: 'Agents accelerate data, recipes & training of target models', items: ['Recursive Flint (39.8B/2.5B MoE)', 'GAIR 801-30B-A3B (Pretrain Loop)', 'CoworkOS (GLM-5.3 → Qwen3.6)', 'RSI-Dojo (+16.9 PostTrainBench)'] },
+    { x: 764, c: '#a78bfa', num: '03', title: 'Frozen-Base Evolution (H)', sub: 'Base LLM stays frozen; harness, infra or search evolves', items: ['InfraRSI (1.83× Training MFU)', 'NVIDIA SoL-Pi (−49% Token Traffic)', 'Dream-RSI · AReaL-RSI · SwarmRSI', 'Aspire · CogRSI · Causal-RSI · RSIHub'] }
   ];
 
   const steps = ['1. Hypothesize', '2. Sandbox Run', '3. Immutable Eval', '4. Retain / Rollback', '5. Reuse Memory'];
@@ -677,7 +681,7 @@ export function renderRSITriadSVG() {
     @media(prefers-reduced-motion:reduce){.pulse{display:none}}
   </style>
   <rect width="1132" height="540" rx="18" fill="url(#rsi-bg)"/>
-  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  14 AUDITED SYSTEMS</text>
+  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  ${rsiData.entries.length} AUDITED SYSTEMS (${asOf})</text>
   <text x="28" y="70" font-size="28" font-weight="750">Tool Use Is Not Self-Training: Separate θ, R, and H</text>
   <text class="muted" x="28" y="94" font-size="13">Self-grading alone correlates near zero with held-out gains (Aspire: 1/30 retained). Every claim must name what updated.</text>
 
@@ -704,9 +708,8 @@ export function renderRSITriadSVG() {
 </svg>`;
 }
 
-export async function generateAllSVGs(outDir) {
-  await mkdir(outDir, { recursive: true });
-  const outputs = [
+export function buildAllSVGs() {
+  return [
     ['mark.svg', renderMarkSVG()],
     ['hero-frontier-flow.svg', renderHeroMechanismsSVG()],
     ['inference-flow.svg', renderInferenceFlowSVG()],
@@ -716,6 +719,11 @@ export async function generateAllSVGs(outDir) {
     ['trajectory-frontier.svg', renderTrajectoryParetoSVG()],
     ['rsi-triad.svg', renderRSITriadSVG()]
   ];
+}
+
+export async function generateAllSVGs(outDir) {
+  await mkdir(outDir, { recursive: true });
+  const outputs = buildAllSVGs();
   for (const [name, content] of outputs) {
     await writeFile(new URL(name, outDir), content);
   }

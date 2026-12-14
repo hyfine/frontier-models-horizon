@@ -1,0 +1,22 @@
+{
+  "name": "frontier-models-horizon",
+  "version": "2026.12.14",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-grounded bilingual atlas & interactive observatory of frontier LLMs (2018–2026), zero external runtime or build dependencies.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "test": "node --test tests/*.test.mjs",
+    "audit:health": "node scripts/audit-health.mjs",
+    "audit:urls": "node scripts/audit-health.mjs --check-urls"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hyfine/frontier-models-horizon.git"
+  },
+  "license": "MIT"
+}

@@ -1,28 +1,28 @@
 import { readFileSync } from 'node:fs';
 
-export const asOf = '2026-12-04';
+export const asOf = '2026-12-14';
 
 export const methodology = {
   en: [
-    'Scope: 13 core frontier model families spanning general language, reasoning, coding, native multimodal understanding, and gated research branches from each lineage’s origin (2018) through 2026-12-04, plus a dedicated Emerging Frontier Entrants spotlight (Amazon Ergo 1.0, StepFun Step 5) and a separate RSI Training track.',
+    'Scope: 13 core frontier model families spanning general language, reasoning, coding, native multimodal understanding, and gated research branches from each lineage’s origin (2018) through 2026-12-14, plus a dedicated Emerging Frontier Entrants spotlight (Amazon Ergo 1.0, StepFun Step 5, Thinking Machines Inkling 2) and a separate RSI Training track.',
     'Consolidation: Same-day size variants and Base/Instruct pairs are grouped cleanly; quantization formats, regional mirrors, and silent server snapshots are excluded. Pure image/video generators, pure TTS/ASR, embeddings, and rerankers remain outside the main general-LLM lineage count.',
     'Dates & precision: Official announcements or first public availability dates take precedence. API vs. product, preview vs. GA, and announcement vs. open-weight release are tracked distinctly. YYYY-MM and YYYY denote verified month/year precision—never fabricated as the 1st of the month. Hugging Face repo creation timestamps are never treated as release dates.',
     'Parameters: B = billion, T = trillion. Sparse MoE models always list Total / Active parameters per token. Undisclosed proprietary counts and architectures are explicitly marked "Undisclosed"—never estimated from rumors.',
     'Context windows: Reported in tokens (preserving K/M or exact counts). Training length, native window, YaRN/RoPE extensions, unified input+output budgets (e.g., Gemini 4), and max output caps are explicitly separated.',
-    'Benchmarks: Unified cross-family snapshot from Artificial Analysis Intelligence Index v5.0.1 (as of 2026-12-04), weighting Knowledge Work, Coding, Science, and General Knowledge at 25% each. Represents highest-observed public configurations—NOT equal-budget or equal-latency rankings, and NOT directly comparable to legacy v4.3.2 scores.',
-    'Cost & speed metrics: Cost per Task ($/task) reflects token price × output verbosity—explaining why GPT-6.2 Astra ($8/$40, $4.00/task) costs less per task than cheaper-per-token rivals. Speed is reported in Time per Task (minutes, lower is better), not legacy tokens/sec.',
-    'Open weights ≠ OSI Open Source: MIT and Apache-2.0 are clearly separated from custom licenses (Llama, Gemma, Muse, Kimi K3.1, Mistral Ecosystem Open-Weight with MaaS restrictions). Promised future weights (e.g., MiniMax M4, smaller Qwen4, Step 5) are NOT counted as open weights until downloadable.',
+    'Benchmarks: Unified cross-family snapshot from Artificial Analysis Intelligence Index v5.0.2 (as of 2026-12-14; same 9-eval 4-pillar v5 scale introduced Oct 2026, weighting Knowledge Work, Coding, Science, and General Knowledge at 25% each). Represents highest-observed public configurations—NOT equal-budget rankings, and NOT directly comparable to legacy v4.3.2 scores.',
+    'Cost & speed metrics: Cost per Task ($/task) reflects token price × output verbosity—explaining why GPT-6.3 Astra ($8/$40, $6.13/task) and GPT-6.2 Astra ($4.00/task) cost 4×–6× less per task than Claude Fable 5.2 ($26.54/task) at identical list rates. Speed is reported in Time per Task (minutes, lower is better).',
+    'Open weights ≠ OSI Open Source: MIT and Apache-2.0 are clearly separated from custom or MaaS-restricted licenses (Llama, Muse, Kimi K3.1, Mistral Ecosystem Open-Weight, Tencent Hy License 1.0). Promised future weights (e.g., MiniMax M4, GLM-5.4, Step 5) are NOT counted as open weights until downloadable.',
     'Evidence tiers: Every record cites primary vendor announcements, official changelogs, model cards, arXiv technical reports, or independent evaluations. Missing entries are marked N/A—never zero-filled or mixed with vendor self-reported scores.'
   ],
   zh: [
-    '范围：覆盖 13 个核心前沿模型系列（2018 起至 2026-12-04）的通用语言、推理、代码、原生多模态与受控研究分支，另设“2026 年 12 月新晋前沿势力”专栏（Amazon Ergo 1.0、StepFun Step 5）与独立 RSI 训练专题，不混计主线节点。',
+    '范围：覆盖 13 个核心前沿模型系列（2018 起至 2026-12-14）的通用语言、推理、代码、原生多模态与受控研究分支，另设“2026 年底新晋前沿势力”专栏（Amazon Ergo 1.0、StepFun Step 5、Thinking Machines Inkling 2）与独立 RSI 训练专题，不混计主线节点。',
     '归并口径：合并同日同代尺寸变体与 Base/Instruct 配对；不逐一罗列量化格式、镜像或静默修订。纯文生图/视频、纯语音、Embedding 与 Reranker 不计入通用语言主线。',
     '日期与精度：以官方公告或首次对外可用日为准；区分 API 与产品、预览与 GA、公告日与开权重日。YYYY-MM/YYYY 明确表示仅核实到月/年，绝不伪造月初；不使用 Hugging Face 建仓时间充当发布日。',
     '参数口径：B=十亿，T=万亿；MoE 必须同时标明总参数与每 token 激活量。未公开的闭源参数与架构统一标注“未公开”，绝不引用网络传闻估算。',
     '上下文窗口：以 token 为单位，区分训练长度、原生窗口、外推扩展、输入输出共享总窗口（如 Gemini 4）与最大输出上限。',
-    '性能评测：采用 Artificial Analysis Intelligence Index v5.0.1（截至 2026-12-04 快照），知识工作、代码、科学、通用各占 25%。展示各家最高观测配置，不是等预算排名，且严禁与旧版 v4.3.2 分数直接相减。',
-    '成本与耗时：Cost per Task（美元/任务）= token 单价 × 输出长度，因此单价相同的 GPT-6.2 Astra（$4.00/任务）与 Claude Fable 5.2（$26.54/任务）单任务开销相差 6 倍以上；速度列为 Time per Task（分钟，越低越好）。',
-    '开放权重 ≠ OSI 开源：严格区分 MIT / Apache-2.0 与自定义商业/MaaS 限制许可（Llama、Muse、Kimi K3.1、Mistral Large 4 等）；尚未交付的“承诺开放权重”（如 MiniMax M4、小型 Qwen4、Step 5）在可下载前绝不计作已开放。',
+    '性能评测：采用 Artificial Analysis Intelligence Index v5.0.2（截至 2026-12-14 快照，与 v5.0.1 沿用同一 9 项 4 支柱 v5 口径，知识工作、代码、科学、通用各占 25%）。展示各家最高观测配置，不是等预算排名，且严禁与旧版 v4.3.2 分数直接相减。',
+    '成本与耗时：Cost per Task（美元/任务）= token 单价 × 输出长度，因此标价同为 $8/$40 的 GPT-6.3 Astra（$6.13/任务）与 Claude Fable 5.2（$26.54/任务）单任务开销相差 4.3 倍；速度列为 Time per Task（分钟，越低越好）。',
+    '开放权重 ≠ OSI 开源：严格区分 MIT / Apache-2.0 与自定义商业/MaaS 限制许可（Llama、Muse、Kimi K3.1、Mistral Large 4、Tencent Hy License 1.0 等）；尚未交付的“承诺开放权重”（如 MiniMax M4、GLM-5.4、Step 5）在可下载前绝不计作已开放。',
     '来源分级：所有节点追溯至官方公告、更新日志、模型卡、arXiv 技术报告或独立评测；缺测一律标 N/A，不补零，不把厂商自报分混入统一总榜。'
   ]
 };
@@ -37,11 +37,13 @@ export const sourceAliases = {
   'minimax-m4-gh': ['MiniMax-AI/MiniMax-M4 Official Repository', 'https://github.com/MiniMax-AI/MiniMax-M4', 'Official Repo'],
   'kimi-news': ['Kimi Code What’s New', 'https://www.kimi.com/code/docs/en/kimi-code/whats-new.html', 'Official Docs'],
   'aa-board': ['Artificial Analysis Model Leaderboard', 'https://artificialanalysis.ai/leaderboards/models', 'Independent Eval'],
-  'aa-method': ['AA Intelligence Index v5.0.1 Methodology', 'https://artificialanalysis.ai/methodology/intelligence-benchmarking', 'Independent Eval'],
+  'aa-method': ['AA Intelligence Index v5 Methodology', 'https://artificialanalysis.ai/methodology/intelligence-benchmarking', 'Independent Eval'],
+  'aa-gpt-6-3-astra': ['Artificial Analysis: GPT-6.3 Astra', 'https://artificialanalysis.ai/models/gpt-6-3-astra', 'Independent Eval'],
+  'aa-minimax-m4': ['Artificial Analysis: MiniMax M4', 'https://artificialanalysis.ai/models/minimax-m4/providers', 'Independent Eval'],
+  'aa-glm-5-4': ['Artificial Analysis: GLM-5.4', 'https://artificialanalysis.ai/models/glm-5-4', 'Independent Eval'],
   'llama-history': ['Meta Llama Models Repository', 'https://github.com/meta-llama/llama-models', 'Official Repo'],
   'glm-history': ['Z.ai GLM-5 Repository', 'https://github.com/zai-org/GLM-5', 'Official Repo'],
   'glm-5-4-docs': ['Z.ai GLM-5.4 Developer Overview', 'https://docs.z.ai/guides/llm/glm-5.4', 'Official Docs'],
-  'qwen-history': ['Qwen Official Blog Archive', 'https://qwenlm.github.io/blog/', 'Official Blog'],
   'mimo-home': ['Xiaomi MiMo Research Hub', 'https://mimo.xiaomi.com/', 'Official Site'],
   'mimo-v2-6': ['Xiaomi MiMo-V2.6 Release Announcement', 'https://mimo.xiaomi.com/mimo-v2-6', 'Official Announcement'],
   'hunyuan-home': ['Tencent Hunyuan Model Directory', 'https://hunyuan.tencent.com/model/hy-model', 'Official Docs'],
@@ -56,7 +58,6 @@ export const sourceAliases = {
   'glm-api': ['Zhipu / Z.ai Model Overview', 'https://docs.bigmodel.cn/cn/guide/start/model-overview', 'Official Docs'],
   'grok-docs': ['xAI Grok API Models Documentation', 'https://docs.x.ai/developers/models', 'Official Docs'],
   'argon-docs': ['Gemini 4 Argon Model Docs', 'https://ai.google.dev/gemini-api/docs/models/gemini-4-argon?hl=en', 'Official Docs'],
-  'muse11-report': ['Muse Spark 1.1 Evaluation Report', 'https://ai.meta.com/static-resource/muse-spark-1-1-evaluation-report', 'Official Report'],
   'fable52': ['Introducing Claude Fable 5.2 & Mythos 5.2', 'https://www.anthropic.com/claude-fable-and-mythos-5-2', 'Official Announcement'],
   'carbon-docs': ['Gemini 4 Carbon Model Docs', 'https://aistudio.google.com/docs/models/gemini-4-carbon', 'Official Docs'],
   'hydrogen-docs': ['Gemini 4 Hydrogen Model Docs', 'https://aistudio.google.com/docs/models/gemini-4-hydrogen', 'Official Docs'],
@@ -103,25 +104,25 @@ export function resolveSource(ref) {
 export const families = [
   {
     id: 'openai', name: 'OpenAI', nameZh: 'OpenAI', series: 'GPT · o-series · gpt-oss',
-    color: '#0e8590', compare: 'gpt-6-2-astra', originYear: 2018, region: 'US',
-    thesis: 'From decoder-only pretraining and RLHF to test-time reasoning, Responses API agents, and token-concise GPT-6.2 economics.',
-    thesisZh: '从自回归预训练、RLHF 对齐走向推理时计算，再到 Responses API 长程 Agent 与极致精炼输出的 GPT-6.2。',
+    color: '#0e8590', compare: 'gpt-6-3-astra', originYear: 2018, region: 'US',
+    thesis: 'From decoder-only pretraining and RLHF to test-time reasoning, concise GPT-6.2 economics, and native audio/video + 24-hour Persistent GPT-6.3 Astra.',
+    thesisZh: '从自回归预训练、RLHF 对齐走向推理时计算，再到精炼输出的 GPT-6.2 与支持原生音视频及 24 小时 Persistent 模式的 GPT-6.3 Astra。',
     evolution: [
       'GPT-1/2/3 established decoder-only scaling laws; InstructGPT & ChatGPT turned RLHF alignment into a universal interface.',
       'GPT-4o pushed native multimodality while o1/o3 pioneered test-time reasoning compute scaling.',
-      'GPT-5 unified general work & reasoning; GPT-6 stratified into Astra/Sol/Luna/Terra, and GPT-6.2 Astra cut per-task cost by >65% via output conciseness.'
+      'GPT-5 unified general work & reasoning; GPT-6.2 cut per-task cost via conciseness; GPT-6.3 Astra (Dec 11) added native audio+video and 24-hour Persistent mode (AA 64.0 at $6.13/task).'
     ],
     evolutionZh: [
       'GPT-1/2/3 奠定 decoder-only 缩放法则；InstructGPT 与 ChatGPT 将指令对齐变为大众入口。',
       'GPT-4o 推进原生多模态，o1/o3 开创测试时推理算力扩展路线。',
-      'GPT-5 整合通用与推理；GPT-6 形成 Astra/Sol/Luna/Terra 分层，GPT-6.2 通过精炼输出将单任务成本压缩逾三分之二。'
+      'GPT-5 整合通用与推理；GPT-6.2 借精炼输出压低单任务成本；GPT-6.3 Astra（12-11）补齐原生音视频并新增 24 小时 Persistent 模式（AA 64.0 / $6.13）。'
     ],
-    caution: 'Proprietary backbone parameter counts and Dense/MoE architecture remain undisclosed since GPT-4. ChatGPT product routing differs from single API model IDs.',
-    cautionZh: 'GPT-4 之后闭源主干参数与架构均未公开；ChatGPT 产品路由不等同于单一 API 模型端点。',
-    use: 'Complex coding, enterprise knowledge work, and cost-controlled multistep agents via GPT-6.2 Astra & Sol.',
-    useZh: '复杂代码工程、专业知识工作与成本敏感的多步 Agent（主力选 GPT-6.2 Astra / Sol）。',
-    comparison: ['Proprietary API; gpt-oss open', 'Text + Image; audio separate', 'Concise reasoning / tool ecosystem', 'Parameters & MoE layout undisclosed'],
-    comparisonZh: ['API 闭源；gpt-oss 另线开放', '图文输入；音频独立端点', '精炼推理 / 工具生态', '参数与架构未公开']
+    caution: 'Proprietary backbone parameter counts and Dense/MoE architecture remain undisclosed since GPT-4. GPT-6.3 Astra triggers $16/$60 rates above 272K input and does not support Ultrafast mode.',
+    cautionZh: 'GPT-4 之后闭源主干参数与架构均未公开；GPT-6.3 Astra 输入超 272K 触发 $16/$60 阶梯价且不支持 Ultrafast。',
+    use: 'Complex coding, native audio/video analysis, long-horizon persistent research (GPT-6.3 Astra), and high-value agents (GPT-6.2 Sol).',
+    useZh: '复杂代码工程、原生音视频分析、跨小时持久研究（GPT-6.3 Astra）及高性价比 Agent（GPT-6.2 Sol）。',
+    comparison: ['Proprietary API; gpt-oss open', 'Text + Image + Audio + Video (6.3)', 'Concise reasoning & 24h Persistent', 'Parameters undisclosed; >272K 2× rate'],
+    comparisonZh: ['API 闭源；gpt-oss 另线开放', '6.3 原生文图音视频', '精炼推理 / 24h 持久模式', '参数未公开；>272K 触发阶梯价']
   },
   {
     id: 'anthropic', name: 'Anthropic', nameZh: 'Anthropic', series: 'Claude · Fable · Mythos',
@@ -219,19 +220,19 @@ export const families = [
     evolution: [
       'Qwen 1–2.5 established Apache-2.0 dominance across edge, Coder, Math, VL, Omni, and QwQ reasoning.',
       'Qwen3 unified thinking modes and pioneered Gated DeltaNet hybrid attention (Qwen3-Next 80B/3B).',
-      'Qwen3.8 opened Max-tier weights (2.4T/95B) and Flash-Next (QSA + n-gram); Qwen4-Max (Nov 16) scaled to 2.4T/71B active + 328B n-gram at 1M (AA 43).'
+      'Qwen3.8 opened Max-tier weights (2.4T/95B) and Flash-Next (QSA + n-gram); Qwen4-Max (Nov 16) scaled to 2.4T/71B + 328B n-gram (AA 43), followed by Apache-2.0 Qwen4-35B-A3B (Dec 4, AA 25 #1 <150B).'
     ],
     evolutionZh: [
       'Qwen 1–2.5 在端侧、代码、数学、视觉、全模态与 QwQ 推理建立全面开源版图。',
       'Qwen3 统一思考开关，并借 Qwen3-Next（80B/3B）引入 Gated DeltaNet 混合注意力。',
-      'Qwen3.8 首开 2.4T/95B 旗舰权重与 Flash-Next 架构预演；Qwen4-Max（11-16）以 2.4T/71B + 328B n-gram 达 AA 43 分。'
+      'Qwen3.8 首开 2.4T/95B 旗舰权重与 Flash-Next 预演；Qwen4-Max（11-16）达 AA 43，12-04 开放 Apache-2.0 的 Qwen4-35B-A3B（AA 25，150B 以下开放第一）。'
     ],
-    caution: 'Qwen4-Max is currently proprietary API only; planned smaller open-weight Qwen4 releases (e.g., 27B) are not yet downloadable as of 2026-12-04.',
-    cautionZh: 'Qwen4-Max 目前仅开放云端 API；官方规划的较小尺寸 Qwen4 开放权重截至 2026-12-04 尚未发布。',
-    use: 'Multilingual & Chinese enterprise workloads, right-sized local Apache-2.0 deployments (Qwen3.5–3.8), and 1M multimodal cloud tasks (Qwen4-Max).',
-    useZh: '中文/多语言企业应用、全尺寸本地化 Apache-2.0 部署（Qwen3.5–3.8）与云端多模态主力（Qwen4-Max）。',
-    comparison: ['Qwen3.x open; Qwen4-Max API', 'Text + Image + Video → Text', 'Full size ladder & hybrid attn', 'Planned small Qwen4 ≠ open Max'],
-    comparisonZh: ['3.x 开放权重；Qwen4-Max API', '文图视频 → 文本', '全尺寸谱系 / 混合注意力', '未来小型开放版不等于 Max 已开源']
+    caution: 'Qwen4-Max remains proprietary API only; Qwen4-35B-A3B is Apache-2.0 open-weight, but its 20B PLE n-gram + 2B MTP bring total stored weights to 56.8B (plan VRAM accordingly).',
+    cautionZh: 'Qwen4-Max 仍仅限云端 API；Qwen4-35B-A3B 已按 Apache-2.0 开放，但含 20B PLE n-gram 与 2B MTP 后磁盘/显存总重达 56.8B，部署不可只按 3B 激活估算。',
+    use: 'Multilingual & Chinese enterprise workloads, Apache-2.0 local deployment (Qwen4-35B-A3B / Qwen3.8), and 1M multimodal cloud tasks (Qwen4-Max).',
+    useZh: '中文/多语言企业应用、本地 Apache-2.0 部署（Qwen4-35B-A3B / Qwen3.8）与云端多模态主力（Qwen4-Max）。',
+    comparison: ['Qwen4-35B-A3B & 3.x open; Max API', 'Text + Image + Video → Text', 'Full size ladder & DeltaNet/QSA', '56.8B stored weight incl. PLE n-gram'],
+    comparisonZh: ['Qwen4-35B-A3B 与 3.x 开放；Max API', '文图视频 → 文本', '全尺寸谱系 / DeltaNet+QSA', '35B-A3B 含 n-gram 实存 56.8B']
   },
   {
     id: 'glm', name: 'GLM / Z.ai', nameZh: '智谱 GLM / Z.ai', series: 'ChatGLM · GLM-4/5 · Loop',
@@ -241,19 +242,19 @@ export const families = [
     evolution: [
       'GLM-130B and ChatGLM-6B catalyzed bilingual consumer-GPU adoption; GLM-4 expanded to 1M and vision.',
       'GLM-4.5 through GLM-5.3 scaled MoE + DSA + slime async RL + IndexShare to multi-hour engineering.',
-      'GLM-5.4 (Nov 23 / Dec 2 API) loops 28 layers for 2 passes with per-token write gates, cross-loop KV + SWA sharing, and zero-overhead index reuse.'
+      'GLM-5.4 (Nov 23 / Dec 2 API) loops 28 layers ×2 with write gates & cross-loop KV, leaping +9.7 pts on AA v5.0.2 to 41.7 (11.9% hallucination rate).'
     ],
     evolutionZh: [
       'GLM-130B 与 ChatGLM-6B 开启消费级显卡双语开源生态；GLM-4 拓展百万窗口与视觉。',
       'GLM-4.5 至 5.3 依托 MoE + DSA + slime 异步 RL + IndexShare 攻坚长程代码工程。',
-      'GLM-5.4（11-23 发布 / 12-02 API）将 28 层循环执行 2 轮，融合逐 token 门控、跨轮 KV+滑窗共享与零开销索引复用。'
+      'GLM-5.4（11-23 发布 / 12-02 API）将 28 层循环 2 轮，AA v5.0.2 跃升 +9.7 分至 41.7（幻觉率仅 11.9%）。'
     ],
-    caution: 'GLM-5.3 is text-only while GLM-5.3-Flash is a separate 320B/18B MIT multimodal backbone. GLM-5.4 unified AA v5.0.1 evaluation is still pending.',
-    cautionZh: 'GLM-5.3 仅支持文本，5.3-Flash 才是独立重训的 320B/18B 多模态 MIT 底座；GLM-5.4 尚待录入 AA v5.0.1 统一分。',
-    use: 'Long-horizon agentic coding, Loop Transformer efficiency research, and self-hosted MIT engineering workflows (GLM-5.2 / 5.3-Flash).',
-    useZh: '长程代码 Agent、Loop Transformer 架构研究与 MIT 自部署（GLM-5.2 / 5.3-Flash）。',
-    comparison: ['5.x open (MIT/custom); 5.4 API', '5.3 text; 5.3-Flash/5.4 multimodal', 'Agentic coding & Loop depth', '5.3-Flash is a distinct backbone'],
-    comparisonZh: ['5.x 开放；5.4 目前 API 首发', '5.3 纯文；5.3-Flash/5.4 多模态', '代码 Agent / 循环深度架构', 'Flash 是独立多模态底座而非量化版']
+    caution: 'GLM-5.3 is text-only while GLM-5.3-Flash is a separate 320B/18B MIT multimodal backbone. GLM-5.4 open weights are planned with no release date yet ($5.08/task on AA).',
+    cautionZh: 'GLM-5.3 仅支持文本，5.3-Flash 才是独立重训的 320B/18B 多模态 MIT 底座；GLM-5.4 开放权重暂无确切日期（AA 每任务 $5.08）。',
+    use: 'Long-horizon agentic coding, low-hallucination reasoning & Loop Transformer research (GLM-5.4), and MIT self-hosting (GLM-5.2 / 5.3-Flash).',
+    useZh: '长程代码 Agent、低幻觉推理与 Loop 架构研究（GLM-5.4）以及 MIT 自部署（GLM-5.2 / 5.3-Flash）。',
+    comparison: ['5.x open (MIT/custom); 5.4 API', '5.3 text; 5.3-Flash/5.4 multimodal', 'Loop depth & 11.9% hallucination', '5.4 weights pending; $5.08/task'],
+    comparisonZh: ['5.x 开放；5.4 目前 API 首发', '5.3 纯文；5.3-Flash/5.4 多模态', '循环深度 / 11.9% 低幻觉', '5.4 权重待发；单任务成本偏高']
   },
   {
     id: 'minimax', name: 'MiniMax', nameZh: 'MiniMax', series: 'abab · Text-01 · M1–M4',
@@ -263,19 +264,19 @@ export const families = [
     evolution: [
       'Text-01 (456B/45.9B) and M1 (Apache-2.0 CISPO) proved hybrid linear attention at 1M–4M scale.',
       'M2 through M2.7 delivered ultra-efficient 230B/10B coding agents; M3/M3.1-Flash introduced MSA sparse attention.',
-      'MiniMax M4 (Dec 3, 2026) leaped to 2.74T/66B native multimodal MoE with MSA2, MFlashKV, 28-domain RL + MOPD, and 1,589 tok/s/chip on Ascend 950DT.'
+      'MiniMax M4 (Dec 3) leaped to 2.74T/66B multimodal MoE (MSA2 + MFlashKV + 28-domain MOPD) and scored 46.7 on AA v5.0.2 at just $1.74/task (#1 Chinese model).'
     ],
     evolutionZh: [
       'Text-01 与 M1（Apache-2.0）验证了百万级上下文线性混合注意力与长链 RL 路线。',
       'M2–M2.7 以 230B/10B 打造高性价比代码 Agent；M3/M3.1-Flash 引入 MSA 稀疏注意力。',
-      'MiniMax M4（12-03）跃升至 2.74T/66B 原生全模态 MoE，集成 MSA2、MFlashKV、28 领域并行 RL+MOPD，昇腾 950DT 达 1,589 tok/s/芯。'
+      'MiniMax M4（12-03）以 2.74T/66B 全模态 MoE（MSA2 + MFlashKV + 28 领域 MOPD）在 AA v5.0.2 跑出 46.7 分且仅 $1.74/任务（中文阵营榜首）。'
     ],
-    caution: 'MiniMax M4 open weights are announced "to follow" without a fixed date—do not count M4 as currently downloadable open weights yet. M3/M3.1-Flash weights are live.',
-    cautionZh: 'MiniMax M4 权重标注“即将发布”但尚无确切日期，目前仅计 API 可用；M3 / M3.1-Flash 权重已可下载。',
-    use: 'Cost-sensitive 1M coding/3D/GUI multimodal agents and non-NVIDIA hardware inference optimization.',
-    useZh: '高性价比百万上下文代码/3D/GUI 多模态 Agent 及非英伟达算力协同推理。',
-    comparison: ['M3/M3.1 open; M4 weights pending', 'Text + Image + Video → Text', 'Sparse MSA2 / MFlashKV / Ascend', 'Promised M4 weights ≠ live yet'],
-    comparisonZh: ['M3/M3.1 已开放；M4 权重待发', '文图视频 → 文本', 'MSA2 / MFlashKV / 异构芯片协同', '“即将开放权重”不等于已可下载']
+    caution: 'MiniMax M4 weights remain pending safety evaluations as of 2026-12-14—do not count M4 as currently downloadable open weights yet. M3/M3.1-Flash weights are live.',
+    cautionZh: '截至 2026-12-14，MiniMax M4 权重仍待安全评测后发布，暂不计为已开放下载权重；M3 / M3.1-Flash 权重已可下载。',
+    use: 'Cost-sensitive 1M coding/3D/GUI multimodal agents ($1.74/task on AA) and non-NVIDIA hardware inference optimization.',
+    useZh: '高性价比百万上下文代码/3D/GUI 多模态 Agent（AA 仅 $1.74/任务）及非英伟达算力协同推理。',
+    comparison: ['M3/M3.1 open; M4 weights pending', 'Text + Image + Video → Text', 'AA 46.7 at $1.74 · MSA2/MFlashKV', 'Promised M4 weights ≠ live yet'],
+    comparisonZh: ['M3/M3.1 已开放；M4 权重待发', '文图视频 → 文本', 'AA 46.7 / $1.74 · MSA2/MFlashKV', '“即将开放权重”不等于已可下载']
   },
   {
     id: 'mimo', name: 'Xiaomi MiMo', nameZh: '小米 MiMo', series: 'MiMo-7B · V2-Flash · V2.6',
@@ -302,24 +303,24 @@ export const families = [
   {
     id: 'hunyuan', name: 'Tencent Hunyuan', nameZh: '腾讯混元', series: 'Hunyuan · Hy3 · Hy4',
     color: '#178a7a', compare: 'hy4', originYear: 2023, region: 'CN',
-    thesis: 'Enterprise productivity and Apache-2.0 open MoEs advancing Gated DSA, IndexCache, LatentMoE, Engram memory, and CLI/GUI computer use.',
-    thesisZh: '聚焦中文办公与长程生产力：以 Apache-2.0 开放 Hy4（Gated DSA + IndexCache）与极致低价 Hy4 flash（LatentMoE + Engram）。',
+    thesis: 'Enterprise productivity and open-weight MoEs advancing Gated DSA, IndexCache, LatentMoE, Engram memory, and CLI/GUI computer use.',
+    thesisZh: '聚焦中文办公与长程生产力：开放 Hy4（Gated DSA + IndexCache）与极致低价 Hy4 flash（LatentMoE + Engram）。',
     evolution: [
       'Hunyuan-Large (389B/52B) and A13B (80B/13B) established Tencent’s open MoE & hybrid-thinking footprint.',
-      'Hy3 (295B/21B) transitioned to long-horizon agents; Hy4 Preview (Aug 28) debuted 770B/49B Gated DSA + iHC.',
-      'Hy4 GA (Nov 4) added native vision/video and CLI/GUI/Blender computer use (AA 35); Hy4 flash (Nov 16) slashed KV 6× via LatentMoE + 64B Engram at $0.07/$0.28.'
+      'Hy3 (295B/21B) transitioned to long-horizon agents; Hy4 Preview (Aug 28) debuted 770B/49B Gated DSA + iHC under Apache-2.0.',
+      'Hy4 GA (Nov 4) added native vision/video & CLI/GUI computer use (AA 34.6; final HF weights use Tencent Hy License 1.0); Hy4 flash (Nov 16) slashed KV 6× via LatentMoE + 64B Engram at $0.07/$0.28.'
     ],
     evolutionZh: [
       'Hunyuan-Large（389B/52B）与 A13B（80B/13B）夯实腾讯开放 MoE 与快慢思考体系。',
-      'Hy3 转向长程 Agent；Hy4 Preview（08-28）首发 770B/49B Gated DSA + iHC。',
-      'Hy4 正式版（11-04）补齐原生多模态与 CLI/GUI/CAD 电脑操作（AA 35）；Hy4 flash（11-16）以 LatentMoE + 64B Engram 将 KV 压至 1/6、API 低至 $0.07/$0.28。'
+      'Hy3 转向长程 Agent；Hy4 Preview（08-28）以 Apache-2.0 首发 770B/49B Gated DSA + iHC。',
+      'Hy4 正式版（11-04）补齐原生多模态与 CLI/GUI/CAD 电脑操作（最终权重采用 Tencent Hy License 1.0）；Hy4 flash（11-16）以 LatentMoE + 64B Engram 将 KV 压至 1/6、API 低至 $0.07/$0.28。'
     ],
-    caution: 'Hy4’s 770B/49B excludes ViT and speculative drafter; Hy4 flash’s 224B press total splits into 155.5B backbone + 64B Engram. Internal blind tests differ from AA.',
-    cautionZh: 'Hy4 770B/49B 不含视觉与草稿头；Hy4 flash 224B 含 64B Engram；内部盲评不等同于独立总榜。',
-    use: 'Chinese enterprise office/finance automation, Apache-2.0 self-hosting, and ultra-low-cost daily workflows (Hy4 flash).',
-    useZh: '中文办公/金融生产力、Apache-2.0 私有化部署与极低成本日常工作流（Hy4 flash）。',
-    comparison: ['Hy4 Apache-2.0; Hy4 flash open', 'Text + Image + Video → Text', 'Productivity / CLI+GUI / Engram', 'Engram & drafter counted separately'],
-    comparisonZh: ['Hy4 Apache-2.0；Hy4 flash 开放', '文图视频 → 文本', '办公生产力 / 电脑操作 / Engram', 'Engram 与草稿头参数需拆开看']
+    caution: 'Final Hy4 weights on HF switched from Apache-2.0 (preview) to Tencent Hy License 1.0 (separate license required for MaaS >$50M revenue or >100M MAU; internal use exempt). Hy4 flash’s 224B total includes 64B Engram.',
+    cautionZh: 'HF 上最终版 Hy4 权重已由预览版 Apache-2.0 改为 Tencent Hy License 1.0（商业 MaaS >$50M 营收或 >1 亿 MAU 需另行授权，内部自用免许可）；Hy4 flash 224B 含 64B Engram。',
+    use: 'Chinese enterprise office/finance automation, internal self-hosting (Hy4), and ultra-low-cost daily workflows (Hy4 flash).',
+    useZh: '中文办公/金融生产力、企业内部私有化部署（Hy4）与极低成本日常工作流（Hy4 flash）。',
+    comparison: ['Hy4 Tencent Hy License 1.0; Preview Apache-2.0', 'Text + Image + Video → Text', 'Productivity / CLI+GUI / Engram', 'Final Hy4 ≠ pure Apache-2.0; Engram separate'],
+    comparisonZh: ['Hy4 采用 Tencent Hy License 1.0', '文图视频 → 文本', '办公生产力 / 电脑操作 / Engram', '最终权重非纯 Apache-2.0；Engram 拆开看']
   },
   {
     id: 'kimi', name: 'Moonshot / Kimi', nameZh: '月之暗面 Kimi', series: 'Moonshot · Kimi K2/K3',
@@ -416,9 +417,26 @@ export const entrants = [
     access: 'Proprietary API ($1.00/$2.70; open weights promised)', accessZh: 'API（$1.00/$2.70；官方承诺随后开放权重）',
     isOpen: false,
     aaScore: 40.4, aaCost: 2.53, aaTime: 8.1,
-    highlight: 'Fastest high-intelligence frontier model in its tier: AA v5.0.1 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input.',
-    highlightZh: '同档位速度标杆：AA v5.0.1 达 40.4 分且单任务仅耗时 8.1 分钟（109 tok/s，比 K3.1 Pro 快 4.3 倍），原生支持多图与视频输入。',
+    highlight: 'Fastest high-intelligence frontier model in its tier: AA v5.0.2 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input.',
+    highlightZh: '同档位速度标杆：AA v5.0.2 达 40.4 分且单任务仅耗时 8.1 分钟（109 tok/s，比 K3.1 Pro 快 4.3 倍），原生支持多图与视频输入。',
     sources: ['step5-eval', 'aa-board']
+  },
+  {
+    id: 'thinkingmachines-inkling-2',
+    vendor: 'Thinking Machines Lab', vendorZh: 'Thinking Machines Lab',
+    name: 'Inkling 2 (Small & Mini)', nameZh: 'Inkling 2（Small 与 Mini）',
+    date: '2026-11-12', region: 'US', color: '#8b5cf6',
+    parameters: 'Small: 594B / 17B active · Mini: 26.4B / 3.4B active (Looped 3×)',
+    parametersZh: 'Small：594B/17B 激活 · Mini：26.4B/3.4B 激活（3 轮循环）',
+    architecture: 'Small: 48L Local/Global MoE · Mini: 24L Looped MoE (48 eff. passes)',
+    architectureZh: 'Small：48 层局部/全局混合 MoE · Mini：24 层 Looped MoE（等效 48 层）',
+    context: '1M native (Text + Image)', contextZh: '1M 原生（图文多模态）',
+    access: 'Open weights (Apache-2.0 on HF) + Tinker ($0.30/$1.00)', accessZh: '开放权重 Apache-2.0（HF）+ Tinker（$0.30/$1.00）',
+    isOpen: true,
+    aaScore: 31.0, aaCost: 1.18, aaTime: 19.3,
+    highlight: 'Apache-2.0 open-weight multimodal MoE line: Inkling 2 Small (594B/17B, NVFP4 ~394GB, AA 31.0 at $1.18/task) + Nov 20 Inkling 2 Mini (26.4B/3.4B 3-pass Looped MoE in ~20GB, AA 20.0).',
+    highlightZh: '纯 Apache-2.0 多模态开放权重系列：Inkling 2 Small（594B/17B，NVFP4 仅 ~394GB，AA 31.0 / $1.18）与 11-20 发布的 Inkling 2 Mini（26.4B/3.4B 三轮 Looped MoE，约 20GB 单卡可跑，AA 20.0）。',
+    sources: ['hf:thinkingmachines/Inkling-2-Small', 'hf:thinkingmachines/Inkling-2-Mini', 'aa-board']
   }
 ];
 
@@ -428,30 +446,33 @@ export const models = JSON.parse(
 
 export const benchmarks = {
   title: 'Artificial Analysis Intelligence Index',
-  version: '5.0.1',
+  version: '5.0.2',
   asOf,
-  sources: ['aa-board', 'aa-method'],
-  selection: 'Top-observed public configuration per frontier lineage as of 2026-12-04 (plus Dec 2026 entrants Amazon Ergo & Step 5). Not equal-budget; never subtract against legacy v4.3.2.',
-  selectionZh: '截至 2026-12-04 各系列最高观测公开配置（含 12 月新晋 Amazon Ergo 与 Step 5）。非等预算比赛，严禁与旧版 v4.3.2 直接相减。',
+  sources: ['aa-board', 'aa-method', 'aa-gpt-6-3-astra', 'aa-minimax-m4', 'aa-glm-5-4'],
+  selection: 'Top-observed public configuration per frontier lineage as of 2026-12-14 (plus late-2026 entrants Amazon Ergo, Step 5 & Thinking Machines Inkling 2). Not equal-budget; never subtract against legacy v4.3.2.',
+  selectionZh: '截至 2026-12-14 各系列最高观测公开配置（含新晋 Amazon Ergo、Step 5 与 Thinking Machines Inkling 2）。非等预算比赛，严禁与旧版 v4.3.2 直接相减。',
   timeMetric: 'Time per Task (minutes, lower is better)',
   rows: [
-    { family: 'anthropic', label: 'Anthropic', model: 'Claude Fable 5.2 (Max, Default Fallback)', score: 64.8, cost: 26.54, timeMinutes: 40.9, priceIn: 8.0, priceOut: 40.0, open: false, note: '#1 overall; 275M output tokens across suite; $0.20 cache reads' },
-    { family: 'openai', label: 'OpenAI', model: 'GPT-6.2 Astra (Max)', score: 62.2, cost: 4.00, timeMinutes: 11.5, priceIn: 8.0, priceOut: 40.0, open: false, note: 'Same $8/$40 rate as Fable 5.2, but 4.2× fewer output tokens → $4.00/task' },
-    { family: 'google', label: 'Google', model: 'Gemini 4 Neon (Xhigh)', score: 61.5, cost: 6.44, timeMinutes: 13.9, priceIn: 3.0, priceOut: 15.0, open: false, note: 'Outscores Carbon (60.1) at faster task time; 95% cache discount ($0.15)' },
-    { family: 'google', label: 'Google (Ref)', model: 'Gemini 4 Carbon (High)', score: 60.1, cost: 5.48, timeMinutes: 31.8, priceIn: 4.0, priceOut: 20.0, open: false, secondary: true, note: 'Earlier Nov 10 GA flagship kept for Carbon vs Neon comparison' },
-    { family: 'openai', label: 'OpenAI (Ref)', model: 'GPT-6.2 Sol (Max)', score: 57.3, cost: 1.86, timeMinutes: 7.9, priceIn: 2.0, priceOut: 10.0, open: false, secondary: true, note: 'Matches prior GPT-6 Astra (57) at fraction of cost and 7.9 min/task' },
-    { family: 'meta', label: 'Meta', model: 'Muse Wonder Full (Max)', score: 50.0, cost: null, timeMinutes: null, priceIn: null, priceOut: null, open: false, note: 'Subscription / preview tier; API cost & task time unmeasured on AA' },
-    { family: 'kimi', label: 'Moonshot / Kimi', model: 'Kimi K3.1 Pro', score: 46.6, cost: 3.68, timeMinutes: 34.6, priceIn: 2.0, priceOut: 10.0, open: true, note: '#1 open-weight model globally (2.8T/104B, 69 KDA + 24 Gated DSA)' },
-    { family: 'qwen', label: 'Qwen', model: 'Qwen4-Max', score: 43.0, cost: 3.27, timeMinutes: 32.1, priceIn: 1.5, priceOut: 4.5, open: false, note: '2.4T/71B + 328B n-gram cloud flagship; smaller open weights planned' },
-    { family: 'entrant-step', label: 'StepFun ★', model: 'Step 5 (Dec 1)', score: 40.4, cost: 2.53, timeMinutes: 8.1, priceIn: 1.0, priceOut: 2.7, open: false, entrant: true, note: 'New Dec 2026 entrant: 600B/27B multimodal MoE, 8.1 min/task (109 tok/s)' },
-    { family: 'entrant-amazon', label: 'Amazon ★', model: 'Amazon Ergo 1.0 (Dec 1)', score: 38.0, cost: 1.65, timeMinutes: 14.2, priceIn: 1.0, priceOut: 3.0, open: true, entrant: true, note: 'New Dec 2026 entrant: #1 US open-weight (1.1T/55B), >400 tok/s Trainium3' },
-    { family: 'xai', label: 'xAI / Grok', model: 'Grok 4.7 (Xhigh)', score: 35.0, cost: 7.77, timeMinutes: 24.8, priceIn: null, priceOut: null, open: false, note: '500K coding & knowledge work flagship' },
-    { family: 'hunyuan', label: 'Tencent Hunyuan', model: 'Tencent Hy4', score: 34.6, cost: 1.03, timeMinutes: 13.6, priceIn: 0.9, priceOut: 2.7, open: true, note: 'Apache-2.0 770B/49B multimodal MoE + CLI/GUI computer use' },
-    { family: 'deepseek', label: 'DeepSeek', model: 'DeepSeek-V4.1-Flash-1017 (Max)', score: 33.0, cost: 0.60, timeMinutes: 13.0, priceIn: 0.15, priceOut: 0.6, open: true, note: 'MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader' },
-    { family: 'glm', label: 'GLM / Z.ai', model: 'GLM-5.3 (Max)', score: 32.0, cost: 5.01, timeMinutes: 22.1, priceIn: 1.4, priceOut: 4.4, open: true, note: 'GLM-5.4 Loop Transformer AA v5.0.1 run pending as of Dec 4, 2026' },
-    { family: 'mimo', label: 'Xiaomi MiMo', model: 'MiMo-V2.6-Pro', score: 30.0, cost: 0.26, timeMinutes: 37.8, priceIn: 0.435, priceOut: 0.87, open: true, note: 'Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal' },
-    { family: 'minimax', label: 'MiniMax', model: 'MiniMax-M3.1-Flash', score: 29.0, cost: 0.49, timeMinutes: 15.9, priceIn: 0.15, priceOut: 0.6, open: true, note: 'MiniMax M4 (Dec 3, 2.74T/66B) AA v5.0.1 run pending as of Dec 4, 2026' },
-    { family: 'mistral', label: 'Mistral AI', model: 'Mistral Large 4 (High)', score: 26.0, cost: 2.06, timeMinutes: 18.0, priceIn: 0.7, priceOut: 2.1, open: true, note: '1T/52B 1M-ctx open weights (MaaS-restricted license)' }
+    { family: 'anthropic', label: 'Anthropic', model: 'Claude Fable 5.2 (Max, Default Fallback)', score: 64.8, cost: 26.54, timeMinutes: 40.9, priceIn: 8.0, priceOut: 40.0, open: false, note: '#1 overall; 275M output tokens across suite; $0.20 cache reads', noteZh: '总榜第一；评测集输出达 2.75 亿 token；缓存读 $0.20' },
+    { family: 'openai', label: 'OpenAI', model: 'GPT-6.3 Astra (Max)', score: 64.0, cost: 6.13, timeMinutes: 12.5, priceIn: 8.0, priceOut: 40.0, open: false, note: 'Dec 11 flagship: native audio+video & 24h Persistent mode; 4.3× cheaper/task than Fable 5.2 at same $8/$40 rate', noteZh: '12-11 新旗舰：原生音视频 + 24h 持久模式；同 $8/$40 单价下比 Fable 5.2 省 4.3 倍' },
+    { family: 'openai', label: 'OpenAI (Ref)', model: 'GPT-6.2 Astra (Max)', score: 62.2, cost: 4.00, timeMinutes: 11.5, priceIn: 8.0, priceOut: 40.0, open: false, secondary: true, note: 'Prior Nov 17 flagship kept for 6.2 vs 6.3 cost/conciseness comparison ($4.00/task)', noteZh: '保留 11-17 前代旗舰用于对比 6.2→6.3 单任务成本变化（$4.00/任务）' },
+    { family: 'google', label: 'Google', model: 'Gemini 4 Neon (Xhigh)', score: 61.5, cost: 6.44, timeMinutes: 13.9, priceIn: 3.0, priceOut: 15.0, open: false, note: 'Outscores Carbon (60.1) at faster task time; 95% cache discount ($0.15)', noteZh: '以不到一半耗时反超 Carbon（60.1）；缓存读 95% 折扣至 $0.15' },
+    { family: 'google', label: 'Google (Ref)', model: 'Gemini 4 Carbon (High)', score: 60.1, cost: 5.48, timeMinutes: 31.8, priceIn: 4.0, priceOut: 20.0, open: false, secondary: true, note: 'Earlier Nov 10 GA flagship kept for Carbon vs Neon comparison', noteZh: '保留 11-10 正式版用于 Carbon 与 Neon 对比' },
+    { family: 'openai', label: 'OpenAI (Ref)', model: 'GPT-6.2 Sol (Max)', score: 57.3, cost: 1.86, timeMinutes: 7.9, priceIn: 2.0, priceOut: 10.0, open: false, secondary: true, note: 'Matches prior GPT-6 Astra (57) at $1.86/task and 7.9 min/task', noteZh: '仅 $1.86/任务、7.9 分钟即可追平上代 GPT-6 Astra 水平' },
+    { family: 'meta', label: 'Meta', model: 'Muse Wonder Full (Max)', score: 50.0, cost: null, timeMinutes: null, priceIn: null, priceOut: null, open: false, note: 'Subscription / preview tier; API cost & task time unmeasured on AA', noteZh: '订阅/预览档；AA 暂未测 API 单任务成本与耗时' },
+    { family: 'minimax', label: 'MiniMax', model: 'MiniMax M4 (Max)', score: 46.7, cost: 1.74, timeMinutes: 31.9, priceIn: 0.8, priceOut: 3.1, open: false, note: '#1 Chinese model on AA v5.0.2 at <1/2 Kimi K3.1 cost ($1.74/task); weights still pending', noteZh: 'AA v5.0.2 中文阵营第一，单任务仅 $1.74（不到 K3.1 一半）；权重待发暂标闭源' },
+    { family: 'kimi', label: 'Moonshot / Kimi', model: 'Kimi K3.1 Pro', score: 46.6, cost: 3.68, timeMinutes: 34.6, priceIn: 2.0, priceOut: 10.0, open: true, note: '#1 live open-weight model globally (2.8T/104B, 69 KDA + 24 Gated DSA; custom license)', noteZh: '全球已开放下载权重第一（2.8T/104B，69 KDA + 24 Gated DSA，自定义许可）' },
+    { family: 'qwen', label: 'Qwen', model: 'Qwen4-Max', score: 43.0, cost: 3.27, timeMinutes: 32.1, priceIn: 1.5, priceOut: 4.5, open: false, note: '2.4T/71B + 328B n-gram cloud flagship; Apache-2.0 Qwen4-35B-A3B open weights live', noteZh: '2.4T/71B + 328B n-gram 云端旗舰；同代小尺寸 Qwen4-35B-A3B 已开源' },
+    { family: 'glm', label: 'GLM / Z.ai', model: 'GLM-5.4 (Max)', score: 41.7, cost: 5.08, timeMinutes: 13.2, priceIn: 1.4, priceOut: 4.4, open: false, note: 'First Loop Transformer flagship: +9.7 pts vs GLM-5.3 (32.0), 11.9% hallucination rate; weights planned', noteZh: '首个 Loop Transformer 旗舰：较 GLM-5.3 暴涨 +9.7 分、幻觉率仅 11.9%；权重待发' },
+    { family: 'entrant-step', label: 'StepFun ★', model: 'Step 5 (Dec 1)', score: 40.4, cost: 2.53, timeMinutes: 8.1, priceIn: 1.0, priceOut: 2.7, open: false, entrant: true, note: 'Late-2026 entrant: 600B/27B multimodal MoE, 8.1 min/task (109 tok/s); weights promised', noteZh: '新晋势力：600B/27B 多模态 MoE，仅 8.1 分钟/任务；承诺后续开源权重' },
+    { family: 'entrant-amazon', label: 'Amazon ★', model: 'Amazon Ergo 1.0 (Dec 1)', score: 38.0, cost: 1.65, timeMinutes: 14.2, priceIn: 1.0, priceOut: 3.0, open: true, entrant: true, note: '#1 US open-weight (1.1T/55B), >400 tok/s Trainium3 / 2,200 tok/s Trainium3SR', noteZh: '美国开放权重第一（1.1T/55B），Trainium3 400+ tok/s / SRAM 芯片 2,200 tok/s' },
+    { family: 'xai', label: 'xAI / Grok', model: 'Grok 4.7 (Xhigh)', score: 35.0, cost: 7.77, timeMinutes: 24.8, priceIn: null, priceOut: null, open: false, note: '500K coding & knowledge work flagship', noteZh: '500K 长程编码与专业知识工作旗舰' },
+    { family: 'hunyuan', label: 'Tencent Hunyuan', model: 'Tencent Hy4', score: 34.6, cost: 1.03, timeMinutes: 13.6, priceIn: 0.9, priceOut: 2.7, open: true, note: '770B/49B multimodal MoE + CLI/GUI; final HF weights use Tencent Hy License 1.0 (MaaS cap)', noteZh: '770B/49B 多模态 MoE + 电脑操作；最终权重改用 Tencent Hy License 1.0' },
+    { family: 'deepseek', label: 'DeepSeek', model: 'DeepSeek-V4.1-Flash-1017 (Max)', score: 33.0, cost: 0.60, timeMinutes: 13.0, priceIn: 0.15, priceOut: 0.6, open: true, note: 'MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader', noteZh: 'MIT 552B MoE（预填 8B / 解码 16B 非对称 CED）；$0.60/任务高能效标杆' },
+    { family: 'entrant-tm', label: 'Thinking Machines ★', model: 'Inkling 2 Small', score: 31.0, cost: 1.18, timeMinutes: 19.3, priceIn: 0.3, priceOut: 1.0, open: true, entrant: true, note: 'Apache-2.0 594B/17B multimodal MoE (NVFP4 ~394GB); sibling Inkling 2 Mini is 26.4B Looped MoE', noteZh: '纯 Apache-2.0 594B/17B 多模态 MoE（NVFP4 约 394GB）；同系 Mini 为 26.4B 三轮循环 MoE' },
+    { family: 'mimo', label: 'Xiaomi MiMo', model: 'MiMo-V2.6-Pro', score: 30.0, cost: 0.26, timeMinutes: 37.8, priceIn: 0.435, priceOut: 0.87, open: true, note: 'Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal', noteZh: '榜单最低单任务成本（$0.26）；MIT 1.02T/42B 原生全模态' },
+    { family: 'mistral', label: 'Mistral AI', model: 'Mistral Large 4 (High)', score: 26.0, cost: 2.06, timeMinutes: 18.0, priceIn: 0.7, priceOut: 2.1, open: true, note: '1T/52B 1M-ctx open weights (Mistral Ecosystem MaaS-restricted license)', noteZh: '1T/52B 百万窗口开放权重（限制商业 MaaS 托管）' },
+    { family: 'qwen', label: 'Qwen (Ref)', model: 'Qwen4-35B-A3B (Xhigh)', score: 25.0, cost: 0.55, timeMinutes: null, priceIn: 0.06, priceOut: 0.36, open: true, secondary: true, note: 'Dec 4 Apache-2.0 #1 open-weight <150B (35B/3B + 20B PLE n-gram; 1M native ctx)', noteZh: '12-04 发布 Apache-2.0，150B 以下开放权重第一（35B/3B + 20B PLE n-gram）' }
   ]
 };
 

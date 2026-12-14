@@ -1,0 +1,47 @@
+name: New Model Release / RSI Paper
+description: Submit a verified frontier model release, AA benchmark update, or RSI paper with primary sources.
+labels: ["data-update"]
+body:
+  - type: input
+    id: model_name
+    attributes:
+      label: Model / Paper Name
+      placeholder: "e.g., GPT-6.3 Astra / Qwen4-35B-A3B / RSI-Env"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Track
+      options:
+        - Core Lineage Milestone (13 families)
+        - Emerging Frontier Entrant
+        - Artificial Analysis Benchmark Update
+        - RSI / Automated R&D Audit
+    validations:
+      required: true
+  - type: input
+    id: release_date
+    attributes:
+      label: Verified Release Date (YYYY-MM-DD or YYYY-MM)
+      description: Use official launch/publication date — never Hugging Face repo creation timestamps.
+      placeholder: "2026-12-11"
+    validations:
+      required: true
+  - type: textarea
+    id: primary_sources
+    attributes:
+      label: Primary Source URLs (HTTPS)
+      description: Official announcement, API changelog, Hugging Face / GitHub model card, arXiv PDF, or Artificial Analysis page.
+      placeholder: |
+        - https://openai.com/index/...
+        - https://huggingface.co/...
+    validations:
+      required: true
+  - type: textarea
+    id: specs
+    attributes:
+      label: Verified Specifications & License
+      description: Total/Active params (separate Engram/PLE/ViT/drafters), architecture, context window, exact license, and AA v5 metrics if available.
+    validations:
+      required: true

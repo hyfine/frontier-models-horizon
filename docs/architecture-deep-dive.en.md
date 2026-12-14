@@ -27,23 +27,23 @@ Instead of paying `O(L²)` across every layer, late-2026 frontier designs mix **
 ### M3. Gated Recurrent Depth (Loop Transformer)
 ![Architectural Blueprints of Four Landmark 2026 Models](../assets/architecture-anatomy.svg)
 
-**Z.ai GLM-5.4** (announced Nov 23, API GA Dec 2, 2026) is the **first production Loop Transformer flagship**:
-- Loops **28 layers** of the GLM-5 base for **2 iterations** to reach effective reasoning depth comparable to 2T–3T models without multiplying weight memory.
+**Z.ai GLM-5.4** (announced Nov 23, API GA Dec 2, 2026) is the **first production Loop Transformer flagship**, now joined at edge scale by **Thinking Machines Inkling 2 Mini** (Nov 20, `26.4B/3.4B` Apache-2.0 looping its middle `12` layers `3×` for `48` effective layer applications in `~20GB`):
+- **GLM-5.4** loops **28 of 78 layers** of the GLM-5 base for **2 iterations**, jumping **`+9.7` AA v5.0.2 points (`32.0 → 41.7`)** with an `11.9%` hallucination rate (#3 lowest on AA) without multiplying weight memory.
 - Uses **per-token dynamic write gates (`βΔ`)**: pass 1 builds global context conservatively; pass 2 opens gates selectively on harder tokens.
-- Solves the naive `2×` KV blowup via **cross-loop sparse KV sharing + a local sliding window** for pass 2, while reusing pass-1 sparse attention indices at **zero indexing overhead**—sustaining `70–80 tok/s` peak and `200 tok/s` off-peak at 1M context.
+- Solves the naive `2×` KV blowup via **cross-loop sparse KV sharing + a local sliding window** for pass 2, while reusing pass-1 sparse attention indices at **zero indexing overhead** (`13.2 min/task` on AA).
 
 ### M4. Parametric N-gram / Engram Tables & SSD KV Offloading
 Static factual/lexical lookup no longer needs expensive active FFN FLOPs:
-- **Qwen4-Max:** `328B` n-gram embedding alongside the `2.4T / 71B` MoE backbone.
+- **Qwen4-Max & Qwen4-35B-A3B:** `328B` n-gram table on `Qwen4-Max` (`2.4T/71B`), and `20B` Per-Layer N-gram Embedding (PLE) + `2B` MTP alongside the `35B/3B` Apache-2.0 `Qwen4-35B-A3B` (`56.8B` stored, AA `25.0`, `#1 <150B`).
 - **DeepSeek-V4.1-Flash:** `196B` Engram memory table separate from the `552B` backbone.
 - **Tencent Hy4 flash:** `64B` Engram + `LatentMoE (16/512)` cuts KV cache to **1/6 of Hy4** and **1/24 of Hy3**.
-- **MiniMax M4 (`MFlashKV`):** Offloads cold 1M-context KV cache blocks to NVMe SSD, breaking HBM capacity ceilings across heterogeneous accelerators.
+- **MiniMax M4 (`MFlashKV`):** Offloads cold 1M-context KV cache blocks (4 KiB SSD-aligned) to NVMe SSD, achieving **46.7 AA at `$1.74/task`** across heterogeneous accelerators.
 
-### M5. Multi-Domain Verifiable RL & MOPD Consolidation
-Post-training now centers on parallel verifiable environments followed by **Multi-Teacher On-Policy Distillation (MOPD)**:
+### M5. Multi-Domain Verifiable RL, MOPD & 24h Persistent Reasoning
+Post-training now centers on parallel verifiable environments followed by **Multi-Teacher On-Policy Distillation (MOPD)** and extended autonomous budgets:
 - **MiniMax M4** trains **28 domain-specialized RL experts** across 7+ domains in parallel, then merges them via MOPD.
 - **Xiaomi MiMo-V2.6** pairs asynchronous large-batch RL (`GRS/GAR`) with `MOPD2` distillation and open-sources both checkpoints under MIT.
-- **OpenAI GPT-6.2 Astra** optimizes **output conciseness** directly, slashing AA v5.0.1 output volume to `65.8M` tokens vs `275M` for Claude Fable 5.2 (`$4.00` vs `$26.54` per task at identical `$8/$40` list rates).
+- **OpenAI GPT-6.3 Astra** (Dec 11) pairs output conciseness (`$6.13/task` at AA `64.0` vs Fable 5.2's `$26.54/task`) with a **24-hour Persistent mode** (lifting open math research `67.3% → 78.5%`).
 
 ### M6. Disaggregated Silicon & Speculative Drafters
 ![End-to-End Lifecycle Flowchart](../assets/inference-flow.svg)

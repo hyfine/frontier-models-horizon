@@ -14,12 +14,13 @@ Contributions that add verified frontier model releases, correct date precision,
 
 ```bash
 # 1. Edit data/models-seed.json, data/catalog.mjs, or data/insights.mjs
-# 2. Rebuild generated SVGs, data exports, web bundle, and CATALOG.md
-node scripts/build.mjs
+# 2. Rebuild generated SVGs, data exports, web bundle, CATALOG.md, glossary, and README tables
+npm run build
 
-# 3. Run automated consistency & translation checks
-node scripts/build.mjs --check
-node --check assets/app.js
+# 3. Run automated consistency, determinism, unit tests, and health checks
+npm run check
+npm test
+npm run audit:health
 ```
 
-Open a pull request summarizing the primary source(s) for every changed row.
+For autonomous AI-assisted updates, invoke the bundled skill at [`.github/skills/frontier-horizon-update/SKILL.md`](.github/skills/frontier-horizon-update/SKILL.md). Open a pull request summarizing the primary source(s) for every changed row.

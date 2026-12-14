@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-14",
   "families": 13,
-  "totalModels": 285,
+  "totalModels": 287,
   "models": [
     {
       "id": "gpt-1",
@@ -241,32 +241,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "chatglm6b",
-      "family": "glm",
-      "date": "2023-03-14",
-      "datePrecision": "day",
-      "name": "ChatGLM-6B",
-      "nameZh": "ChatGLM-6B",
-      "parameters": "6B / 6B",
-      "parametersZh": "6B / 6B",
-      "architecture": "Dense",
-      "architectureZh": "Dense",
-      "archType": "Dense",
-      "context": "2K",
-      "contextZh": "2K",
-      "has1M": false,
-      "access": "Open weights (custom license)",
-      "accessZh": "开放权重，自定义许可",
-      "isOpen": true,
-      "featureZh": "消费级 GPU 的双语聊天模型",
-      "evidenceNoteZh": "",
-      "sources": [
-        "gh:THUDM/ChatGLM-6B"
-      ],
-      "feature": "Consumer-GPU bilingual conversational open model.",
-      "evidenceNote": ""
-    },
-    {
       "id": "claude-1",
       "family": "anthropic",
       "date": "2023-03-14",
@@ -290,6 +264,32 @@
         "an:introducing-claude"
       ],
       "feature": "Constitutional AI conversational assistant (initial 9K, later 100K).",
+      "evidenceNote": ""
+    },
+    {
+      "id": "chatglm6b",
+      "family": "glm",
+      "date": "2023-03-14",
+      "datePrecision": "day",
+      "name": "ChatGLM-6B",
+      "nameZh": "ChatGLM-6B",
+      "parameters": "6B / 6B",
+      "parametersZh": "6B / 6B",
+      "architecture": "Dense",
+      "architectureZh": "Dense",
+      "archType": "Dense",
+      "context": "2K",
+      "contextZh": "2K",
+      "has1M": false,
+      "access": "Open weights (custom license)",
+      "accessZh": "开放权重，自定义许可",
+      "isOpen": true,
+      "featureZh": "消费级 GPU 的双语聊天模型",
+      "evidenceNoteZh": "",
+      "sources": [
+        "gh:THUDM/ChatGLM-6B"
+      ],
+      "feature": "Consumer-GPU bilingual conversational open model.",
       "evidenceNote": ""
     },
     {
@@ -1241,32 +1241,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "grok1-5",
-      "family": "xai",
-      "date": "2024-03-28",
-      "datePrecision": "day",
-      "name": "Grok-1.5",
-      "nameZh": "Grok-1.5",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Undisclosed",
-      "architectureZh": "未公开",
-      "archType": "Undisclosed",
-      "context": "128K",
-      "contextZh": "128K",
-      "has1M": false,
-      "access": "Preview / product",
-      "accessZh": "预览/产品",
-      "isOpen": false,
-      "featureZh": "推理和长上下文升级",
-      "evidenceNoteZh": "",
-      "sources": [
-        "xa:grok-1.5"
-      ],
-      "feature": "128K long-context and reasoning upgrade.",
-      "evidenceNote": ""
-    },
-    {
       "id": "qwen1-5-moe",
       "family": "qwen",
       "date": "2024-03-28",
@@ -1291,6 +1265,32 @@
         "hf:Qwen/Qwen1.5-MoE-A2.7B-Chat"
       ],
       "feature": "First sparse MoE in the Qwen line (14.3B/2.7B, Apache-2.0).",
+      "evidenceNote": ""
+    },
+    {
+      "id": "grok1-5",
+      "family": "xai",
+      "date": "2024-03-28",
+      "datePrecision": "day",
+      "name": "Grok-1.5",
+      "nameZh": "Grok-1.5",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "128K",
+      "contextZh": "128K",
+      "has1M": false,
+      "access": "Preview / product",
+      "accessZh": "预览/产品",
+      "isOpen": false,
+      "featureZh": "推理和长上下文升级",
+      "evidenceNoteZh": "",
+      "sources": [
+        "xa:grok-1.5"
+      ],
+      "feature": "128K long-context and reasoning upgrade.",
       "evidenceNote": ""
     },
     {
@@ -2541,6 +2541,32 @@
       "evidenceNote": ""
     },
     {
+      "id": "hunyuan-turbo-s",
+      "family": "hunyuan",
+      "date": "2025-02",
+      "datePrecision": "month",
+      "name": "Hunyuan-Turbo S",
+      "nameZh": "Hunyuan-Turbo S",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Hybrid architecture (details unverified)",
+      "architectureZh": "混合架构，细节未核实",
+      "archType": "Hybrid-MoE",
+      "context": "Varies by service tier",
+      "contextZh": "按服务版本",
+      "has1M": false,
+      "access": "Proprietary API",
+      "accessZh": "API 闭源",
+      "isOpen": false,
+      "featureZh": "低延迟回答，非 T1 推理模型",
+      "evidenceNoteZh": "仅月份",
+      "sources": [
+        "hunyuan-home"
+      ],
+      "feature": "Low-latency hybrid-architecture fast-response API.",
+      "evidenceNote": "Month-level precision only."
+    },
+    {
       "id": "grok3",
       "family": "xai",
       "date": "2025-02",
@@ -2566,32 +2592,6 @@
       ],
       "feature": "Test-time reasoning compute and integrated live web/X search.",
       "evidenceNote": "Livestream Feb 17 (US) vs blog Feb 19; kept at month precision."
-    },
-    {
-      "id": "hunyuan-turbo-s",
-      "family": "hunyuan",
-      "date": "2025-02",
-      "datePrecision": "month",
-      "name": "Hunyuan-Turbo S",
-      "nameZh": "Hunyuan-Turbo S",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Hybrid architecture (details unverified)",
-      "architectureZh": "混合架构，细节未核实",
-      "archType": "Hybrid-MoE",
-      "context": "Varies by service tier",
-      "contextZh": "按服务版本",
-      "has1M": false,
-      "access": "Proprietary API",
-      "accessZh": "API 闭源",
-      "isOpen": false,
-      "featureZh": "低延迟回答，非 T1 推理模型",
-      "evidenceNoteZh": "仅月份",
-      "sources": [
-        "hunyuan-home"
-      ],
-      "feature": "Low-latency hybrid-architecture fast-response API.",
-      "evidenceNote": "Month-level precision only."
     },
     {
       "id": "gemini-2-flash",
@@ -5069,32 +5069,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "grok4-20",
-      "family": "xai",
-      "date": "2026-03",
-      "datePrecision": "month",
-      "name": "Grok 4.20 / Multi-Agent",
-      "nameZh": "Grok 4.20 / Multi-Agent",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Undisclosed",
-      "architectureZh": "未公开",
-      "archType": "Undisclosed",
-      "context": "1M",
-      "contextZh": "1M",
-      "has1M": true,
-      "access": "Beta / staged API",
-      "accessZh": "beta/API 分批",
-      "isOpen": false,
-      "featureZh": "官方 API 列出 0309 推理/非推理及多 Agent 端点",
-      "evidenceNoteZh": "快照名 0309 不是独立公开发布日期证据；只定位到月",
-      "sources": [
-        "grok-docs"
-      ],
-      "feature": "1M-context reasoning/non-reasoning and multi-agent API beta.",
-      "evidenceNote": "Snapshot tag 0309 is not standalone launch proof; month-level only."
-    },
-    {
       "id": "mimo-v2-pro",
       "family": "mimo",
       "date": "2026-03",
@@ -5145,6 +5119,32 @@
       ],
       "feature": "Edge/local multimodal hybrid-attention checkpoints (0.8B–9B).",
       "evidenceNote": "Public release month differs from Feb repo creation date."
+    },
+    {
+      "id": "grok4-20",
+      "family": "xai",
+      "date": "2026-03",
+      "datePrecision": "month",
+      "name": "Grok 4.20 / Multi-Agent",
+      "nameZh": "Grok 4.20 / Multi-Agent",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "1M",
+      "contextZh": "1M",
+      "has1M": true,
+      "access": "Beta / staged API",
+      "accessZh": "beta/API 分批",
+      "isOpen": false,
+      "featureZh": "官方 API 列出 0309 推理/非推理及多 Agent 端点",
+      "evidenceNoteZh": "快照名 0309 不是独立公开发布日期证据；只定位到月",
+      "sources": [
+        "grok-docs"
+      ],
+      "feature": "1M-context reasoning/non-reasoning and multi-agent API beta.",
+      "evidenceNote": "Snapshot tag 0309 is not standalone launch proof; month-level only."
     },
     {
       "id": "gemini-3-1-lite",
@@ -5573,33 +5573,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "gpt5-5",
-      "family": "openai",
-      "date": "2026-04-23",
-      "datePrecision": "day",
-      "name": "GPT-5.5 / Pro",
-      "nameZh": "GPT-5.5 / Pro",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Undisclosed",
-      "architectureZh": "未公开",
-      "archType": "Undisclosed",
-      "context": "~1M API",
-      "contextZh": "约 1M API",
-      "has1M": true,
-      "access": "Product; API Apr 24",
-      "accessZh": "产品；API 04-24",
-      "isOpen": false,
-      "featureZh": "复杂专业工作；注意公告与 API 相差一天",
-      "evidenceNoteZh": "",
-      "sources": [
-        "oa:introducing-gpt-5-5/",
-        "openai-log"
-      ],
-      "feature": "Complex professional work upgrade; product launched Apr 23, API Apr 24.",
-      "evidenceNote": ""
-    },
-    {
       "id": "hy3-preview",
       "family": "hunyuan",
       "date": "2026-04-23",
@@ -5625,6 +5598,33 @@
       ],
       "feature": "295B/21B open MoE preview for long-horizon coding and agent tasks.",
       "evidenceNote": "Date confirmed retroactively via official Hy3 GA announcement."
+    },
+    {
+      "id": "gpt5-5",
+      "family": "openai",
+      "date": "2026-04-23",
+      "datePrecision": "day",
+      "name": "GPT-5.5 / Pro",
+      "nameZh": "GPT-5.5 / Pro",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "~1M API",
+      "contextZh": "约 1M API",
+      "has1M": true,
+      "access": "Product; API Apr 24",
+      "accessZh": "产品；API 04-24",
+      "isOpen": false,
+      "featureZh": "复杂专业工作；注意公告与 API 相差一天",
+      "evidenceNoteZh": "",
+      "sources": [
+        "oa:introducing-gpt-5-5/",
+        "openai-log"
+      ],
+      "feature": "Complex professional work upgrade; product launched Apr 23, API Apr 24.",
+      "evidenceNote": ""
     },
     {
       "id": "gemini-3-5-flash",
@@ -5946,33 +5946,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "gpt5-6",
-      "family": "openai",
-      "date": "2026-07-09",
-      "datePrecision": "day",
-      "name": "GPT-5.6 Sol / Terra / Luna",
-      "nameZh": "GPT-5.6 Sol / Terra / Luna",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Undisclosed",
-      "architectureZh": "未公开",
-      "archType": "Undisclosed",
-      "context": "~1M API",
-      "contextZh": "约 1M API",
-      "has1M": true,
-      "access": "Proprietary API (GA)",
-      "accessZh": "API 正式开放",
-      "isOpen": false,
-      "featureZh": "能力/均衡/效率分档；早期 Sol 限量预览不另作 GA",
-      "evidenceNoteZh": "",
-      "sources": [
-        "openai-log",
-        "od:gpt-5.6-sol"
-      ],
-      "feature": "Tiered 1M-context API family: Sol (capability), Terra (balanced), Luna (efficiency).",
-      "evidenceNote": ""
-    },
-    {
       "id": "muse-spark-1-1",
       "family": "meta",
       "date": "2026-07-09",
@@ -5999,30 +5972,30 @@
       "evidenceNote": "Verified via official announcement rather than evaluation report."
     },
     {
-      "id": "grok4-5",
-      "family": "xai",
-      "date": "2026-07-16",
+      "id": "gpt5-6",
+      "family": "openai",
+      "date": "2026-07-09",
       "datePrecision": "day",
-      "name": "Grok 4.5",
-      "nameZh": "Grok 4.5",
+      "name": "GPT-5.6 Sol / Terra / Luna",
+      "nameZh": "GPT-5.6 Sol / Terra / Luna",
       "parameters": "Undisclosed",
       "parametersZh": "未公开",
       "architecture": "Undisclosed",
       "architectureZh": "未公开",
       "archType": "Undisclosed",
-      "context": "500K",
-      "contextZh": "500K",
-      "has1M": false,
-      "access": "API / product",
-      "accessZh": "API/产品",
+      "context": "~1M API",
+      "contextZh": "约 1M API",
+      "has1M": true,
+      "access": "Proprietary API (GA)",
+      "accessZh": "API 正式开放",
       "isOpen": false,
-      "featureZh": "与 Cursor 合作训练，强化长程工程和知识工作",
+      "featureZh": "能力/均衡/效率分档；早期 Sol 限量预览不另作 GA",
       "evidenceNoteZh": "",
       "sources": [
-        "xa:grok-4-5",
-        "grok-docs"
+        "openai-log",
+        "od:gpt-5.6-sol"
       ],
-      "feature": "500K-context coding and knowledge-work model co-trained with Cursor.",
+      "feature": "Tiered 1M-context API family: Sol (capability), Terra (balanced), Luna (efficiency).",
       "evidenceNote": ""
     },
     {
@@ -6052,6 +6025,33 @@
       ],
       "feature": "2.8T/104B open MoE (896 experts) uniting KDA, AttnRes, LatentMoE, and native vision/video.",
       "evidenceNote": "Jul 16 Code launch; weights opened Jul 26 (HF repo created Jun 13)."
+    },
+    {
+      "id": "grok4-5",
+      "family": "xai",
+      "date": "2026-07-16",
+      "datePrecision": "day",
+      "name": "Grok 4.5",
+      "nameZh": "Grok 4.5",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "500K",
+      "contextZh": "500K",
+      "has1M": false,
+      "access": "API / product",
+      "accessZh": "API/产品",
+      "isOpen": false,
+      "featureZh": "与 Cursor 合作训练，强化长程工程和知识工作",
+      "evidenceNoteZh": "",
+      "sources": [
+        "xa:grok-4-5",
+        "grok-docs"
+      ],
+      "feature": "500K-context coding and knowledge-work model co-trained with Cursor.",
+      "evidenceNote": ""
     },
     {
       "id": "gemini-3-6-flash",
@@ -6693,33 +6693,6 @@
       "evidenceNote": ""
     },
     {
-      "id": "gpt6-sol-luna",
-      "family": "openai",
-      "date": "2026-09-22",
-      "datePrecision": "day",
-      "name": "GPT-6 Sol / Luna",
-      "nameZh": "GPT-6 Sol / Luna",
-      "parameters": "Undisclosed",
-      "parametersZh": "未公开",
-      "architecture": "Undisclosed",
-      "architectureZh": "未公开",
-      "archType": "Undisclosed",
-      "context": "~1M API",
-      "contextZh": "约 1M API",
-      "has1M": true,
-      "access": "API",
-      "accessZh": "API",
-      "isOpen": false,
-      "featureZh": "中高端与低成本推理双档，图文输入",
-      "evidenceNoteZh": "",
-      "sources": [
-        "openai-log",
-        "od:gpt-6-sol"
-      ],
-      "feature": "Mid-high (Sol) and ultra-low-cost (Luna) reasoning tiers with vision input.",
-      "evidenceNote": ""
-    },
-    {
       "id": "mimo-v2-6-pro",
       "family": "mimo",
       "date": "2026-09-22",
@@ -6745,6 +6718,33 @@
         "hf:XiaomiMiMo/MiMo-V2.6-Flash-RL"
       ],
       "feature": "Natively omnimodal MIT flagships (Pro 1.02T/42B, Flash 309B/15B) with joint RL, GRS/GAR, and 20× UltraSpeed mode.",
+      "evidenceNote": ""
+    },
+    {
+      "id": "gpt6-sol-luna",
+      "family": "openai",
+      "date": "2026-09-22",
+      "datePrecision": "day",
+      "name": "GPT-6 Sol / Luna",
+      "nameZh": "GPT-6 Sol / Luna",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "~1M API",
+      "contextZh": "约 1M API",
+      "has1M": true,
+      "access": "API",
+      "accessZh": "API",
+      "isOpen": false,
+      "featureZh": "中高端与低成本推理双档，图文输入",
+      "evidenceNoteZh": "",
+      "sources": [
+        "openai-log",
+        "od:gpt-6-sol"
+      ],
+      "feature": "Mid-high (Sol) and ultra-low-cost (Luna) reasoning tiers with vision input.",
       "evidenceNote": ""
     },
     {
@@ -6958,7 +6958,7 @@
         "hf:deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "deepseek-log"
       ],
-      "feature": "Cost-optimized post-training refresh: AA v5.0.1 score 33 at /bin/bash.60/task & 13.0 min.",
+      "feature": "Cost-optimized post-training refresh: AA v5.0.2 score 33.0 at $0.60/task & 13.0 min.",
       "evidenceNote": ""
     },
     {
@@ -6985,7 +6985,7 @@
         "minimax-log",
         "hf:MiniMaxAI/MiniMax-M3.1-Flash"
       ],
-      "feature": "Full-layer MSA, QAT, and DSpark speculative decoding (/bin/bash.15//bin/bash.60; AA v5.0.1 score 29).",
+      "feature": "Full-layer MSA, QAT, and DSpark speculative decoding ($0.15/$0.60; AA v5 score 29.0).",
       "evidenceNote": ""
     },
     {
@@ -7013,7 +7013,7 @@
         "km:kimi-k3-1-pro",
         "hf:moonshotai/Kimi-K3.1-Pro"
       ],
-      "feature": "API flagship (2.8T/104B, 69 KDA + 24 Gated DSA) leading open weights on AA v5.0.1 (46.6, /0).",
+      "feature": "API flagship (2.8T/104B, 69 KDA + 24 Gated DSA) leading live open weights on AA v5.0.2 (46.6, $2/$10).",
       "evidenceNote": "Retains Oct 23 API launch date; Nov weight release listed separately."
     },
     {
@@ -7189,15 +7189,16 @@
       "context": "1,048,576",
       "contextZh": "1,048,576",
       "has1M": true,
-      "access": "Open weights (Apache-2.0) + API",
-      "accessZh": "开放权重 Apache-2.0 + API",
+      "access": "Open weights (Tencent Hy License 1.0) + API",
+      "accessZh": "开放权重（Tencent Hy License 1.0）+ API",
       "isOpen": true,
       "feature": "GA flagship adding native vision/video understanding, CLI/GUI computer use, Blender/CAD workflows, and IndexCache + iHC.",
       "featureZh": "正式版首次引入原生图文/视频理解、CLI/GUI 电脑操作及 Blender/CAD 长程任务，沿用 Gated DSA + IndexCache + iHC。",
-      "evidenceNote": "GA release following Aug 28 preview; API /bin/bash.90/.70 per 1M tokens (/bin/bash.045 cached).",
-      "evidenceNoteZh": "继 08-28 预览后的正式版，API 定价约 /bin/bash.90/.70 每百万 token。",
+      "evidenceNote": "Hosted GA launched Nov 4 ($0.90/$2.70, $0.045 cached); final HF weights (Hy4, Hy4-FP8, Hy4 base) use Tencent Hy License 1.0 (requires separate license for MaaS >$50M revenue or >100M MAU; internal use exempt).",
+      "evidenceNoteZh": "11-04 托管正式版上线（API 约 $0.90/$2.70，缓存 $0.045）；HF 最终权重改用 Tencent Hy License 1.0（商业 MaaS 营收超 5000 万美元或产品超 1 亿 MAU 需另行授权，内部自用免许可）。",
       "sources": [
         "hy4-ga-news",
+        "hf:tencent/Hy4",
         "hunyuan-home"
       ]
     },
@@ -7252,7 +7253,7 @@
         "fable52",
         "claude-docs"
       ],
-      "feature": "Same frontier base across Fable (public, /0) & Mythos (vetted orgs); #1 AA v5.0.1 (64.8).",
+      "feature": "Same frontier base across Fable (public, $8/$40, $0.20 cached) & Mythos (vetted orgs); #1 AA v5.0.2 (64.8).",
       "evidenceNote": ""
     },
     {
@@ -7278,7 +7279,7 @@
       "sources": [
         "mr:muse-ember"
       ],
-      "feature": "High-frequency agent execution tier (/bin/bash.10//bin/bash.50, 1M ctx, 512K out) trained with Wonder Full.",
+      "feature": "High-frequency agent execution tier ($0.10/$0.50, 1M ctx, 512K out) trained with Wonder Full.",
       "evidenceNote": ""
     },
     {
@@ -7332,7 +7333,7 @@
         "google-log",
         "hydrogen-docs"
       ],
-      "feature": "Fast everyday coding & agent model (.50/.50) introducing xhigh thinking.",
+      "feature": "Fast everyday coding & agent model ($1.50/$7.50, $0.075 cached) introducing xhigh thinking.",
       "evidenceNote": ""
     },
     {
@@ -7353,8 +7354,8 @@
       "access": "Open weights + API",
       "accessZh": "开放权重 + API",
       "isOpen": true,
-      "feature": "Ultra-low-cost multimodal MoE (16/512 LatentMoE + 64B Engram) cutting KV cache to 1/6 of Hy4; /bin/bash.070//bin/bash.281 per 1M.",
-      "featureZh": "极致性价比多模态 MoE（LatentMoE 16/512 + 64B Engram），KV 缓存降至 Hy4 的 1/6，API 约 /bin/bash.070//bin/bash.281。",
+      "feature": "Ultra-low-cost multimodal MoE (16/512 LatentMoE + 64B Engram) cutting KV cache to 1/6 of Hy4; $0.070/$0.281 per 1M.",
+      "featureZh": "极致性价比多模态 MoE（LatentMoE 16/512 + 64B Engram），KV 缓存降至 Hy4 的 1/6，API 约 $0.070/$0.281。",
       "evidenceNote": "Press release cites 224B total; model card decomposes 155.5B backbone + 63.5B Engram/ViT/drafter.",
       "evidenceNoteZh": "公告口径 224B，模型卡拆分 155.5B 骨干与 63.5B Engram/视觉/草稿组件。",
       "sources": [
@@ -7381,14 +7382,14 @@
       "accessZh": "API；未核到 Max 开放权重",
       "isOpen": false,
       "featureZh": "新架构、原生视觉、长程专业工具与研究任务",
-      "evidenceNoteZh": "较小 Qwen4 开放版仍为计划；博客参数分解来自官方搜索索引",
+      "evidenceNoteZh": "仅开放云端 API；较小尺寸 Apache-2.0 开放权重 Qwen4-35B-A3B 已于 2026-12-04 发布。",
       "sources": [
         "qwen4-release",
         "qwen4-docs",
         "qa:qwen4-max"
       ],
-      "feature": "Cloud flagship (2.4T/71B active + 328B n-gram, native vision, 1M ctx); AA v5.0.1 score 43 (.50/.50).",
-      "evidenceNote": "Smaller open-weight Qwen4 tiers remain planned, not yet released."
+      "feature": "Cloud flagship (2.4T/71B active + 328B n-gram, native vision, 1M ctx); AA v5.0.2 score 43.0 ($1.50/$4.50).",
+      "evidenceNote": "Cloud API only; smaller Apache-2.0 Qwen4-35B-A3B open weights followed on Dec 4, 2026."
     },
     {
       "id": "gpt-6-2-astra",
@@ -7408,8 +7409,8 @@
       "access": "Proprietary API (GA) + ChatGPT Work/Codex",
       "accessZh": "API 正式版 + ChatGPT Work/Codex",
       "isOpen": false,
-      "feature": "Frontier reasoning & coding flagship cutting output tokens drastically: AA v5.0.1 score 62.2 at .00/task (11.5 min); /0 API (/bin/bash.40 cached).",
-      "featureZh": "前沿推理与编程旗舰，大幅压缩输出 token：AA v5.0.1 达 62.2 分且每任务仅 .00（11.5 分钟）；API /0（缓存 /bin/bash.40）。",
+      "feature": "Frontier reasoning & coding flagship cutting output tokens drastically: AA v5 score 62.2 at $4.00/task (11.5 min); $8/$40 API ($0.40 cached).",
+      "featureZh": "前沿推理与编程旗舰，大幅压缩输出 token：AA v5 达 62.2 分且每任务仅 $4.00（11.5 分钟）；API $8/$40（缓存 $0.40）。",
       "evidenceNote": "20% lower token rate than GPT-6 Astra and ~4x fewer output tokens than Fable 5.2 on AA suite; Ultrafast mode available at launch.",
       "evidenceNoteZh": "较 GPT-6 Astra 降价 20% 且输出更精炼，支持 Ultrafast 模式；参数与架构未公开。",
       "sources": [
@@ -7435,8 +7436,8 @@
       "access": "Proprietary API (GA) + ChatGPT Work/Codex",
       "accessZh": "API 正式版 + ChatGPT Work/Codex",
       "isOpen": false,
-      "feature": "Fast cost-efficient multistep coding & agent workhorse: AA v5.0.1 score 57.3 (7.9 min/task), keeping /0 API rates (/bin/bash.10 cached).",
-      "featureZh": "高性价比多步编程与 Agent 主力：AA v5.0.1 达 57.3 分（7.9 分钟/任务），延续 /0 定价并向 Pro 200 开放 Ultrafast。",
+      "feature": "Fast cost-efficient multistep coding & agent workhorse: AA v5.0.2 score 57.3 ($1.86/task, 7.9 min/task), keeping $2/$10 API rates ($0.10 cached).",
+      "featureZh": "高性价比多步编程与 Agent 主力：AA v5.0.2 达 57.3 分（$1.86/任务、7.9 分钟/任务），延续 $2/$10 定价并向 Pro 200 开放 Ultrafast。",
       "evidenceNote": "Matches prior GPT-6 Astra intelligence at roughly 15% of per-task cost.",
       "evidenceNoteZh": "以极低单任务成本追平前代 GPT-6 Astra 水平。",
       "sources": [
@@ -7462,8 +7463,8 @@
       "access": "Proprietary API (GA) + AI Studio / Antigravity",
       "accessZh": "API 正式版 + AI Studio / Antigravity",
       "isOpen": false,
-      "feature": "Balanced frontier speed/depth flagship: AA v5.0.1 score 61.5 at xhigh (.44/task, 13.9 min); /5 API (/bin/bash.15 cached, 95% discount).",
-      "featureZh": "兼顾速度与深度的旗舰新档：AA v5.0.1 xhigh 达 61.5 分（.44/任务、13.9 分钟）；API /5（缓存 95% 折扣至 /bin/bash.15）。",
+      "feature": "Balanced frontier speed/depth flagship: AA v5.0.2 score 61.5 at xhigh ($6.44/task, 13.9 min); $3/$15 API ($0.15 cached, 95% discount).",
+      "featureZh": "兼顾速度与深度的旗舰新档：AA v5.0.2 xhigh 达 61.5 分（$6.44/任务、13.9 分钟）；API $3/$15（缓存 95% 折扣至 $0.15）。",
       "evidenceNote": "Outscores Carbon while targeting ~3x faster execution; long outputs share the unified 1M window.",
       "evidenceNoteZh": "在多项工程/法律评测领先 Carbon 且速度更快；输入输出共享 1M 总窗口。",
       "sources": [
@@ -7490,13 +7491,14 @@
       "access": "Proprietary API (Dec 2 GA) + GLM Coding Plan (Nov 23)",
       "accessZh": "Coding Plan 首发（11-23）；API 正式开放（12-02）",
       "isOpen": false,
-      "feature": "First production Loop Transformer flagship: 2-pass recurrent depth over 28 layers with per-token write gates, cross-loop KV + SWA sharing, and zero-overhead index reuse.",
-      "featureZh": "首个量产级 Loop Transformer 旗舰：28 层 2 轮深度循环 + 逐 token 写入门控 + 跨轮 KV 与滑窗共享 + 零开销稀疏索引复用，API .40/.40。",
-      "evidenceNote": "Announced Nov 23 (Coding Plan/ZCode) and opened on Z.ai API Dec 2; unified AA v5.0.1 run still pending as of Dec 4.",
-      "evidenceNoteZh": "11-23 发布并上线 Coding Plan，12-02 开放公共 API；截至 12-04 尚未录入 AA v5.0.1 统一分。",
+      "feature": "First production Loop Transformer flagship: 2-pass recurrent depth over 28 layers with per-token write gates, cross-loop KV + SWA sharing, and zero-overhead index reuse. AA v5.0.2 score 41.7 ($5.08/task, 13.2 min; $1.40/$4.40 API).",
+      "featureZh": "首个量产级 Loop Transformer 旗舰：28 层 2 轮深度循环 + 逐 token 写入门控 + 跨轮 KV 与滑窗共享 + 零开销稀疏索引复用；AA v5.0.2 达 41.7 分（$5.08/任务、13.2 分钟；API $1.40/$4.40）。",
+      "evidenceNote": "Announced Nov 23 (Coding Plan/ZCode) and opened on Z.ai API Dec 2; AA v5.0.2 scored 41.7 (rounded 42, +9.7 pts vs GLM-5.3, 11.9% hallucination rate). Open weights planned with no release date yet.",
+      "evidenceNoteZh": "11-23 发布并上线 Coding Plan，12-02 开放公共 API；AA v5.0.2 实测 41.7 分（较 GLM-5.3 跃升近 10 分，幻觉率仅 11.9%）。官方计划后续开源权重，暂无确切日期。",
       "sources": [
         "za:glm-5.4",
-        "glm-5-4-docs"
+        "glm-5-4-docs",
+        "aa-glm-5-4"
       ]
     },
     {
@@ -7566,16 +7568,73 @@
       "context": "1M",
       "contextZh": "1M",
       "has1M": true,
-      "access": "API (/bin/bash.80/.10); open weights announced to follow",
-      "accessZh": "API 首发（/bin/bash.80/.10）；官方承诺随后开放权重",
+      "access": "API ($0.80/$3.10, $0.05 cached); open weights announced to follow",
+      "accessZh": "API 首发（$0.80/$3.10，缓存 $0.05）；官方承诺随后开放权重",
       "isOpen": false,
-      "feature": "2.74T natively multimodal flagship (text/image/video) with MSA2 sparse attention, MFlashKV SSD offloading, 28-domain RL + MOPD, and 1,589 tok/s/chip on Ascend 950DT.",
-      "featureZh": "2.74T 原生全模态旗舰：MSA2 稀疏注意力 + MFlashKV SSD 卸载 + 28 领域并行 RL 与 MOPD 蒸馏，昇腾 950DT 单芯达 1,589 tok/s。",
-      "evidenceNote": "Weights announced as \"to follow\" on MiniMax-AI/MiniMax-M4; per strict policy, NOT counted as currently downloadable open weights until published.",
-      "evidenceNoteZh": "官方仓库称权重即将开放，按严格口径在权重实际公开下载前不计作“已开放权重”。",
+      "feature": "2.74T natively multimodal flagship (text/image/video) with MSA2, MFlashKV SSD offloading, 28-domain RL + MOPD, and 1,589 tok/s/chip on Ascend 950DT. AA v5.0.2 score 46.7 at $1.74/task.",
+      "featureZh": "2.74T 原生全模态旗舰：MSA2 稀疏注意力 + MFlashKV SSD 卸载 + 28 领域并行 RL 与 MOPD 蒸馏，昇腾 950DT 单芯达 1,589 tok/s；AA v5.0.2 达 46.7 分且每任务仅 $1.74。",
+      "evidenceNote": "Top-scoring Chinese model on AA v5.0.2 (46.7 at $1.74/task, <1/2 Kimi K3.1 Pro cost). Weights still pending safety reviews as of Dec 14, 2026—not counted as live open weights yet.",
+      "evidenceNoteZh": "AA v5.0.2 达 46.7 分（$1.74/任务，单任务成本不到 Kimi K3.1 Pro 一半）。截至 2026-12-14 权重仍待安全评估发布，按严格口径暂不计作已开放权重。",
       "sources": [
         "minimax-m4-gh",
-        "minimax-log"
+        "minimax-log",
+        "aa-minimax-m4"
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "family": "qwen",
+      "date": "2026-12-04",
+      "datePrecision": "day",
+      "name": "Qwen4-35B-A3B",
+      "nameZh": "Qwen4-35B-A3B",
+      "parameters": "35B / 3B active (+20B PLE n-gram + 2B MTP; 56.8B stored)",
+      "parametersZh": "35B / 3B 激活（+20B PLE n-gram + 2B MTP；存储 56.8B）",
+      "architecture": "MoE (256 experts, top-9) + 3:1 Gated DeltaNet / QSA Hybrid",
+      "architectureZh": "MoE（256 专家选 9）+ 3:1 Gated DeltaNet / QSA 混合注意力",
+      "archType": "Hybrid-MoE",
+      "context": "1,048,576 native",
+      "contextZh": "1,048,576 原生",
+      "has1M": true,
+      "access": "Open weights (Apache-2.0) + API ($0.06/$0.36)",
+      "accessZh": "开放权重 Apache-2.0 + API（$0.06/$0.36）",
+      "isOpen": true,
+      "feature": "First open-weight Qwen4 model (native text+image+video, 40 layers = 10×[3 Gated DeltaNet + 1 QSA]); AA v5 score 25.0 at $0.55/task (#1 open-weight <150B).",
+      "featureZh": "首个开放权重 Qwen4 模型（原生图文+视频，40 层按 3 层 Gated DeltaNet + 1 层 QSA 重复 10 组）；AA v5 达 25.0 分（$0.55/任务，150B 以下开放权重第一）。",
+      "evidenceNote": "Published Dec 4 UTC (late Dec 3 US/EU) on Hugging Face under Apache-2.0 with day-0 vLLM/SGLang/llama.cpp/MLX support; HF blog notes ~3.8B active incl. multimodal overhead.",
+      "evidenceNoteZh": "2026-12-04 UTC 上线 Hugging Face（Apache-2.0），首日支持 vLLM/SGLang/llama.cpp/MLX；内存规划须按 56.8B 全存储权重估算。",
+      "sources": [
+        "hf:Qwen/Qwen4-35B-A3B",
+        "hf:blog/qwen4"
+      ]
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "family": "openai",
+      "date": "2026-12-11",
+      "datePrecision": "day",
+      "name": "GPT-6.3 Astra",
+      "nameZh": "GPT-6.3 Astra",
+      "parameters": "Undisclosed",
+      "parametersZh": "未公开",
+      "architecture": "Undisclosed",
+      "architectureZh": "未公开",
+      "archType": "Undisclosed",
+      "context": "1,050,000 total (922K in / 128K max out)",
+      "contextZh": "1,050,000 总（922K 输入 / 128K 最大输出）",
+      "has1M": true,
+      "access": "Proprietary API (GA, $8/$40) + ChatGPT / Codex",
+      "accessZh": "API 正式版（$8/$40）+ ChatGPT / Codex",
+      "isOpen": false,
+      "feature": "Flagship upgrade adding native audio & video understanding and 24-hour Persistent mode; AA v5.0.2 score 64.0 at $6.13/task (12.5 min), replacing GPT-6.2 Astra at the same $8/$40 rate.",
+      "featureZh": "新一代旗舰，首次在 Astra 线原生支持音频与视频理解并推出最长 24 小时 Persistent 持久自主推理模式；AA v5.0.2 达 64.0 分（$6.13/任务、12.5 分钟），保持 $8/$40 定价并提升 ChatGPT 额度 3×。",
+      "evidenceNote": "May 18, 2026 knowledge cutoff; >272K input triggers $16/$60 long-context tier; supports Fast mode (no Ultrafast). Persistent mode lifts open math research 67.3% → 78.5%.",
+      "evidenceNoteZh": "知识截止 2026-05-18；输入超 272K 触发 $16/$60 长上下文阶梯价；支持 Fast 模式（无 Ultrafast）。Persistent 模式将开放数学研究题解率由 67.3% 提至 78.5%。",
+      "sources": [
+        "oa:introducing-gpt-6-3-astra/",
+        "od:gpt-6.3-astra",
+        "openai-log",
+        "aa-gpt-6-3-astra"
       ]
     }
   ],
@@ -7629,10 +7688,39 @@
       "aaScore": 40.4,
       "aaCost": 2.53,
       "aaTime": 8.1,
-      "highlight": "Fastest high-intelligence frontier model in its tier: AA v5.0.1 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input.",
-      "highlightZh": "同档位速度标杆：AA v5.0.1 达 40.4 分且单任务仅耗时 8.1 分钟（109 tok/s，比 K3.1 Pro 快 4.3 倍），原生支持多图与视频输入。",
+      "highlight": "Fastest high-intelligence frontier model in its tier: AA v5.0.2 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input.",
+      "highlightZh": "同档位速度标杆：AA v5.0.2 达 40.4 分且单任务仅耗时 8.1 分钟（109 tok/s，比 K3.1 Pro 快 4.3 倍），原生支持多图与视频输入。",
       "sources": [
         "step5-eval",
+        "aa-board"
+      ]
+    },
+    {
+      "id": "thinkingmachines-inkling-2",
+      "vendor": "Thinking Machines Lab",
+      "vendorZh": "Thinking Machines Lab",
+      "name": "Inkling 2 (Small & Mini)",
+      "nameZh": "Inkling 2（Small 与 Mini）",
+      "date": "2026-11-12",
+      "region": "US",
+      "color": "#8b5cf6",
+      "parameters": "Small: 594B / 17B active · Mini: 26.4B / 3.4B active (Looped 3×)",
+      "parametersZh": "Small：594B/17B 激活 · Mini：26.4B/3.4B 激活（3 轮循环）",
+      "architecture": "Small: 48L Local/Global MoE · Mini: 24L Looped MoE (48 eff. passes)",
+      "architectureZh": "Small：48 层局部/全局混合 MoE · Mini：24 层 Looped MoE（等效 48 层）",
+      "context": "1M native (Text + Image)",
+      "contextZh": "1M 原生（图文多模态）",
+      "access": "Open weights (Apache-2.0 on HF) + Tinker ($0.30/$1.00)",
+      "accessZh": "开放权重 Apache-2.0（HF）+ Tinker（$0.30/$1.00）",
+      "isOpen": true,
+      "aaScore": 31,
+      "aaCost": 1.18,
+      "aaTime": 19.3,
+      "highlight": "Apache-2.0 open-weight multimodal MoE line: Inkling 2 Small (594B/17B, NVFP4 ~394GB, AA 31.0 at $1.18/task) + Nov 20 Inkling 2 Mini (26.4B/3.4B 3-pass Looped MoE in ~20GB, AA 20.0).",
+      "highlightZh": "纯 Apache-2.0 多模态开放权重系列：Inkling 2 Small（594B/17B，NVFP4 仅 ~394GB，AA 31.0 / $1.18）与 11-20 发布的 Inkling 2 Mini（26.4B/3.4B 三轮 Looped MoE，约 20GB 单卡可跑，AA 20.0）。",
+      "sources": [
+        "hf:thinkingmachines/Inkling-2-Small",
+        "hf:thinkingmachines/Inkling-2-Mini",
         "aa-board"
       ]
     }

@@ -1,45 +1,49 @@
 # Frontier Models Horizon — Complete Master Catalog
 
-> **Snapshot date:** `2026-12-04` · **13 Core Lineages** · **285 Verified Release Milestones** · **2 Dec 2026 Frontier Entrants** · **14 Audited RSI Systems**
+> **Snapshot date:** `2026-12-14` · **13 Core Lineages** · **287 Verified Release Milestones** · **3 Late-2026 Frontier Entrants** · **18 Audited RSI Systems**
 >
 > Generated automatically from [`data/catalog.mjs`](data/catalog.mjs) and [`data/models-seed.json`](data/models-seed.json). Open the [Interactive Observatory](https://hyfine.github.io/frontier-models-horizon/) for live filtering, timeline replay, and bilingual EN/中文 switching.
 
-## 1. AA Intelligence Index v5.0.1 Snapshot (2026-12-04)
+## 1. AA Intelligence Index v5.0.2 Snapshot (2026-12-14)
 
-| Lineage | Evaluated Configuration | AA v5.0.1 | $/Task | Min/Task ↓ | API $/1M (In/Out) | Open Weights | Notes |
+| Lineage | Evaluated Configuration | AA v5.0.2 | $/Task | Min/Task ↓ | API $/1M (In/Out) | Open Weights | Notes |
 |---|---|---:|---:|---:|---|---|---|
 | Anthropic | Claude Fable 5.2 (Max, Default Fallback) | 64.8 | $26.54 | 40.9 | $8/$40 | No | #1 overall; 275M output tokens across suite; $0.20 cache reads |
-| OpenAI | GPT-6.2 Astra (Max) | 62.2 | $4.00 | 11.5 | $8/$40 | No | Same $8/$40 rate as Fable 5.2, but 4.2× fewer output tokens → $4.00/task |
+| OpenAI | GPT-6.3 Astra (Max) | 64.0 | $6.13 | 12.5 | $8/$40 | No | Dec 11 flagship: native audio+video & 24h Persistent mode; 4.3× cheaper/task than Fable 5.2 at same $8/$40 rate |
+| OpenAI (Ref) | GPT-6.2 Astra (Max) | 62.2 | $4.00 | 11.5 | $8/$40 | No | Prior Nov 17 flagship kept for 6.2 vs 6.3 cost/conciseness comparison ($4.00/task) |
 | Google | Gemini 4 Neon (Xhigh) | 61.5 | $6.44 | 13.9 | $3/$15 | No | Outscores Carbon (60.1) at faster task time; 95% cache discount ($0.15) |
 | Google (Ref) | Gemini 4 Carbon (High) | 60.1 | $5.48 | 31.8 | $4/$20 | No | Earlier Nov 10 GA flagship kept for Carbon vs Neon comparison |
-| OpenAI (Ref) | GPT-6.2 Sol (Max) | 57.3 | $1.86 | 7.9 | $2/$10 | No | Matches prior GPT-6 Astra (57) at fraction of cost and 7.9 min/task |
-| Meta | Muse Wonder Full (Max) | 50 | N/A | N/A | N/A | No | Subscription / preview tier; API cost & task time unmeasured on AA |
-| Moonshot / Kimi | Kimi K3.1 Pro | 46.6 | $3.68 | 34.6 | $2/$10 | Yes | #1 open-weight model globally (2.8T/104B, 69 KDA + 24 Gated DSA) |
-| Qwen | Qwen4-Max | 43 | $3.27 | 32.1 | $1.5/$4.5 | No | 2.4T/71B + 328B n-gram cloud flagship; smaller open weights planned |
-| StepFun ★ | Step 5 (Dec 1) | 40.4 | $2.53 | 8.1 | $1/$2.7 | No | New Dec 2026 entrant: 600B/27B multimodal MoE, 8.1 min/task (109 tok/s) |
-| Amazon ★ | Amazon Ergo 1.0 (Dec 1) | 38 | $1.65 | 14.2 | $1/$3 | Yes | New Dec 2026 entrant: #1 US open-weight (1.1T/55B), >400 tok/s Trainium3 |
-| xAI / Grok | Grok 4.7 (Xhigh) | 35 | $7.77 | 24.8 | N/A | No | 500K coding & knowledge work flagship |
-| Tencent Hunyuan | Tencent Hy4 | 34.6 | $1.03 | 13.6 | $0.9/$2.7 | Yes | Apache-2.0 770B/49B multimodal MoE + CLI/GUI computer use |
-| DeepSeek | DeepSeek-V4.1-Flash-1017 (Max) | 33 | $0.60 | 13.0 | $0.15/$0.6 | Yes | MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader |
-| GLM / Z.ai | GLM-5.3 (Max) | 32 | $5.01 | 22.1 | $1.4/$4.4 | Yes | GLM-5.4 Loop Transformer AA v5.0.1 run pending as of Dec 4, 2026 |
-| Xiaomi MiMo | MiMo-V2.6-Pro | 30 | $0.26 | 37.8 | $0.435/$0.87 | Yes | Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal |
-| MiniMax | MiniMax-M3.1-Flash | 29 | $0.49 | 15.9 | $0.15/$0.6 | Yes | MiniMax M4 (Dec 3, 2.74T/66B) AA v5.0.1 run pending as of Dec 4, 2026 |
-| Mistral AI | Mistral Large 4 (High) | 26 | $2.06 | 18.0 | $0.7/$2.1 | Yes | 1T/52B 1M-ctx open weights (MaaS-restricted license) |
+| OpenAI (Ref) | GPT-6.2 Sol (Max) | 57.3 | $1.86 | 7.9 | $2/$10 | No | Matches prior GPT-6 Astra (57) at $1.86/task and 7.9 min/task |
+| Meta | Muse Wonder Full (Max) | 50.0 | N/A | N/A | N/A | No | Subscription / preview tier; API cost & task time unmeasured on AA |
+| MiniMax | MiniMax M4 (Max) | 46.7 | $1.74 | 31.9 | $0.8/$3.1 | No | #1 Chinese model on AA v5.0.2 at <1/2 Kimi K3.1 cost ($1.74/task); weights still pending |
+| Moonshot / Kimi | Kimi K3.1 Pro | 46.6 | $3.68 | 34.6 | $2/$10 | Yes | #1 live open-weight model globally (2.8T/104B, 69 KDA + 24 Gated DSA; custom license) |
+| Qwen | Qwen4-Max | 43.0 | $3.27 | 32.1 | $1.5/$4.5 | No | 2.4T/71B + 328B n-gram cloud flagship; Apache-2.0 Qwen4-35B-A3B open weights live |
+| GLM / Z.ai | GLM-5.4 (Max) | 41.7 | $5.08 | 13.2 | $1.4/$4.4 | No | First Loop Transformer flagship: +9.7 pts vs GLM-5.3 (32.0), 11.9% hallucination rate; weights planned |
+| StepFun ★ | Step 5 (Dec 1) | 40.4 | $2.53 | 8.1 | $1/$2.7 | No | Late-2026 entrant: 600B/27B multimodal MoE, 8.1 min/task (109 tok/s); weights promised |
+| Amazon ★ | Amazon Ergo 1.0 (Dec 1) | 38.0 | $1.65 | 14.2 | $1/$3 | Yes | #1 US open-weight (1.1T/55B), >400 tok/s Trainium3 / 2,200 tok/s Trainium3SR |
+| xAI / Grok | Grok 4.7 (Xhigh) | 35.0 | $7.77 | 24.8 | N/A | No | 500K coding & knowledge work flagship |
+| Tencent Hunyuan | Tencent Hy4 | 34.6 | $1.03 | 13.6 | $0.9/$2.7 | Yes | 770B/49B multimodal MoE + CLI/GUI; final HF weights use Tencent Hy License 1.0 (MaaS cap) |
+| DeepSeek | DeepSeek-V4.1-Flash-1017 (Max) | 33.0 | $0.60 | 13.0 | $0.15/$0.6 | Yes | MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader |
+| Thinking Machines ★ | Inkling 2 Small | 31.0 | $1.18 | 19.3 | $0.3/$1 | Yes | Apache-2.0 594B/17B multimodal MoE (NVFP4 ~394GB); sibling Inkling 2 Mini is 26.4B Looped MoE |
+| Xiaomi MiMo | MiMo-V2.6-Pro | 30.0 | $0.26 | 37.8 | $0.435/$0.87 | Yes | Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal |
+| Mistral AI | Mistral Large 4 (High) | 26.0 | $2.06 | 18.0 | $0.7/$2.1 | Yes | 1T/52B 1M-ctx open weights (Mistral Ecosystem MaaS-restricted license) |
+| Qwen (Ref) | Qwen4-35B-A3B (Xhigh) | 25.0 | $0.55 | N/A | $0.06/$0.36 | Yes | Dec 4 Apache-2.0 #1 open-weight <150B (35B/3B + 20B PLE n-gram; 1M native ctx) |
 
-## 2. Emerging December 2026 Frontier Entrants
+## 2. Emerging Late-2026 Frontier Entrants
 
-| Date | Vendor | Model | Parameters | Architecture | Context | Access | AA v5.0.1 | Highlight |
+| Date | Vendor | Model | Parameters | Architecture | Context | Access | AA v5.0.2 | Highlight |
 |---|---|---|---|---|---|---|---:|---|
 | 2026-12-01 | Amazon (AWS) | **Amazon Ergo 1.0** | 1.1T / 55B active | Sparse MoE (Hardware Co-designed) | 1M; max out 131K | Open weights (Hugging Face) + Bedrock ($1/$3) | 38 | Amazon’s first open-weight frontier model & #1 US open-weight on AA v5.0.1 (38 at $1.65/task). Runs >400 tok/s on Trainium3 and 2,200 tok/s on disaggregated SRAM Trainium3SR. |
-| 2026-11-30 | StepFun | **Step 5** | 600B / 27B active | Multimodal Sparse MoE | 1M-class; max out 64K (up to 60 images + video URL) | Proprietary API ($1.00/$2.70; open weights promised) | 40.4 | Fastest high-intelligence frontier model in its tier: AA v5.0.1 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input. |
+| 2026-11-30 | StepFun | **Step 5** | 600B / 27B active | Multimodal Sparse MoE | 1M-class; max out 64K (up to 60 images + video URL) | Proprietary API ($1.00/$2.70; open weights promised) | 40.4 | Fastest high-intelligence frontier model in its tier: AA v5.0.2 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input. |
+| 2026-11-12 | Thinking Machines Lab | **Inkling 2 (Small & Mini)** | Small: 594B / 17B active · Mini: 26.4B / 3.4B active (Looped 3×) | Small: 48L Local/Global MoE · Mini: 24L Looped MoE (48 eff. passes) | 1M native (Text + Image) | Open weights (Apache-2.0 on HF) + Tinker ($0.30/$1.00) | 31 | Apache-2.0 open-weight multimodal MoE line: Inkling 2 Small (594B/17B, NVFP4 ~394GB, AA 31.0 at $1.18/task) + Nov 20 Inkling 2 Mini (26.4B/3.4B 3-pass Looped MoE in ~20GB, AA 20.0). |
 
-## 3. All 13 Core Lineages (285 Verified Milestones)
+## 3. All 13 Core Lineages (287 Verified Milestones)
 
-### OpenAI — `GPT · o-series · gpt-oss` (41 milestones)
+### OpenAI — `GPT · o-series · gpt-oss` (42 milestones)
 
-- **Thesis:** From decoder-only pretraining and RLHF to test-time reasoning, Responses API agents, and token-concise GPT-6.2 economics.
-- **Best evaluated for:** Complex coding, enterprise knowledge work, and cost-controlled multistep agents via GPT-6.2 Astra & Sol.
-- **Key caution:** Proprietary backbone parameter counts and Dense/MoE architecture remain undisclosed since GPT-4. ChatGPT product routing differs from single API model IDs.
+- **Thesis:** From decoder-only pretraining and RLHF to test-time reasoning, concise GPT-6.2 economics, and native audio/video + 24-hour Persistent GPT-6.3 Astra.
+- **Best evaluated for:** Complex coding, native audio/video analysis, long-horizon persistent research (GPT-6.3 Astra), and high-value agents (GPT-6.2 Sol).
+- **Key caution:** Proprietary backbone parameter counts and Dense/MoE architecture remain undisclosed since GPT-4. GPT-6.3 Astra triggers $16/$60 rates above 272K input and does not support Ultrafast mode.
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
@@ -73,17 +77,18 @@
 | 2026-03-03 | **GPT-5.3 Instant** | Undisclosed | Undisclosed | 128K API | API / product | Fast everyday conversational tier; distinct from GPT-5.3-Codex. | [S063](https://developers.openai.com/api/docs/changelog) [S250](https://developers.openai.com/api/docs/models/gpt-5.3-chat-latest) |
 | 2026-03-05 | **GPT-5.4 / Pro** | Undisclosed | Undisclosed | ~1M API | API / product | 1M-context professional knowledge work and native computer use. | [S063](https://developers.openai.com/api/docs/changelog) [S251](https://developers.openai.com/api/docs/models/gpt-5.4) |
 | 2026-03-17 | **GPT-5.4 mini / nano** | Undisclosed | Undisclosed | 400K API | API | Low-cost mini/nano tiers for sub-agents, extraction, and classification. | [S063](https://developers.openai.com/api/docs/changelog) [S254](https://developers.openai.com/api/docs/models/gpt-5.4-mini) |
-| 2026-04-23 | **GPT-5.5 / Pro** | Undisclosed | Undisclosed | ~1M API | Product; API Apr 24 | Complex professional work upgrade; product launched Apr 23, API Apr 24. | [S268](https://openai.com/index/introducing-gpt-5-5/) [S063](https://developers.openai.com/api/docs/changelog) |
-| 2026-07-09 | **GPT-5.6 Sol / Terra / Luna** | Undisclosed | Undisclosed | ~1M API | Proprietary API (GA) | Tiered 1M-context API family: Sol (capability), Terra (balanced), Luna (efficiency). | [S063](https://developers.openai.com/api/docs/changelog) [S285](https://developers.openai.com/api/docs/models/gpt-5.6-sol) |
+| 2026-04-23 | **GPT-5.5 / Pro** | Undisclosed | Undisclosed | ~1M API | Product; API Apr 24 | Complex professional work upgrade; product launched Apr 23, API Apr 24. | [S270](https://openai.com/index/introducing-gpt-5-5/) [S063](https://developers.openai.com/api/docs/changelog) |
+| 2026-07-09 | **GPT-5.6 Sol / Terra / Luna** | Undisclosed | Undisclosed | ~1M API | Proprietary API (GA) | Tiered 1M-context API family: Sol (capability), Terra (balanced), Luna (efficiency). | [S063](https://developers.openai.com/api/docs/changelog) [S286](https://developers.openai.com/api/docs/models/gpt-5.6-sol) |
 | 2026-09-03 | **GPT-6 Astra** | Undisclosed | Undisclosed | ~1M API | API / product | End-to-end frontier delivery for complex reasoning, coding, and Responses API tools. | [S063](https://developers.openai.com/api/docs/changelog) [S311](https://developers.openai.com/api/docs/models/gpt-6-astra) |
-| 2026-09-22 | **GPT-6 Sol / Luna** | Undisclosed | Undisclosed | ~1M API | API | Mid-high (Sol) and ultra-low-cost (Luna) reasoning tiers with vision input. | [S063](https://developers.openai.com/api/docs/changelog) [S315](https://developers.openai.com/api/docs/models/gpt-6-sol) |
+| 2026-09-22 | **GPT-6 Sol / Luna** | Undisclosed | Undisclosed | ~1M API | API | Mid-high (Sol) and ultra-low-cost (Luna) reasoning tiers with vision input. | [S063](https://developers.openai.com/api/docs/changelog) [S318](https://developers.openai.com/api/docs/models/gpt-6-sol) |
 | 2026-09-29 | **GPT-6.1 Sol** | Undisclosed | Undisclosed | ~1M API | API | Lower-cost complex coding & professional work with multi-agent support. | [S063](https://developers.openai.com/api/docs/changelog) [S320](https://developers.openai.com/api/docs/models/gpt-6.1-sol) |
 | 2026-10-26 | **GPT-6.1 Terra** | Undisclosed | Undisclosed | 1,050,000 total; max in 922K | API | Visual reasoning, precise computer use, and natural writing (1.05M total / 128K out). | [S063](https://developers.openai.com/api/docs/changelog) [S330](https://developers.openai.com/api/docs/models/gpt-6.1-terra) |
 | 2026-10-30 | **GPT-6 Rosalind** | Undisclosed | Undisclosed | Unverified | Controlled research API | Trusted-access biological reasoning & scientific tools; not a general GPT generation. *(Note: Requires trusted-access approval; not generally available.)* | [S063](https://developers.openai.com/api/docs/changelog) |
-| 2026-11-05 | **GPT-6 Cyber** | Undisclosed | Undisclosed | 1,050,000 total; max in 922K | Approved-org API | Daybreak Red approved cybersecurity defense & patch verification model. *(Note: Requires Daybreak Red approval.)* | [S063](https://developers.openai.com/api/docs/changelog) [S335](https://developers.openai.com/api/docs/models/gpt-6-cyber) |
-| 2026-11-17 | **GPT-6.2 Astra** | Undisclosed | Undisclosed | 1,050,000 total; max out 128K | Proprietary API (GA) + ChatGPT Work/Codex | Frontier reasoning & coding flagship cutting output tokens drastically: AA v5.0.1 score 62.2 at .00/task (11.5 min); /0 API (/bin/bash.40 cached). *(Note: 20% lower token rate than GPT-6 Astra and ~4x fewer output tokens than Fable 5.2 on AA suite; Ultrafast mode available at launch.)* | [S345](https://openai.com/index/introducing-gpt-6-2-astra-sol/) [S063](https://developers.openai.com/api/docs/changelog) |
-| 2026-11-17 | **GPT-6.2 Sol** | Undisclosed | Undisclosed | 1,050,000 total; max out 128K | Proprietary API (GA) + ChatGPT Work/Codex | Fast cost-efficient multistep coding & agent workhorse: AA v5.0.1 score 57.3 (7.9 min/task), keeping /0 API rates (/bin/bash.10 cached). *(Note: Matches prior GPT-6 Astra intelligence at roughly 15% of per-task cost.)* | [S345](https://openai.com/index/introducing-gpt-6-2-astra-sol/) [S063](https://developers.openai.com/api/docs/changelog) |
+| 2026-11-05 | **GPT-6 Cyber** | Undisclosed | Undisclosed | 1,050,000 total; max in 922K | Approved-org API | Daybreak Red approved cybersecurity defense & patch verification model. *(Note: Requires Daybreak Red approval.)* | [S063](https://developers.openai.com/api/docs/changelog) [S336](https://developers.openai.com/api/docs/models/gpt-6-cyber) |
+| 2026-11-17 | **GPT-6.2 Astra** | Undisclosed | Undisclosed | 1,050,000 total; max out 128K | Proprietary API (GA) + ChatGPT Work/Codex | Frontier reasoning & coding flagship cutting output tokens drastically: AA v5 score 62.2 at $4.00/task (11.5 min); $8/$40 API ($0.40 cached). *(Note: 20% lower token rate than GPT-6 Astra and ~4x fewer output tokens than Fable 5.2 on AA suite; Ultrafast mode available at launch.)* | [S346](https://openai.com/index/introducing-gpt-6-2-astra-sol/) [S063](https://developers.openai.com/api/docs/changelog) |
+| 2026-11-17 | **GPT-6.2 Sol** | Undisclosed | Undisclosed | 1,050,000 total; max out 128K | Proprietary API (GA) + ChatGPT Work/Codex | Fast cost-efficient multistep coding & agent workhorse: AA v5.0.2 score 57.3 ($1.86/task, 7.9 min/task), keeping $2/$10 API rates ($0.10 cached). *(Note: Matches prior GPT-6 Astra intelligence at roughly 15% of per-task cost.)* | [S346](https://openai.com/index/introducing-gpt-6-2-astra-sol/) [S063](https://developers.openai.com/api/docs/changelog) |
 | 2026-11-24 | **GPT-6.2 Astra / Sol Healthcare** | Undisclosed | Undisclosed | 1,050,000 total | Specialized healthcare API endpoints | Healthcare-specialized endpoints for GPT-6.2 Astra/Sol and GPT-6 Astra / 6.1 Sol in the OpenAI API. *(Note: Domain-specific API deployment tier; not a new general foundation generation.)* | [S063](https://developers.openai.com/api/docs/changelog) |
+| 2026-12-11 | **GPT-6.3 Astra** | Undisclosed | Undisclosed | 1,050,000 total (922K in / 128K max out) | Proprietary API (GA, $8/$40) + ChatGPT / Codex | Flagship upgrade adding native audio & video understanding and 24-hour Persistent mode; AA v5.0.2 score 64.0 at $6.13/task (12.5 min), replacing GPT-6.2 Astra at the same $8/$40 rate. *(Note: May 18, 2026 knowledge cutoff; >272K input triggers $16/$60 long-context tier; supports Fast mode (no Ultrafast). Persistent mode lifts open math research 67.3% → 78.5%.)* | [S356](https://openai.com/index/introducing-gpt-6-3-astra/) [S357](https://developers.openai.com/api/docs/models/gpt-6.3-astra) [S063](https://developers.openai.com/api/docs/changelog) [S358](https://artificialanalysis.ai/models/gpt-6-3-astra) |
 
 ### Anthropic — `Claude · Fable · Mythos` (30 milestones)
 
@@ -93,7 +98,7 @@
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
-| 2023-03-14 | **Claude / Claude Instant** | Undisclosed | Undisclosed | 9K initial; later 100K | API / partners | Constitutional AI conversational assistant (initial 9K, later 100K). | [S014](https://www.anthropic.com/news/introducing-claude) |
+| 2023-03-14 | **Claude / Claude Instant** | Undisclosed | Undisclosed | 9K initial; later 100K | API / partners | Constitutional AI conversational assistant (initial 9K, later 100K). | [S013](https://www.anthropic.com/news/introducing-claude) |
 | 2023-05-11 | **Claude 100K Context Window Update** | Undisclosed | Undisclosed | 100K | Proprietary API update | Landmark 100K-token context expansion for long-document analysis. | [S017](https://www.anthropic.com/news/100k-context-windows) |
 | 2023-07-11 | **Claude 2** | Undisclosed | Undisclosed | 100K | API / product | Upgraded coding, reasoning, and safety over 100K context. | [S020](https://www.anthropic.com/news/claude-2) |
 | 2023-08-09 | **Claude Instant 1.2** | Undisclosed | Undisclosed | 100K | API | Lightweight low-latency instruction tier. | [S024](https://www.anthropic.com/news/releasing-claude-instant-1-2) |
@@ -122,7 +127,7 @@
 | 2026-09-22 | **Claude Opus 5.5** | Undisclosed | Undisclosed | 1M | API / product | Token-efficient long-horizon engineering; Anthropic recommended everyday flagship. | [S314](https://www.anthropic.com/news/claude-opus-5-5) [S100](https://platform.claude.com/docs/en/models/overview) |
 | 2026-09-28 | **Claude Sonnet 5.5** | Undisclosed | Undisclosed | 1M | API / product | Faster collaborative coding with lower per-task token spend. | [S319](https://www.anthropic.com/news/claude-sonnet-5-5) [S100](https://platform.claude.com/docs/en/models/overview) |
 | 2026-10-07 | **Claude Haiku 5.5** | Undisclosed | Undisclosed | 1M | API / product | High-frequency classification, extraction, compaction, and sub-agent tier. | [S322](https://www.anthropic.com/news/claude-haiku-5-5) [S100](https://platform.claude.com/docs/en/models/overview) |
-| 2026-11-09 | **Claude Fable 5.2 / Mythos 5.2** | Undisclosed | Undisclosed | 1M; max out 128K | Fable GA; Mythos vetted orgs | Same frontier base across Fable (public, /0) & Mythos (vetted orgs); #1 AA v5.0.1 (64.8). | [S336](https://www.anthropic.com/claude-fable-and-mythos-5-2) [S100](https://platform.claude.com/docs/en/models/overview) |
+| 2026-11-09 | **Claude Fable 5.2 / Mythos 5.2** | Undisclosed | Undisclosed | 1M; max out 128K | Fable GA; Mythos vetted orgs | Same frontier base across Fable (public, $8/$40, $0.20 cached) & Mythos (vetted orgs); #1 AA v5.0.2 (64.8). | [S337](https://www.anthropic.com/claude-fable-and-mythos-5-2) [S100](https://platform.claude.com/docs/en/models/overview) |
 
 ### Google — `PaLM · Gemini · Gemma` (33 milestones)
 
@@ -161,9 +166,9 @@
 | 2026-09-02 | **Gemini 3.8 Flash** | Undisclosed | Undisclosed | ~1M | API GA | Enterprise workflow and long-horizon engineering workhorse. | [S073](https://aistudio.google.com/docs/changelog?hl=en) |
 | 2026-10-13 | **Gemini 4 Argon** | Undisclosed | Undisclosed | 1,048,576 unified in+out | API GA | Unified 1M input+output window for complex code, science, and math. | [S073](https://aistudio.google.com/docs/changelog?hl=en) [S324](https://ai.google.dev/gemini-api/docs/models/gemini-4-argon?hl=en) |
 | 2026-10-28 | **Gemini 4 Carbon Announcement / Gated Access** | Undisclosed | Undisclosed | 1M-class (GA specs separate) | Announcement; Fairwind gated | Initial announcement and Fairwind security-defense gated rollout. | [S331](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/) |
-| 2026-11-10 | **Gemini 4 Carbon GA** | Undisclosed | Undisclosed | 1,048,576 unified in+out | API GA | GA frontier multimodal flagship (AA v5.0.1 score 60.1, unified 1M in+out window). *(Note: Long decode allows longer output within the same unified 1M budget.)* | [S073](https://aistudio.google.com/docs/changelog?hl=en) [S338](https://aistudio.google.com/docs/models/gemini-4-carbon) |
-| 2026-11-12 | **Gemini 4 Hydrogen** | Undisclosed | Undisclosed | 1,048,576 unified in+out | API GA | Fast everyday coding & agent model (.50/.50) introducing xhigh thinking. | [S073](https://aistudio.google.com/docs/changelog?hl=en) [S339](https://aistudio.google.com/docs/models/gemini-4-hydrogen) |
-| 2026-11-18 | **Gemini 4 Neon** | Undisclosed | Undisclosed | 1,048,576 unified in+out | Proprietary API (GA) + AI Studio / Antigravity | Balanced frontier speed/depth flagship: AA v5.0.1 score 61.5 at xhigh (.44/task, 13.9 min); /5 API (/bin/bash.15 cached, 95% discount). *(Note: Outscores Carbon while targeting ~3x faster execution; long outputs share the unified 1M window.)* | [S346](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) [S347](https://deepmind.google/models/model-cards/gemini-4-neon/) [S073](https://aistudio.google.com/docs/changelog?hl=en) |
+| 2026-11-10 | **Gemini 4 Carbon GA** | Undisclosed | Undisclosed | 1,048,576 unified in+out | API GA | GA frontier multimodal flagship (AA v5.0.1 score 60.1, unified 1M in+out window). *(Note: Long decode allows longer output within the same unified 1M budget.)* | [S073](https://aistudio.google.com/docs/changelog?hl=en) [S339](https://aistudio.google.com/docs/models/gemini-4-carbon) |
+| 2026-11-12 | **Gemini 4 Hydrogen** | Undisclosed | Undisclosed | 1,048,576 unified in+out | API GA | Fast everyday coding & agent model ($1.50/$7.50, $0.075 cached) introducing xhigh thinking. | [S073](https://aistudio.google.com/docs/changelog?hl=en) [S340](https://aistudio.google.com/docs/models/gemini-4-hydrogen) |
+| 2026-11-18 | **Gemini 4 Neon** | Undisclosed | Undisclosed | 1,048,576 unified in+out | Proprietary API (GA) + AI Studio / Antigravity | Balanced frontier speed/depth flagship: AA v5.0.2 score 61.5 at xhigh ($6.44/task, 13.9 min); $3/$15 API ($0.15 cached, 95% discount). *(Note: Outscores Carbon while targeting ~3x faster execution; long outputs share the unified 1M window.)* | [S347](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/) [S348](https://deepmind.google/models/model-cards/gemini-4-neon/) [S073](https://aistudio.google.com/docs/changelog?hl=en) |
 | 2026-12-02 | **Gemini 4 Live** | Undisclosed | Undisclosed (Real-time Audio/Multimodal) | Gemini Live API streaming session | Proprietary Live API (GA) | Unifies low-latency real-time dialogue (>3× faster Time to First Audio vs 3.8 Live) with configurable background thinking (LOW/MEDIUM/HIGH) and async tool use. *(Note: Specialized real-time Live API model; Gemini 4 Argon scheduled for AI Studio sunset Dec 15, 2026.)* | [S073](https://aistudio.google.com/docs/changelog?hl=en) |
 
 ### Meta — `Llama · Muse` (17 milestones)
@@ -184,13 +189,13 @@
 | 2025-04-05 | **Llama 4 Maverick** | 400B / 17B | MoE | 1M | Open weights (custom license) | 128-expert multimodal MoE (400B/17B) with 1M context. | [S141](https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct) [S012](https://github.com/meta-llama/llama-models) |
 | 2025-04-05 | **Llama 4 Scout** | 109B / 17B | MoE | 10M | Open weights (custom license) | First Llama MoE (109B/17B, 16 experts), native multimodal, 10M context. | [S142](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) [S012](https://github.com/meta-llama/llama-models) |
 | 2026-04-08 | **Muse Spark** | Undisclosed | Undisclosed | Unverified | Product / gated API | New Meta Superintelligence Labs natively multimodal personal intelligence line. | [S266](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/) |
-| 2026-07-09 | **Muse Spark 1.1** | Undisclosed | Undisclosed | Unverified | Product/Meta Model Proprietary API (preview) | Natively multimodal reasoning, coding, computer use, and Meta Model API preview. *(Note: Verified via official announcement rather than evaluation report.)* | [S286](https://research.meta.ai/blog/introducing-muse-spark-meta-model-api) |
+| 2026-07-09 | **Muse Spark 1.1** | Undisclosed | Undisclosed | Unverified | Product/Meta Model Proprietary API (preview) | Natively multimodal reasoning, coding, computer use, and Meta Model API preview. *(Note: Verified via official announcement rather than evaluation report.)* | [S285](https://research.meta.ai/blog/introducing-muse-spark-meta-model-api) |
 | 2026-08-05 | **Muse Spark 1.2 / Muse Code beta** | Undisclosed | Undisclosed | Unverified | API / code product | Long-horizon engineering and persistent async sub-agents (Muse Code beta). *(Note: Historical record backfilled from official Meta Research post.)* | [S299](https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2) |
 | 2026-08-10 | **Muse Glimmer** | 30B; activeUnverified | Unverified | Unverified | Open weights (Apache-2.0) | 30B Apache-2.0 open-weight local agentic model via teacher distillation. *(Note: Historical record backfilled from official Meta Research post.)* | [S300](https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model) |
 | 2026-09-02 | **Muse Spark 1.3** | Undisclosed | Undisclosed | Unverified | Meta Model API / Muse Code | Higher long-horizon reliability trained across diverse agent harnesses. *(Note: Historical record backfilled from official Meta Research post.)* | [S310](https://research.meta.ai/blog/introducing-muse-spark-1-3) |
 | 2026-10-12 | **Muse Wonder / Wonder Full** | Undisclosed | Undisclosed | ~1M (varies by endpoint) | API / subscription product | Flagship API tier with Active Memory, Active Focus, and professional agents (AA 50). | [S323](https://about.fb.com/news/2026/10/introducing-muse-wonder-models/) [S126](https://artificialanalysis.ai/leaderboards/models) |
 | 2026-10-15 | **Muse Spark Open** | 816B / 42B | Multimodal MoE | 1M | Open weights (Muse Model License) | 816B/42B natively multimodal MoE open weights under Muse Model License (1M ctx). *(Note: Muse Model License (custom commercial terms, not Llama or Apache-2.0).)* | [S325](https://research.meta.ai/blog/muse-spark-open) |
-| 2026-11-09 | **Muse Ember** | Undisclosed | Undisclosed | 1M; max out 512K | Meta Model API | High-frequency agent execution tier (/bin/bash.10//bin/bash.50, 1M ctx, 512K out) trained with Wonder Full. | [S337](https://research.meta.ai/blog/muse-ember) |
+| 2026-11-09 | **Muse Ember** | Undisclosed | Undisclosed | 1M; max out 512K | Meta Model API | High-frequency agent execution tier ($0.10/$0.50, 1M ctx, 512K out) trained with Wonder Full. | [S338](https://research.meta.ai/blog/muse-ember) |
 
 ### DeepSeek — `V-series · R1 · Coder` (23 milestones)
 
@@ -222,13 +227,13 @@
 | 2026-08-13 | **DeepSeek-V4-Pro-0813** | 1.6T / 49B | MoE | 1M | Open weights (MIT) | Upgraded long-horizon software engineering and tool workflows on 1.6T Pro. | [S302](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813) [S093](https://api-docs.deepseek.com/updates/) |
 | 2026-08-31 | **DeepSeek-V4-Flash-Vision-Exp** | 284B languageBackbone / 13B | MoE | 1M | Vision experimental open weights | Experimental vision-understanding branch built on V4-Flash. | [S307](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp) [S093](https://api-docs.deepseek.com/updates/) |
 | 2026-09-10 | **DeepSeek-V4.1-Flash** | Backbone 552B; Prefill 8B / Decode 16B | MoE + CED | 1M | Open weights (MIT) | 552B MoE with asymmetric CED (8B prefill / 16B decode), CSA2, FP4 KV, Engram, and native vision. | [S312](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) [S093](https://api-docs.deepseek.com/updates/) |
-| 2026-10-17 | **DeepSeek-V4.1-Flash-1017** | Backbone 552B; Prefill 8B / Decode 16B | MoE + CED | 1M | Open weights (MIT) | Cost-optimized post-training refresh: AA v5.0.1 score 33 at /bin/bash.60/task & 13.0 min. | [S326](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) [S093](https://api-docs.deepseek.com/updates/) |
+| 2026-10-17 | **DeepSeek-V4.1-Flash-1017** | Backbone 552B; Prefill 8B / Decode 16B | MoE + CED | 1M | Open weights (MIT) | Cost-optimized post-training refresh: AA v5.0.2 score 33.0 at $0.60/task & 13.0 min. | [S326](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) [S093](https://api-docs.deepseek.com/updates/) |
 
-### Qwen (Alibaba) — `Qwen · QwQ · Coder · VL/Omni` (36 milestones)
+### Qwen (Alibaba) — `Qwen · QwQ · Coder · VL/Omni` (37 milestones)
 
 - **Thesis:** Full-spectrum size coverage (0.5B to 2.4T), multilingual & multimodal breadth, Gated DeltaNet hybrid attention, and parametric n-gram embeddings.
-- **Best evaluated for:** Multilingual & Chinese enterprise workloads, right-sized local Apache-2.0 deployments (Qwen3.5–3.8), and 1M multimodal cloud tasks (Qwen4-Max).
-- **Key caution:** Qwen4-Max is currently proprietary API only; planned smaller open-weight Qwen4 releases (e.g., 27B) are not yet downloadable as of 2026-12-04.
+- **Best evaluated for:** Multilingual & Chinese enterprise workloads, Apache-2.0 local deployment (Qwen4-35B-A3B / Qwen3.8), and 1M multimodal cloud tasks (Qwen4-Max).
+- **Key caution:** Qwen4-Max remains proprietary API only; Qwen4-35B-A3B is Apache-2.0 open-weight, but its 20B PLE n-gram + 2B MTP bring total stored weights to 56.8B (plan VRAM accordingly).
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
@@ -237,7 +242,7 @@
 | 2023-09-25 | **Qwen-14B** | 14B / 14B | Dense | 8K | Open weights | Mid-size dense expansion of the Qwen 1.0 series. | [S023](https://github.com/QwenLM/Qwen) |
 | 2023-11-30 | **Qwen-1.8B / 72B** | 1.8B / 72B | Dense | 32K | Open weights | Edge-to-large expansion (1.8B and 72B, 32K context). | [S023](https://github.com/QwenLM/Qwen) |
 | 2024-02-04 | **Qwen1.5** | 0.5B–72B; later 110B | Dense | 32K | Open weights (varies by size) | Broad 0.5B–110B dense family upgrading multilingual and instruction quality. | [S047](https://qwenlm.github.io/blog/qwen1.5/) |
-| 2024-03-28 | **Qwen1.5-MoE-A2.7B** | 14.3B / 2.7B | MoE | 32K | Open weights (Apache-2.0) | First sparse MoE in the Qwen line (14.3B/2.7B, Apache-2.0). | [S060](https://qwenlm.github.io/blog/qwen-moe/) [S061](https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat) |
+| 2024-03-28 | **Qwen1.5-MoE-A2.7B** | 14.3B / 2.7B | MoE | 32K | Open weights (Apache-2.0) | First sparse MoE in the Qwen line (14.3B/2.7B, Apache-2.0). | [S059](https://qwenlm.github.io/blog/qwen-moe/) [S060](https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat) |
 | 2024-06-07 | **Qwen2** | Dense 0.5/1.5/7/72B; MoE 57B/A14B | Dense + MoE family | Up to 128K (varies by size) | Open weights (varies by size) | Dense (0.5B–72B) + MoE (57B/A14B) family expanding context up to 128K. | [S077](https://qwenlm.github.io/blog/qwen2/) |
 | 2024-08-29 | **Qwen2-VL** | 2B / 7B / 72B | Multimodal Dense | 32K | Open weights (varies by size) | Naive dynamic resolution vision-language models with video understanding. | [S088](https://qwenlm.github.io/blog/qwen2-vl/) |
 | 2024-09-19 | **Qwen2.5 / Coder / Math** | General 0.5B–72B; Coder later 32B | Dense | Up to 128K (varies by size) | Open weights (varies by size) | Major dense upgrade spanning General, Coder, and Math specialists (0.5B–72B). | [S095](https://qwenlm.github.io/blog/qwen2.5/) |
@@ -267,18 +272,19 @@
 | 2026-08 (mo) | **Qwen3.8-27B** | 27B / 27B | Dense + Hybrid Attention | 262K native; ~1M extended | Open weights (see card license) | Compact 27B hybrid-attention post-training upgrade. *(Note: Month-level precision only.)* | [S294](https://huggingface.co/Qwen/Qwen3.8-27B) [S295](https://qwen.ai/blog?id=qwen3.8) |
 | 2026-08 (mo) | **Qwen3.8-Flash-Next** | Backbone 125B/6B; + 51B n-gram, 4B MTP | MoE + Hybrid Attention | 262,144 native; 1M extended | Open weights (see card license) | Architecture preview (125B/6B + 51B n-gram + 4B MTP) introducing QSA & Gated Residuals. *(Note: Backbone and auxiliary n-gram/MTP parameters reported separately.)* | [S296](https://huggingface.co/Qwen/Qwen3.8-Flash-Next) [S297](https://qwen.ai/blog?id=qwen3.8-flash-next) |
 | 2026-08 (mo) | **Qwen3.8-Max / 2.4T-A95B** | Weights 2.4T/95B; API exact count undisclosed | Weights MoE + Hybrid Attention | Weights 262K native / 1.01M ext.; API ~1M | Open weights (custom license) + API | First open Max-tier weights (2.4T/95B hybrid MoE); API adds vision & non-thinking. *(Note: AA evaluated API Max (0902), not this open-weight checkpoint.)* | [S298](https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B) [S295](https://qwen.ai/blog?id=qwen3.8) |
-| 2026-11-16 | **Qwen4-Max** | Backbone 2.4T / 71B; blog also lists 328B n-gram | MoE + Hybrid Attention | 1M API | Proprietary API (no Max weights) | Cloud flagship (2.4T/71B active + 328B n-gram, native vision, 1M ctx); AA v5.0.1 score 43 (.50/.50). *(Note: Smaller open-weight Qwen4 tiers remain planned, not yet released.)* | [S342](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max) [S343](https://www.qwencloud.com/models/qwen4-max) [S344](https://qwen.ai/blog?id=qwen4-max) |
+| 2026-11-16 | **Qwen4-Max** | Backbone 2.4T / 71B; blog also lists 328B n-gram | MoE + Hybrid Attention | 1M API | Proprietary API (no Max weights) | Cloud flagship (2.4T/71B active + 328B n-gram, native vision, 1M ctx); AA v5.0.2 score 43.0 ($1.50/$4.50). *(Note: Cloud API only; smaller Apache-2.0 Qwen4-35B-A3B open weights followed on Dec 4, 2026.)* | [S343](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max) [S344](https://www.qwencloud.com/models/qwen4-max) [S345](https://qwen.ai/blog?id=qwen4-max) |
+| 2026-12-04 | **Qwen4-35B-A3B** | 35B / 3B active (+20B PLE n-gram + 2B MTP; 56.8B stored) | MoE (256 experts, top-9) + 3:1 Gated DeltaNet / QSA Hybrid | 1,048,576 native | Open weights (Apache-2.0) + API ($0.06/$0.36) | First open-weight Qwen4 model (native text+image+video, 40 layers = 10×[3 Gated DeltaNet + 1 QSA]); AA v5 score 25.0 at $0.55/task (#1 open-weight <150B). *(Note: Published Dec 4 UTC (late Dec 3 US/EU) on Hugging Face under Apache-2.0 with day-0 vLLM/SGLang/llama.cpp/MLX support; HF blog notes ~3.8B active incl. multimodal overhead.)* | [S354](https://huggingface.co/Qwen/Qwen4-35B-A3B) [S355](https://huggingface.co/blog/qwen4) |
 
 ### GLM / Z.ai — `ChatGLM · GLM-4/5 · Loop` (20 milestones)
 
 - **Thesis:** From bilingual ChatGLM to MIT MoE coding agents, IndexShare 1M sparse attention, and the first production Loop Transformer flagship (GLM-5.4).
-- **Best evaluated for:** Long-horizon agentic coding, Loop Transformer efficiency research, and self-hosted MIT engineering workflows (GLM-5.2 / 5.3-Flash).
-- **Key caution:** GLM-5.3 is text-only while GLM-5.3-Flash is a separate 320B/18B MIT multimodal backbone. GLM-5.4 unified AA v5.0.1 evaluation is still pending.
+- **Best evaluated for:** Long-horizon agentic coding, low-hallucination reasoning & Loop Transformer research (GLM-5.4), and MIT self-hosting (GLM-5.2 / 5.3-Flash).
+- **Key caution:** GLM-5.3 is text-only while GLM-5.3-Flash is a separate 320B/18B MIT multimodal backbone. GLM-5.4 open weights are planned with no release date yet ($5.08/task on AA).
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
 | 2022-08 (mo) | **GLM-130B** | 130B / 130B | Dense | 2K | Open weights (research license) | 130B bilingual open-weight dense foundation with blank-infill pretraining. *(Note: Weights opened in Aug; arXiv paper date is not launch date.)* | [S007](https://github.com/THUDM/GLM-130B) [S008](https://arxiv.org/abs/2210.02414) |
-| 2023-03-14 | **ChatGLM-6B** | 6B / 6B | Dense | 2K | Open weights (custom license) | Consumer-GPU bilingual conversational open model. | [S013](https://github.com/THUDM/ChatGLM-6B) |
+| 2023-03-14 | **ChatGLM-6B** | 6B / 6B | Dense | 2K | Open weights (custom license) | Consumer-GPU bilingual conversational open model. | [S014](https://github.com/THUDM/ChatGLM-6B) |
 | 2023-06-25 | **ChatGLM2-6B** | 6B / 6B | Dense | 32K | Open weights (custom license) | Added MQA and 32K context for faster multi-turn serving. | [S019](https://github.com/THUDM/ChatGLM2-6B) |
 | 2023-10-27 | **ChatGLM3-6B** | 6B / 6B | Dense | 8K; also 32K/128K variants | Open weights (custom license) | Introduced native tool calling and code-interpreter formatting. | [S032](https://github.com/THUDM/ChatGLM3) |
 | 2024-01 (mo) | **GLM-4** | Undisclosed | Undisclosed | Up to 128K API | Proprietary API | Proprietary general, multimodal, and agentic cloud flagship (128K). *(Note: Historical month-level date; day-level primary post unverified.)* | [S043](https://docs.bigmodel.cn/cn/guide/start/model-overview) [S044](https://github.com/THUDM/GLM-4) |
@@ -296,13 +302,13 @@
 | 2026-08 (mo) | **GLM-5.3-Flash** | 320B / 18B | MoE + Hybrid Attention | 1M | Open weights (MIT, current card) | Fresh 320B/18B MIT natively multimodal hybrid-attention + mHC backbone (1M ctx). *(Note: Month-level; license verified as MIT on current model card.)* | [S292](https://z.ai/blog/glm-5.3-flash) [S293](https://huggingface.co/zai-org/GLM-5.3-Flash) |
 | 2026-08-14 | **GLM-5.3** | Same base as 5.2; exact counts undisclosed | MoE + DSA | 1M; max out 128K | API; open weights later (custom license) | Pure post-training leap for long-horizon text coding (AA v5.0.1 score 32). | [S303](https://z.ai/blog/glm-5.3) [S304](https://huggingface.co/zai-org/GLM-5.3) |
 | 2026-11-02 | **GLM-Legal** | 320B / 18B (GLM-5.3-Flash base) | MoE + Hybrid Attention | 1M | Proprietary API (domain) | Legal-domain mid-training & RL over tens of thousands of legal environments; multimodal input, mandatory thinking. *(Note: Domain-specialized model; reported 19.2% all-pass on Harvey LAB (Vals eval), not mixed into general leaderboard.)* | [S043](https://docs.bigmodel.cn/cn/guide/start/model-overview) |
-| 2026-11-23 | **GLM-5.4** | GLM-5 base (~744B/40B class) with 28 layers looped 2× | Loop Transformer + MoE + DSA | 1M; max out 128K | Proprietary API (Dec 2 GA) + GLM Coding Plan (Nov 23) | First production Loop Transformer flagship: 2-pass recurrent depth over 28 layers with per-token write gates, cross-loop KV + SWA sharing, and zero-overhead index reuse. *(Note: Announced Nov 23 (Coding Plan/ZCode) and opened on Z.ai API Dec 2; unified AA v5.0.1 run still pending as of Dec 4.)* | [S348](https://z.ai/blog/glm-5.4) [S349](https://docs.z.ai/guides/llm/glm-5.4) |
+| 2026-11-23 | **GLM-5.4** | GLM-5 base (~744B/40B class) with 28 layers looped 2× | Loop Transformer + MoE + DSA | 1M; max out 128K | Proprietary API (Dec 2 GA) + GLM Coding Plan (Nov 23) | First production Loop Transformer flagship: 2-pass recurrent depth over 28 layers with per-token write gates, cross-loop KV + SWA sharing, and zero-overhead index reuse. AA v5.0.2 score 41.7 ($5.08/task, 13.2 min; $1.40/$4.40 API). *(Note: Announced Nov 23 (Coding Plan/ZCode) and opened on Z.ai API Dec 2; AA v5.0.2 scored 41.7 (rounded 42, +9.7 pts vs GLM-5.3, 11.9% hallucination rate). Open weights planned with no release date yet.)* | [S349](https://z.ai/blog/glm-5.4) [S350](https://docs.z.ai/guides/llm/glm-5.4) [S351](https://artificialanalysis.ai/models/glm-5-4) |
 
 ### MiniMax — `abab · Text-01 · M1–M4` (11 milestones)
 
 - **Thesis:** Linear & sparse attention pioneers scaling from Lightning Attention and low-active M2 to 2.74T multimodal M4 with MFlashKV SSD offloading.
-- **Best evaluated for:** Cost-sensitive 1M coding/3D/GUI multimodal agents and non-NVIDIA hardware inference optimization.
-- **Key caution:** MiniMax M4 open weights are announced "to follow" without a fixed date—do not count M4 as currently downloadable open weights yet. M3/M3.1-Flash weights are live.
+- **Best evaluated for:** Cost-sensitive 1M coding/3D/GUI multimodal agents ($1.74/task on AA) and non-NVIDIA hardware inference optimization.
+- **Key caution:** MiniMax M4 weights remain pending safety evaluations as of 2026-12-14—do not count M4 as currently downloadable open weights yet. M3/M3.1-Flash weights are live.
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
@@ -315,8 +321,8 @@
 | 2026-02 (mo) | **MiniMax-M2.5** | 230B / 10B | MoE | ~200K | Open weights (custom license) | Scaled agentic RL for office and tool workflows (230B/10B). *(Note: Official release notes state Feb only; repo creation date not substituted.)* | [S114](https://platform.minimax.io/docs/release-notes/models) [S233](https://huggingface.co/MiniMaxAI/MiniMax-M2.5) |
 | 2026-03-18 | **MiniMax-M2.7** | 230B / 10B | MoE | ~200K | API; open weights in Apr | Autonomous software engineering and self-improving RL workflow (API Mar, weights Apr). | [S114](https://platform.minimax.io/docs/release-notes/models) [S255](https://huggingface.co/MiniMaxAI/MiniMax-M2.7) |
 | 2026-06-01 | **MiniMax-M3** | ~428B / 23B | MoE + MSA | 1M | API/Open weights (custom license) | 428B/23B natively multimodal MoE introducing MiniMax Sparse Attention (MSA) at 1M. | [S114](https://platform.minimax.io/docs/release-notes/models) [S277](https://huggingface.co/MiniMaxAI/MiniMax-M3) |
-| 2026-10-19 | **MiniMax-M3.1-Flash** | ~428B / 23B | MoE + MSA | 1,000,000 | Open weights (custom license) | Full-layer MSA, QAT, and DSpark speculative decoding (/bin/bash.15//bin/bash.60; AA v5.0.1 score 29). | [S114](https://platform.minimax.io/docs/release-notes/models) [S327](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) |
-| 2026-12-03 | **MiniMax M4** | 2.74T / 66B active (+ 631M ViT; 68×384 MoE top-4+1) | MoE + MSA2 + MFlashKV | 1M | API (/bin/bash.80/.10); open weights announced to follow | 2.74T natively multimodal flagship (text/image/video) with MSA2 sparse attention, MFlashKV SSD offloading, 28-domain RL + MOPD, and 1,589 tok/s/chip on Ascend 950DT. *(Note: Weights announced as "to follow" on MiniMax-AI/MiniMax-M4; per strict policy, NOT counted as currently downloadable open weights until published.)* | [S350](https://github.com/MiniMax-AI/MiniMax-M4) [S114](https://platform.minimax.io/docs/release-notes/models) |
+| 2026-10-19 | **MiniMax-M3.1-Flash** | ~428B / 23B | MoE + MSA | 1,000,000 | Open weights (custom license) | Full-layer MSA, QAT, and DSpark speculative decoding ($0.15/$0.60; AA v5 score 29.0). | [S114](https://platform.minimax.io/docs/release-notes/models) [S327](https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash) |
+| 2026-12-03 | **MiniMax M4** | 2.74T / 66B active (+ 631M ViT; 68×384 MoE top-4+1) | MoE + MSA2 + MFlashKV | 1M | API ($0.80/$3.10, $0.05 cached); open weights announced to follow | 2.74T natively multimodal flagship (text/image/video) with MSA2, MFlashKV SSD offloading, 28-domain RL + MOPD, and 1,589 tok/s/chip on Ascend 950DT. AA v5.0.2 score 46.7 at $1.74/task. *(Note: Top-scoring Chinese model on AA v5.0.2 (46.7 at $1.74/task, <1/2 Kimi K3.1 Pro cost). Weights still pending safety reviews as of Dec 14, 2026—not counted as live open weights yet.)* | [S352](https://github.com/MiniMax-AI/MiniMax-M4) [S114](https://platform.minimax.io/docs/release-notes/models) [S353](https://artificialanalysis.ai/models/minimax-m4/providers) |
 
 ### Xiaomi MiMo — `MiMo-7B · V2-Flash · V2.6` (9 milestones)
 
@@ -334,13 +340,13 @@
 | 2026-03 (mo) | **MiMo-V2-Pro / Omni** | Pro ~1T/42B; Omni unverified | MoE; Omni details pending | Pro: 1M; Omni: by endpoint | API (distinct from open weights) | 1T/42B Pro reasoning and Omni multimodal API launch. *(Note: Month-level; V2.5 open weights are distinct from V2-Pro API launch.)* | [S248](https://mimo.xiaomi.com/) |
 | 2026-04 (mo) | **MiMo-V2.5 / V2.5-Pro** | 309B/15B; Pro 1.02T/42B | MoE + Hybrid Attention | 1M; Pro-Base 256K | Open weights (MIT) | MIT open weights for 1.02T/42B Pro and 309B/15B Flash with 1M context & multi-teacher distillation. *(Note: Month-level; Apr 27 repo creation date not used as launch date.)* | [S258](https://huggingface.co/XiaomiMiMo/MiMo-V2.5) [S259](https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro) |
 | 2026-09 (mo) | **MiMo-V2.6 Pro / Flash MOPD** | Pro 1.02T/42B; Flash 309B/15B | MoE + Hybrid Attention | 1M | Open weights (MIT) | MOPD2 multi-teacher on-policy distilled MIT checkpoints of V2.6. *(Note: Month-level; repo creation date not substituted.)* | [S308](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD) [S309](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD) |
-| 2026-09-22 | **MiMo-V2.6-Pro / Flash (RL)** | Pro 1.02T/42B; Flash 309B/15B | MoE + Hybrid Attention | 1M | API/Open weights (MIT) | Natively omnimodal MIT flagships (Pro 1.02T/42B, Flash 309B/15B) with joint RL, GRS/GAR, and 20× UltraSpeed mode. | [S316](https://mimo.xiaomi.com/mimo-v2-6) [S317](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL) [S318](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL) |
+| 2026-09-22 | **MiMo-V2.6-Pro / Flash (RL)** | Pro 1.02T/42B; Flash 309B/15B | MoE + Hybrid Attention | 1M | API/Open weights (MIT) | Natively omnimodal MIT flagships (Pro 1.02T/42B, Flash 309B/15B) with joint RL, GRS/GAR, and 20× UltraSpeed mode. | [S315](https://mimo.xiaomi.com/mimo-v2-6) [S316](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL) [S317](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL) |
 
 ### Tencent Hunyuan — `Hunyuan · Hy3 · Hy4` (12 milestones)
 
-- **Thesis:** Enterprise productivity and Apache-2.0 open MoEs advancing Gated DSA, IndexCache, LatentMoE, Engram memory, and CLI/GUI computer use.
-- **Best evaluated for:** Chinese enterprise office/finance automation, Apache-2.0 self-hosting, and ultra-low-cost daily workflows (Hy4 flash).
-- **Key caution:** Hy4’s 770B/49B excludes ViT and speculative drafter; Hy4 flash’s 224B press total splits into 155.5B backbone + 64B Engram. Internal blind tests differ from AA.
+- **Thesis:** Enterprise productivity and open-weight MoEs advancing Gated DSA, IndexCache, LatentMoE, Engram memory, and CLI/GUI computer use.
+- **Best evaluated for:** Chinese enterprise office/finance automation, internal self-hosting (Hy4), and ultra-low-cost daily workflows (Hy4 flash).
+- **Key caution:** Final Hy4 weights on HF switched from Apache-2.0 (preview) to Tencent Hy License 1.0 (separate license required for MaaS >$50M revenue or >100M MAU; internal use exempt). Hy4 flash’s 224B total includes 64B Engram.
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
@@ -351,11 +357,11 @@
 | 2025-03-21 | **Hunyuan-T1** | Undisclosed | Undisclosed | Unverified | Proprietary API | Deep reasoning and agentic API model. *(Note: Dated from official release coverage; primary announcement link pending.)* | [S089](https://hunyuan.tencent.com/model/hy-model) |
 | 2025-06-25 | **Hunyuan-A13B** | 80B / 13B | MoE | 256K (in 224K / out 32K) | API; open weights later (Tencent license) | 80B/13B open MoE unifying fast and deep thinking modes (256K). *(Note: Dated from Tencent Cloud API launch; open weights followed separately.)* | [S165](https://cloud.tencent.com/document/product/1729/104753) [S166](https://github.com/Tencent-Hunyuan/Hunyuan-A13B) [S167](https://huggingface.co/tencent/Hunyuan-A13B-Instruct) |
 | 2025-09 (mo) | **Hunyuan-Vision-1.5** | Unverified | Multimodal MoE | Unverified | API / product staged rollout | Multimodal MoE visual-understanding branch. *(Note: Official catalog indicates Sep; exact day & full specs pending.)* | [S187](https://hunyuan.tencent.com/modelSquare/home/list?modelKey=VisionUnderstand) |
-| 2026-04-23 | **Hy3 Preview** | 295B / 21B | MoE | 256K | Open weights (see card license) | 295B/21B open MoE preview for long-horizon coding and agent tasks. *(Note: Date confirmed retroactively via official Hy3 GA announcement.)* | [S269](https://huggingface.co/tencent/Hy3-preview) [S270](https://www.tencent.com/en-us/articles/2202386.html) |
-| 2026-07-06 | **Hy3 GA** | 295B / 21B | MoE | 256K | Open weights (see card license) | GA 295B/21B open agentic MoE. | [S284](https://huggingface.co/tencent/Hy3) [S270](https://www.tencent.com/en-us/articles/2202386.html) |
+| 2026-04-23 | **Hy3 Preview** | 295B / 21B | MoE | 256K | Open weights (see card license) | 295B/21B open MoE preview for long-horizon coding and agent tasks. *(Note: Date confirmed retroactively via official Hy3 GA announcement.)* | [S268](https://huggingface.co/tencent/Hy3-preview) [S269](https://www.tencent.com/en-us/articles/2202386.html) |
+| 2026-07-06 | **Hy3 GA** | 295B / 21B | MoE | 256K | Open weights (see card license) | GA 295B/21B open agentic MoE. | [S284](https://huggingface.co/tencent/Hy3) [S269](https://www.tencent.com/en-us/articles/2202386.html) |
 | 2026-08-28 | **Hy4 Preview** | Backbone 770B/49B; + MTP 10B/0.7B | MoE + Gated DSA | 1M | Open weights (Apache-2.0, preview) | 770B/49B Apache-2.0 preview introducing Gated DSA, IndexCache, iHC, and 1M context. *(Note: Day-level from official published_time; preview distinct from Nov 4 GA.)* | [S305](https://huggingface.co/tencent/Hy4-preview) [S306](https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/) |
-| 2026-11-04 | **Tencent Hy4 (GA)** | 770B / 49B backbone + 1.23B ViT + 3.3B DFly2 drafter | MoE + Gated DSA | 1,048,576 | Open weights (Apache-2.0) + API | GA flagship adding native vision/video understanding, CLI/GUI computer use, Blender/CAD workflows, and IndexCache + iHC. *(Note: GA release following Aug 28 preview; API /bin/bash.90/.70 per 1M tokens (/bin/bash.045 cached).)* | [S334](https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) [S089](https://hunyuan.tencent.com/model/hy-model) |
-| 2026-11-16 | **Tencent Hy4 flash** | 224B total (155.5B backbone + 64B Engram + ViT/drafter) / 12B active | LatentMoE + Hybrid Sparse/SWA + Engram | 1M | Open weights + API | Ultra-low-cost multimodal MoE (16/512 LatentMoE + 64B Engram) cutting KV cache to 1/6 of Hy4; /bin/bash.070//bin/bash.281 per 1M. *(Note: Press release cites 224B total; model card decomposes 155.5B backbone + 63.5B Engram/ViT/drafter.)* | [S340](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/) [S341](https://hy.tencent.com/research/hy4-flash) |
+| 2026-11-04 | **Tencent Hy4 (GA)** | 770B / 49B backbone + 1.23B ViT + 3.3B DFly2 drafter | MoE + Gated DSA | 1,048,576 | Open weights (Tencent Hy License 1.0) + API | GA flagship adding native vision/video understanding, CLI/GUI computer use, Blender/CAD workflows, and IndexCache + iHC. *(Note: Hosted GA launched Nov 4 ($0.90/$2.70, $0.045 cached); final HF weights (Hy4, Hy4-FP8, Hy4 base) use Tencent Hy License 1.0 (requires separate license for MaaS >$50M revenue or >100M MAU; internal use exempt).)* | [S334](https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/) [S335](https://huggingface.co/tencent/Hy4) [S089](https://hunyuan.tencent.com/model/hy-model) |
+| 2026-11-16 | **Tencent Hy4 flash** | 224B total (155.5B backbone + 64B Engram + ViT/drafter) / 12B active | LatentMoE + Hybrid Sparse/SWA + Engram | 1M | Open weights + API | Ultra-low-cost multimodal MoE (16/512 LatentMoE + 64B Engram) cutting KV cache to 1/6 of Hy4; $0.070/$0.281 per 1M. *(Note: Press release cites 224B total; model card decomposes 155.5B backbone + 63.5B Engram/ViT/drafter.)* | [S341](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/) [S342](https://hy.tencent.com/research/hy4-flash) |
 
 ### Moonshot / Kimi — `Moonshot · Kimi K2/K3` (17 milestones)
 
@@ -378,9 +384,9 @@
 | 2026-01-27 | **Kimi K2.5** | 1T / 32B language backbone | Multimodal MoE | 256K | Open weights (custom license) | Native multimodal 1T/32B MoE introducing Agent Swarm orchestration. | [S231](https://huggingface.co/moonshotai/Kimi-K2.5) [S232](https://www.kimi.com/en/blog/kimi-k2-5) |
 | 2026-04 (mo) | **Kimi K2.6** | 1T / 32B language backbone | Multimodal MoE | 256K (by card/endpoint) | Open weights (custom license) | Sustained coding and agent orchestration update. *(Note: Month-level precision.)* | [S257](https://huggingface.co/moonshotai/Kimi-K2.6) |
 | 2026-06-12 | **Kimi K2.7 Code** | 1T / 32B; vision encoder 400M | MoE + MLA Multimodal | 256K | Open weights (Modified MIT) / Code | Code-specialized 1T/32B multimodal MoE reducing thinking-token overhead. | [S279](https://huggingface.co/moonshotai/Kimi-K2.7-Code) [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) |
-| 2026-07-16 | **Kimi K3** | 2.8T / 104B | MoE + KDA/MLA | 1M | API / open weights (Kimi K3 license) | 2.8T/104B open MoE (896 experts) uniting KDA, AttnRes, LatentMoE, and native vision/video. *(Note: Jul 16 Code launch; weights opened Jul 26 (HF repo created Jun 13).)* | [S288](https://huggingface.co/moonshotai/Kimi-K3) [S289](https://www.kimi.com/en/blog/kimi-k3) [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) |
+| 2026-07-16 | **Kimi K3** | 2.8T / 104B | MoE + KDA/MLA | 1M | API / open weights (Kimi K3 license) | 2.8T/104B open MoE (896 experts) uniting KDA, AttnRes, LatentMoE, and native vision/video. *(Note: Jul 16 Code launch; weights opened Jul 26 (HF repo created Jun 13).)* | [S287](https://huggingface.co/moonshotai/Kimi-K3) [S288](https://www.kimi.com/en/blog/kimi-k3) [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) |
 | 2026-09-11 | **Kimi K2.8 Preview** | Unverified | Undisclosed | 1M | Code product preview | Efficiency-focused 1M-context code preview serving non-thinking routes. | [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) |
-| 2026-10-23 | **Kimi K3.1 Pro / Highspeed** | 2.8T / 104B (confirmed on model card) | MoE (69 KDA + 24 Gated DSA) | 1M | API launch; open weights in Nov | API flagship (2.8T/104B, 69 KDA + 24 Gated DSA) leading open weights on AA v5.0.1 (46.6, /0). *(Note: Retains Oct 23 API launch date; Nov weight release listed separately.)* | [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) [S328](https://www.kimi.com/en/blog/kimi-k3-1-pro) [S329](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
+| 2026-10-23 | **Kimi K3.1 Pro / Highspeed** | 2.8T / 104B (confirmed on model card) | MoE (69 KDA + 24 Gated DSA) | 1M | API launch; open weights in Nov | API flagship (2.8T/104B, 69 KDA + 24 Gated DSA) leading live open weights on AA v5.0.2 (46.6, $2/$10). *(Note: Retains Oct 23 API launch date; Nov weight release listed separately.)* | [S280](https://www.kimi.com/code/docs/en/kimi-code/whats-new.html) [S328](https://www.kimi.com/en/blog/kimi-k3-1-pro) [S329](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 | 2026-11 (mo) | **Kimi K3.1 Pro Open Weights Release** | 2.8T / 104B | MoE (69 KDA + 24 Gated DSA) | 1M | Open weights (Kimi K3.1 Pro license) | Downloadable open weights confirming exact 2.8T/104B and 69 KDA + 24 Gated DSA architecture. *(Note: Month-level; Nov 2 repo creation and Nov 4 target date not substituted.)* | [S329](https://huggingface.co/moonshotai/Kimi-K3.1-Pro) |
 
 ### Mistral AI — `Mistral · Mixtral · Devstral` (21 milestones)
@@ -423,7 +429,7 @@
 |---|---|---|---|---|---|---|---|
 | 2023-11-03 | **Grok-1** | 314B; active ~25% | MoE | 8K | Product beta; weights Mar 17, 2024 | 314B MoE real-time assistant debut (base weights open-sourced Mar 17, 2024). *(Note: Official article metadata date; some regions reported Nov 4.)* | [S034](https://x.ai/news/grok) [S035](https://github.com/xai-org/grok-1) |
 | 2024-03-17 | **Grok-1 Base Open Weights Release** | 314B; 8 experts, top-2 | MoE | 8K | Open weights (Apache-2.0) | Apache-2.0 release of unaligned 314B MoE base weights. | [S058](https://x.ai/news/grok-os) [S035](https://github.com/xai-org/grok-1) |
-| 2024-03-28 | **Grok-1.5** | Undisclosed | Undisclosed | 128K | Preview / product | 128K long-context and reasoning upgrade. | [S059](https://x.ai/news/grok-1.5) |
+| 2024-03-28 | **Grok-1.5** | Undisclosed | Undisclosed | 128K | Preview / product | 128K long-context and reasoning upgrade. | [S061](https://x.ai/news/grok-1.5) |
 | 2024-04-12 | **Grok-1.5V** | Undisclosed | Undisclosed | Unverified | Multimodal preview | First multimodal visual understanding preview. | [S064](https://x.ai/news/grok-1.5v) |
 | 2024-08-13 | **Grok-2 / Grok-2 mini** | Undisclosed | Undisclosed | ~128K (by tier) | Product beta; API later | Upgraded reasoning, coding, and vision (beta + later API). | [S087](https://x.ai/news/grok-2) |
 | 2025-02 (mo) | **Grok 3 / Grok 3 mini** | Undisclosed | Undisclosed | API 131,072; product separate | Product launch; API later | Test-time reasoning compute and integrated live web/X search. *(Note: Livestream Feb 17 (US) vs blog Feb 19; kept at month precision.)* | [S125](https://x.ai/news/grok-3) [S126](https://artificialanalysis.ai/leaderboards/models) |
@@ -433,11 +439,11 @@
 | 2025-11-19 | **Grok 4.1 Fast** | Undisclosed | Undisclosed | 2M | API | 2M-context rapid agentic tool-calling tier. | [S211](https://x.ai/news/grok-4-1-fast) |
 | 2026 (yr) | **Grok 4.3** | Undisclosed | Undisclosed | 1M | API | Intermediate 1M-context general reasoning update on xAI API. *(Note: Confirmed on official API docs; exact launch month/day unverified (year-level).)* | [S228](https://docs.x.ai/developers/models) |
 | 2026-03 (mo) | **Grok 4.20 / Multi-Agent** | Undisclosed | Undisclosed | 1M | Beta / staged API | 1M-context reasoning/non-reasoning and multi-agent API beta. *(Note: Snapshot tag 0309 is not standalone launch proof; month-level only.)* | [S228](https://docs.x.ai/developers/models) |
-| 2026-07-16 | **Grok 4.5** | Undisclosed | Undisclosed | 500K | API / product | 500K-context coding and knowledge-work model co-trained with Cursor. | [S287](https://x.ai/news/grok-4-5) [S228](https://docs.x.ai/developers/models) |
+| 2026-07-16 | **Grok 4.5** | Undisclosed | Undisclosed | 500K | API / product | 500K-context coding and knowledge-work model co-trained with Cursor. | [S289](https://x.ai/news/grok-4-5) [S228](https://docs.x.ai/developers/models) |
 | 2026-08-12 | **Grok 4.6** | Undisclosed | Undisclosed | ~500K API | API / product | Upgraded complex coding, self-verification, and safeguards. | [S301](https://x.ai/news/grok-4-6) |
 | 2026-09-21 | **Grok 4.7 / Fast Service Tier** | Undisclosed | Undisclosed | 500K (AA endpoint) | API / product | Larger base + long-horizon RL flagship (500K ctx; AA v5.0.1 score 35 at xhigh; Fast is a serving tier). | [S313](https://x.ai/news/grok-4-7) [S126](https://artificialanalysis.ai/leaderboards/models) |
 
-## 4. Primary Sources Index (353 References)
+## 4. Primary Sources Index (363 References)
 
 - **S001** · Official Announcement · [improving-language-understanding-with-unsupervised-learning / ](https://openai.com/index/improving-language-understanding-with-unsupervised-learning/)
 - **S002** · Official Announcement · [better-language-models / ](https://openai.com/index/better-language-models/)
@@ -451,8 +457,8 @@
 - **S010** · Official Repo · [MiniMax-AI](https://github.com/MiniMax-AI)
 - **S011** · Technical Report · [2302.13971](https://arxiv.org/abs/2302.13971)
 - **S012** · Official Repo · [Meta Llama Models Repository](https://github.com/meta-llama/llama-models)
-- **S013** · Official Repo · [THUDM / ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B)
-- **S014** · Official Announcement · [introducing-claude](https://www.anthropic.com/news/introducing-claude)
+- **S013** · Official Announcement · [introducing-claude](https://www.anthropic.com/news/introducing-claude)
+- **S014** · Official Repo · [THUDM / ChatGLM-6B](https://github.com/THUDM/ChatGLM-6B)
 - **S015** · Official Announcement · [gpt-4-research / ](https://openai.com/index/gpt-4-research/)
 - **S016** · Official Blog · [technology / ai / google-palm-2-ai-large-language-model / ](https://blog.google/technology/ai/google-palm-2-ai-large-language-model/)
 - **S017** · Official Announcement · [100k-context-windows](https://www.anthropic.com/news/100k-context-windows)
@@ -497,9 +503,9 @@
 - **S056** · Official Announcement · [claude-3-family](https://www.anthropic.com/news/claude-3-family)
 - **S057** · Official Announcement · [claude-3-haiku](https://www.anthropic.com/news/claude-3-haiku)
 - **S058** · Official Announcement · [grok-os](https://x.ai/news/grok-os)
-- **S059** · Official Announcement · [grok-1.5](https://x.ai/news/grok-1.5)
-- **S060** · Official Blog · [qwen-moe / ](https://qwenlm.github.io/blog/qwen-moe/)
-- **S061** · Model Card · [Qwen / Qwen1.5-MoE-A2.7B-Chat](https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat)
+- **S059** · Official Blog · [qwen-moe / ](https://qwenlm.github.io/blog/qwen-moe/)
+- **S060** · Model Card · [Qwen / Qwen1.5-MoE-A2.7B-Chat](https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat)
+- **S061** · Official Announcement · [grok-1.5](https://x.ai/news/grok-1.5)
 - **S062** · Technical Report · [2501.08313](https://arxiv.org/abs/2501.08313)
 - **S063** · Official Docs · [OpenAI API Changelog](https://developers.openai.com/api/docs/changelog)
 - **S064** · Official Announcement · [grok-1.5v](https://x.ai/news/grok-1.5v)
@@ -706,9 +712,9 @@
 - **S265** · Model Card · [zai-org / GLM-5.1](https://huggingface.co/zai-org/GLM-5.1)
 - **S266** · Official Announcement · [2026 / 04 / introducing-muse-spark-meta-superintelligence-labs / ](https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/)
 - **S267** · Official Announcement · [claude-opus-4-7](https://www.anthropic.com/news/claude-opus-4-7)
-- **S268** · Official Announcement · [introducing-gpt-5-5 / ](https://openai.com/index/introducing-gpt-5-5/)
-- **S269** · Model Card · [tencent / Hy3-preview](https://huggingface.co/tencent/Hy3-preview)
-- **S270** · Official Announcement · [Tencent Hy3 GA Announcement](https://www.tencent.com/en-us/articles/2202386.html)
+- **S268** · Model Card · [tencent / Hy3-preview](https://huggingface.co/tencent/Hy3-preview)
+- **S269** · Official Announcement · [Tencent Hy3 GA Announcement](https://www.tencent.com/en-us/articles/2202386.html)
+- **S270** · Official Announcement · [introducing-gpt-5-5 / ](https://openai.com/index/introducing-gpt-5-5/)
 - **S271** · Official Blog · [innovation-and-ai / models-and-research / gemini-models / gemini-3-5 / ](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/)
 - **S272** · Official Blog · [qwen3.7](https://qwen.ai/blog?id=qwen3.7)
 - **S273** · Official Announcement · [vibe-remote-agents-mistral-medium-3-5](https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5)
@@ -723,11 +729,11 @@
 - **S282** · Model Card · [zai-org / GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)
 - **S283** · Official Announcement · [claude-sonnet-5](https://www.anthropic.com/news/claude-sonnet-5)
 - **S284** · Model Card · [tencent / Hy3](https://huggingface.co/tencent/Hy3)
-- **S285** · Official Docs · [gpt-5.6-sol](https://developers.openai.com/api/docs/models/gpt-5.6-sol)
-- **S286** · Official Research · [introducing-muse-spark-meta-model-api](https://research.meta.ai/blog/introducing-muse-spark-meta-model-api)
-- **S287** · Official Announcement · [grok-4-5](https://x.ai/news/grok-4-5)
-- **S288** · Model Card · [moonshotai / Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3)
-- **S289** · Official Blog · [kimi-k3](https://www.kimi.com/en/blog/kimi-k3)
+- **S285** · Official Research · [introducing-muse-spark-meta-model-api](https://research.meta.ai/blog/introducing-muse-spark-meta-model-api)
+- **S286** · Official Docs · [gpt-5.6-sol](https://developers.openai.com/api/docs/models/gpt-5.6-sol)
+- **S287** · Model Card · [moonshotai / Kimi-K3](https://huggingface.co/moonshotai/Kimi-K3)
+- **S288** · Official Blog · [kimi-k3](https://www.kimi.com/en/blog/kimi-k3)
+- **S289** · Official Announcement · [grok-4-5](https://x.ai/news/grok-4-5)
 - **S290** · Official Announcement · [claude-opus-5](https://www.anthropic.com/news/claude-opus-5)
 - **S291** · Model Card · [deepseek-ai / DeepSeek-V4-Flash-0731](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731)
 - **S292** · Official Blog · [glm-5.3-flash](https://z.ai/blog/glm-5.3-flash)
@@ -753,10 +759,10 @@
 - **S312** · Model Card · [deepseek-ai / DeepSeek-V4.1-Flash](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash)
 - **S313** · Official Announcement · [grok-4-7](https://x.ai/news/grok-4-7)
 - **S314** · Official Announcement · [claude-opus-5-5](https://www.anthropic.com/news/claude-opus-5-5)
-- **S315** · Official Docs · [gpt-6-sol](https://developers.openai.com/api/docs/models/gpt-6-sol)
-- **S316** · Official Announcement · [Xiaomi MiMo-V2.6 Release Announcement](https://mimo.xiaomi.com/mimo-v2-6)
-- **S317** · Model Card · [XiaomiMiMo / MiMo-V2.6-Pro-RL](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL)
-- **S318** · Model Card · [XiaomiMiMo / MiMo-V2.6-Flash-RL](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL)
+- **S315** · Official Announcement · [Xiaomi MiMo-V2.6 Release Announcement](https://mimo.xiaomi.com/mimo-v2-6)
+- **S316** · Model Card · [XiaomiMiMo / MiMo-V2.6-Pro-RL](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL)
+- **S317** · Model Card · [XiaomiMiMo / MiMo-V2.6-Flash-RL](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL)
+- **S318** · Official Docs · [gpt-6-sol](https://developers.openai.com/api/docs/models/gpt-6-sol)
 - **S319** · Official Announcement · [claude-sonnet-5-5](https://www.anthropic.com/news/claude-sonnet-5-5)
 - **S320** · Official Docs · [gpt-6.1-sol](https://developers.openai.com/api/docs/models/gpt-6.1-sol)
 - **S321** · Official Announcement · [mistral-large-4 / ](https://mistral.ai/news/mistral-large-4/)
@@ -773,22 +779,32 @@
 - **S332** · Official Announcement · [mistral-large-4-oss / ](https://mistral.ai/news/mistral-large-4-oss/)
 - **S333** · Model Card · [mistralai / Mistral-Large-4-1T-A52B](https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B)
 - **S334** · Official Announcement · [Tencent Launches Hy4 GA Announcement](https://www.tencent.com/zh-hk/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/)
-- **S335** · Official Docs · [gpt-6-cyber](https://developers.openai.com/api/docs/models/gpt-6-cyber)
-- **S336** · Official Announcement · [Introducing Claude Fable 5.2 & Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
-- **S337** · Official Research · [muse-ember](https://research.meta.ai/blog/muse-ember)
-- **S338** · Official Docs · [Gemini 4 Carbon Model Docs](https://aistudio.google.com/docs/models/gemini-4-carbon)
-- **S339** · Official Docs · [Gemini 4 Hydrogen Model Docs](https://aistudio.google.com/docs/models/gemini-4-hydrogen)
-- **S340** · Official Announcement · [Tencent Launches Hy4 flash Announcement](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/)
-- **S341** · Official Research · [Tencent Hy4 flash Research Note](https://hy.tencent.com/research/hy4-flash)
-- **S342** · Official Announcement · [Alibaba Cloud Unveils Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max)
-- **S343** · Official Docs · [Qwen4-Max API Specs & Pricing](https://www.qwencloud.com/models/qwen4-max)
-- **S344** · Official Blog · [qwen4-max](https://qwen.ai/blog?id=qwen4-max)
-- **S345** · Official Announcement · [introducing-gpt-6-2-astra-sol / ](https://openai.com/index/introducing-gpt-6-2-astra-sol/)
-- **S346** · Official Announcement · [Introducing Gemini 4 Neon (Google Blog)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
-- **S347** · Model Card · [Gemini 4 Neon Model Card (DeepMind)](https://deepmind.google/models/model-cards/gemini-4-neon/)
-- **S348** · Official Blog · [glm-5.4](https://z.ai/blog/glm-5.4)
-- **S349** · Official Docs · [Z.ai GLM-5.4 Developer Overview](https://docs.z.ai/guides/llm/glm-5.4)
-- **S350** · Official Repo · [MiniMax-AI/MiniMax-M4 Official Repository](https://github.com/MiniMax-AI/MiniMax-M4)
-- **S351** · Official Announcement · [Introducing Amazon Ergo (About Amazon)](https://www.aboutamazon.com/amazon-ergo)
-- **S352** · Independent Analysis · [Step 5 vs Kimi K3.1 Pro AA v5 Analysis](https://www.openlux.ai/ai-news/397)
-- **S353** · Independent Eval · [AA Intelligence Index v5.0.1 Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
+- **S335** · Model Card · [tencent / Hy4](https://huggingface.co/tencent/Hy4)
+- **S336** · Official Docs · [gpt-6-cyber](https://developers.openai.com/api/docs/models/gpt-6-cyber)
+- **S337** · Official Announcement · [Introducing Claude Fable 5.2 & Mythos 5.2](https://www.anthropic.com/claude-fable-and-mythos-5-2)
+- **S338** · Official Research · [muse-ember](https://research.meta.ai/blog/muse-ember)
+- **S339** · Official Docs · [Gemini 4 Carbon Model Docs](https://aistudio.google.com/docs/models/gemini-4-carbon)
+- **S340** · Official Docs · [Gemini 4 Hydrogen Model Docs](https://aistudio.google.com/docs/models/gemini-4-hydrogen)
+- **S341** · Official Announcement · [Tencent Launches Hy4 flash Announcement](https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/)
+- **S342** · Official Research · [Tencent Hy4 flash Research Note](https://hy.tencent.com/research/hy4-flash)
+- **S343** · Official Announcement · [Alibaba Cloud Unveils Qwen4-Max](https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max)
+- **S344** · Official Docs · [Qwen4-Max API Specs & Pricing](https://www.qwencloud.com/models/qwen4-max)
+- **S345** · Official Blog · [qwen4-max](https://qwen.ai/blog?id=qwen4-max)
+- **S346** · Official Announcement · [introducing-gpt-6-2-astra-sol / ](https://openai.com/index/introducing-gpt-6-2-astra-sol/)
+- **S347** · Official Announcement · [Introducing Gemini 4 Neon (Google Blog)](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/)
+- **S348** · Model Card · [Gemini 4 Neon Model Card (DeepMind)](https://deepmind.google/models/model-cards/gemini-4-neon/)
+- **S349** · Official Blog · [glm-5.4](https://z.ai/blog/glm-5.4)
+- **S350** · Official Docs · [Z.ai GLM-5.4 Developer Overview](https://docs.z.ai/guides/llm/glm-5.4)
+- **S351** · Independent Eval · [Artificial Analysis: GLM-5.4](https://artificialanalysis.ai/models/glm-5-4)
+- **S352** · Official Repo · [MiniMax-AI/MiniMax-M4 Official Repository](https://github.com/MiniMax-AI/MiniMax-M4)
+- **S353** · Independent Eval · [Artificial Analysis: MiniMax M4](https://artificialanalysis.ai/models/minimax-m4/providers)
+- **S354** · Model Card · [Qwen / Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- **S355** · Model Card · [blog / qwen4](https://huggingface.co/blog/qwen4)
+- **S356** · Official Announcement · [introducing-gpt-6-3-astra / ](https://openai.com/index/introducing-gpt-6-3-astra/)
+- **S357** · Official Docs · [gpt-6.3-astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
+- **S358** · Independent Eval · [Artificial Analysis: GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra)
+- **S359** · Official Announcement · [Introducing Amazon Ergo (About Amazon)](https://www.aboutamazon.com/amazon-ergo)
+- **S360** · Independent Analysis · [Step 5 vs Kimi K3.1 Pro AA v5 Analysis](https://www.openlux.ai/ai-news/397)
+- **S361** · Model Card · [thinkingmachines / Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small)
+- **S362** · Model Card · [thinkingmachines / Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+- **S363** · Independent Eval · [AA Intelligence Index v5 Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)

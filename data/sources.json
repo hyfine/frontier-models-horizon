@@ -84,17 +84,17 @@
     "code": "S012"
   },
   {
-    "id": "gh:THUDM/ChatGLM-6B",
-    "title": "THUDM / ChatGLM-6B",
-    "url": "https://github.com/THUDM/ChatGLM-6B",
-    "kind": "Official Repo",
-    "code": "S013"
-  },
-  {
     "id": "an:introducing-claude",
     "title": "introducing-claude",
     "url": "https://www.anthropic.com/news/introducing-claude",
     "kind": "Official Announcement",
+    "code": "S013"
+  },
+  {
+    "id": "gh:THUDM/ChatGLM-6B",
+    "title": "THUDM / ChatGLM-6B",
+    "url": "https://github.com/THUDM/ChatGLM-6B",
+    "kind": "Official Repo",
     "code": "S014"
   },
   {
@@ -406,24 +406,24 @@
     "code": "S058"
   },
   {
-    "id": "xa:grok-1.5",
-    "title": "grok-1.5",
-    "url": "https://x.ai/news/grok-1.5",
-    "kind": "Official Announcement",
-    "code": "S059"
-  },
-  {
     "id": "qb:qwen-moe/",
     "title": "qwen-moe / ",
     "url": "https://qwenlm.github.io/blog/qwen-moe/",
     "kind": "Official Blog",
-    "code": "S060"
+    "code": "S059"
   },
   {
     "id": "hf:Qwen/Qwen1.5-MoE-A2.7B-Chat",
     "title": "Qwen / Qwen1.5-MoE-A2.7B-Chat",
     "url": "https://huggingface.co/Qwen/Qwen1.5-MoE-A2.7B-Chat",
     "kind": "Model Card",
+    "code": "S060"
+  },
+  {
+    "id": "xa:grok-1.5",
+    "title": "grok-1.5",
+    "url": "https://x.ai/news/grok-1.5",
+    "kind": "Official Announcement",
     "code": "S061"
   },
   {
@@ -1869,23 +1869,23 @@
     "code": "S267"
   },
   {
-    "id": "oa:introducing-gpt-5-5/",
-    "title": "introducing-gpt-5-5 / ",
-    "url": "https://openai.com/index/introducing-gpt-5-5/",
-    "kind": "Official Announcement",
-    "code": "S268"
-  },
-  {
     "id": "hf:tencent/Hy3-preview",
     "title": "tencent / Hy3-preview",
     "url": "https://huggingface.co/tencent/Hy3-preview",
     "kind": "Model Card",
-    "code": "S269"
+    "code": "S268"
   },
   {
     "id": "hy3-news",
     "title": "Tencent Hy3 GA Announcement",
     "url": "https://www.tencent.com/en-us/articles/2202386.html",
+    "kind": "Official Announcement",
+    "code": "S269"
+  },
+  {
+    "id": "oa:introducing-gpt-5-5/",
+    "title": "introducing-gpt-5-5 / ",
+    "url": "https://openai.com/index/introducing-gpt-5-5/",
     "kind": "Official Announcement",
     "code": "S270"
   },
@@ -1988,38 +1988,38 @@
     "code": "S284"
   },
   {
-    "id": "od:gpt-5.6-sol",
-    "title": "gpt-5.6-sol",
-    "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
-    "kind": "Official Docs",
-    "code": "S285"
-  },
-  {
     "id": "mr:introducing-muse-spark-meta-model-api",
     "title": "introducing-muse-spark-meta-model-api",
     "url": "https://research.meta.ai/blog/introducing-muse-spark-meta-model-api",
     "kind": "Official Research",
-    "code": "S286"
+    "code": "S285"
   },
   {
-    "id": "xa:grok-4-5",
-    "title": "grok-4-5",
-    "url": "https://x.ai/news/grok-4-5",
-    "kind": "Official Announcement",
-    "code": "S287"
+    "id": "od:gpt-5.6-sol",
+    "title": "gpt-5.6-sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+    "kind": "Official Docs",
+    "code": "S286"
   },
   {
     "id": "hf:moonshotai/Kimi-K3",
     "title": "moonshotai / Kimi-K3",
     "url": "https://huggingface.co/moonshotai/Kimi-K3",
     "kind": "Model Card",
-    "code": "S288"
+    "code": "S287"
   },
   {
     "id": "km:kimi-k3",
     "title": "kimi-k3",
     "url": "https://www.kimi.com/en/blog/kimi-k3",
     "kind": "Official Blog",
+    "code": "S288"
+  },
+  {
+    "id": "xa:grok-4-5",
+    "title": "grok-4-5",
+    "url": "https://x.ai/news/grok-4-5",
+    "kind": "Official Announcement",
     "code": "S289"
   },
   {
@@ -2198,31 +2198,31 @@
     "code": "S314"
   },
   {
-    "id": "od:gpt-6-sol",
-    "title": "gpt-6-sol",
-    "url": "https://developers.openai.com/api/docs/models/gpt-6-sol",
-    "kind": "Official Docs",
-    "code": "S315"
-  },
-  {
     "id": "mimo-v2-6",
     "title": "Xiaomi MiMo-V2.6 Release Announcement",
     "url": "https://mimo.xiaomi.com/mimo-v2-6",
     "kind": "Official Announcement",
-    "code": "S316"
+    "code": "S315"
   },
   {
     "id": "hf:XiaomiMiMo/MiMo-V2.6-Pro-RL",
     "title": "XiaomiMiMo / MiMo-V2.6-Pro-RL",
     "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL",
     "kind": "Model Card",
-    "code": "S317"
+    "code": "S316"
   },
   {
     "id": "hf:XiaomiMiMo/MiMo-V2.6-Flash-RL",
     "title": "XiaomiMiMo / MiMo-V2.6-Flash-RL",
     "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL",
     "kind": "Model Card",
+    "code": "S317"
+  },
+  {
+    "id": "od:gpt-6-sol",
+    "title": "gpt-6-sol",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6-sol",
+    "kind": "Official Docs",
     "code": "S318"
   },
   {
@@ -2338,136 +2338,206 @@
     "code": "S334"
   },
   {
+    "id": "hf:tencent/Hy4",
+    "title": "tencent / Hy4",
+    "url": "https://huggingface.co/tencent/Hy4",
+    "kind": "Model Card",
+    "code": "S335"
+  },
+  {
     "id": "od:gpt-6-cyber",
     "title": "gpt-6-cyber",
     "url": "https://developers.openai.com/api/docs/models/gpt-6-cyber",
     "kind": "Official Docs",
-    "code": "S335"
+    "code": "S336"
   },
   {
     "id": "fable52",
     "title": "Introducing Claude Fable 5.2 & Mythos 5.2",
     "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
     "kind": "Official Announcement",
-    "code": "S336"
+    "code": "S337"
   },
   {
     "id": "mr:muse-ember",
     "title": "muse-ember",
     "url": "https://research.meta.ai/blog/muse-ember",
     "kind": "Official Research",
-    "code": "S337"
+    "code": "S338"
   },
   {
     "id": "carbon-docs",
     "title": "Gemini 4 Carbon Model Docs",
     "url": "https://aistudio.google.com/docs/models/gemini-4-carbon",
     "kind": "Official Docs",
-    "code": "S338"
+    "code": "S339"
   },
   {
     "id": "hydrogen-docs",
     "title": "Gemini 4 Hydrogen Model Docs",
     "url": "https://aistudio.google.com/docs/models/gemini-4-hydrogen",
     "kind": "Official Docs",
-    "code": "S339"
+    "code": "S340"
   },
   {
     "id": "hy4-flash-news",
     "title": "Tencent Launches Hy4 flash Announcement",
     "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
     "kind": "Official Announcement",
-    "code": "S340"
+    "code": "S341"
   },
   {
     "id": "hy4-flash-research",
     "title": "Tencent Hy4 flash Research Note",
     "url": "https://hy.tencent.com/research/hy4-flash",
     "kind": "Official Research",
-    "code": "S341"
+    "code": "S342"
   },
   {
     "id": "qwen4-release",
     "title": "Alibaba Cloud Unveils Qwen4-Max",
     "url": "https://www.alibabacloud.com/en/press-room/alibaba-unveils-qwen4-max",
     "kind": "Official Announcement",
-    "code": "S342"
+    "code": "S343"
   },
   {
     "id": "qwen4-docs",
     "title": "Qwen4-Max API Specs & Pricing",
     "url": "https://www.qwencloud.com/models/qwen4-max",
     "kind": "Official Docs",
-    "code": "S343"
+    "code": "S344"
   },
   {
     "id": "qa:qwen4-max",
     "title": "qwen4-max",
     "url": "https://qwen.ai/blog?id=qwen4-max",
     "kind": "Official Blog",
-    "code": "S344"
+    "code": "S345"
   },
   {
     "id": "oa:introducing-gpt-6-2-astra-sol/",
     "title": "introducing-gpt-6-2-astra-sol / ",
     "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
     "kind": "Official Announcement",
-    "code": "S345"
+    "code": "S346"
   },
   {
     "id": "neon-blog",
     "title": "Introducing Gemini 4 Neon (Google Blog)",
     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
     "kind": "Official Announcement",
-    "code": "S346"
+    "code": "S347"
   },
   {
     "id": "neon-card",
     "title": "Gemini 4 Neon Model Card (DeepMind)",
     "url": "https://deepmind.google/models/model-cards/gemini-4-neon/",
     "kind": "Model Card",
-    "code": "S347"
+    "code": "S348"
   },
   {
     "id": "za:glm-5.4",
     "title": "glm-5.4",
     "url": "https://z.ai/blog/glm-5.4",
     "kind": "Official Blog",
-    "code": "S348"
+    "code": "S349"
   },
   {
     "id": "glm-5-4-docs",
     "title": "Z.ai GLM-5.4 Developer Overview",
     "url": "https://docs.z.ai/guides/llm/glm-5.4",
     "kind": "Official Docs",
-    "code": "S349"
+    "code": "S350"
+  },
+  {
+    "id": "aa-glm-5-4",
+    "title": "Artificial Analysis: GLM-5.4",
+    "url": "https://artificialanalysis.ai/models/glm-5-4",
+    "kind": "Independent Eval",
+    "code": "S351"
   },
   {
     "id": "minimax-m4-gh",
     "title": "MiniMax-AI/MiniMax-M4 Official Repository",
     "url": "https://github.com/MiniMax-AI/MiniMax-M4",
     "kind": "Official Repo",
-    "code": "S350"
+    "code": "S352"
+  },
+  {
+    "id": "aa-minimax-m4",
+    "title": "Artificial Analysis: MiniMax M4",
+    "url": "https://artificialanalysis.ai/models/minimax-m4/providers",
+    "kind": "Independent Eval",
+    "code": "S353"
+  },
+  {
+    "id": "hf:Qwen/Qwen4-35B-A3B",
+    "title": "Qwen / Qwen4-35B-A3B",
+    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+    "kind": "Model Card",
+    "code": "S354"
+  },
+  {
+    "id": "hf:blog/qwen4",
+    "title": "blog / qwen4",
+    "url": "https://huggingface.co/blog/qwen4",
+    "kind": "Model Card",
+    "code": "S355"
+  },
+  {
+    "id": "oa:introducing-gpt-6-3-astra/",
+    "title": "introducing-gpt-6-3-astra / ",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "kind": "Official Announcement",
+    "code": "S356"
+  },
+  {
+    "id": "od:gpt-6.3-astra",
+    "title": "gpt-6.3-astra",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+    "kind": "Official Docs",
+    "code": "S357"
+  },
+  {
+    "id": "aa-gpt-6-3-astra",
+    "title": "Artificial Analysis: GPT-6.3 Astra",
+    "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+    "kind": "Independent Eval",
+    "code": "S358"
   },
   {
     "id": "amazon-ergo",
     "title": "Introducing Amazon Ergo (About Amazon)",
     "url": "https://www.aboutamazon.com/amazon-ergo",
     "kind": "Official Announcement",
-    "code": "S351"
+    "code": "S359"
   },
   {
     "id": "step5-eval",
     "title": "Step 5 vs Kimi K3.1 Pro AA v5 Analysis",
     "url": "https://www.openlux.ai/ai-news/397",
     "kind": "Independent Analysis",
-    "code": "S352"
+    "code": "S360"
+  },
+  {
+    "id": "hf:thinkingmachines/Inkling-2-Small",
+    "title": "thinkingmachines / Inkling-2-Small",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+    "kind": "Model Card",
+    "code": "S361"
+  },
+  {
+    "id": "hf:thinkingmachines/Inkling-2-Mini",
+    "title": "thinkingmachines / Inkling-2-Mini",
+    "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+    "kind": "Model Card",
+    "code": "S362"
   },
   {
     "id": "aa-method",
-    "title": "AA Intelligence Index v5.0.1 Methodology",
+    "title": "AA Intelligence Index v5 Methodology",
     "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
     "kind": "Independent Eval",
-    "code": "S353"
+    "code": "S363"
   }
 ]
