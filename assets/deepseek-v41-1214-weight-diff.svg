@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 720" width="1320" height="720" role="img" aria-labelledby="dw-t dw-d">
-  <title id="dw-t">DeepSeek-V4.1-Flash-1017 vs 1214 Layer-by-Layer Weight Forensics</title>
+  <title id="dw-t">DeepSeek-V4.1-Flash-1017 vs 1214 Layer-by-Layer Weight Analysis</title>
   <desc id="dw-d">Measured FP32-dequantized relative L2 weight shifts across all 40 Transformer layers (Encoder L0-19 and Decoder L20-39) and 16 global submodules comparing DeepSeek-V4.1-Flash-1017 and DeepSeek-V4.1-Flash-1214.</desc>
   <defs>
     <linearGradient id="dw-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0b1824"/><stop offset="100%" stop-color="#111a29"/></linearGradient>
@@ -10,7 +10,7 @@
     .muted{fill:#8fa9b9}
   </style>
   <rect width="1320" height="720" rx="18" fill="url(#dw-bg)"/>
-  <text class="mono" x="28" y="34" font-size="12.5" fill="#7ec4cf" letter-spacing="1.8">WEIGHT FORENSICS  /  DEEPSEEK-V4.1-FLASH-1017 → 1214  /  2,294 DEQUANTIZED TENSORS</text>
+  <text class="mono" x="28" y="34" font-size="12.5" fill="#7ec4cf" letter-spacing="1.8">WEIGHT ANALYSIS  /  DEEPSEEK-V4.1-FLASH-1017 → 1214  /  2,294 DEQUANTIZED TENSORS</text>
   <text x="28" y="68" font-size="27" font-weight="750">Layer-by-Layer Relative L2 Weight Shift Across All 40 Layers &amp; Submodules</text>
   <text class="muted" x="28" y="91" font-size="12.8">Exact FP32-dequantized ||W₁₂₁₄ − W₁₀₁₇||₂ / ||W₁₀₁₇||₂ (FP8 E4M3 &amp; FP4 E2M1 + UE8M0) · Zero persistent disk footprint via HTTP Range streaming</text>
 
