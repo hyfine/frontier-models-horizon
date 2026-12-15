@@ -33,7 +33,7 @@
 | `04:09` – `06:15` | What Post-Training Owns | Turning pre-trained checkpoints of every size into shippable models across Google surfaces; the new frontier alignment challenge (hacking, cheating, and deception) |
 | `06:16` – `09:37` | Capability, Behavior, and Usability | Why external benchmarks saturate every few weeks; Early Access customer feedback; token efficiency, tool-call counts, loop avoidance; call for physical-world & wet-lab evals |
 | `09:38` – `13:08` | Grading Like an Engineering Reviewer | AA v5 and `Frontier Code` replacing SWE-bench; **Correctness ≠ Mergeability**; why higher reasoning effort can regress patch quality; time-bounded `Terminal-Bench Science` |
-| `13:09` – `18:26` | RL Environments, Graders, Kaggle & Taste | Three gold-standard criteria for external RL environment partners; Kaggle's evolution toward 1,000–10,000 industry benchmarks & post-training competitions; "model whisperers" and preference/style distillation |
+| `13:09` – `18:26` | RL Environments, Graders, Kaggle & Preference × RL | Three gold-standard criteria for external RL environment partners; Kaggle's evolution toward 1,000–10,000 industry benchmarks & post-training competitions; "model whisperers"; **`16:34–17:49` balancing DPO-style preference optimization with verifiable capability RL** |
 | `18:27` – `22:26` | Antigravity & 100K+ Internal Dogfooding | Acquiring Varun Mohan's team (ex-Windsurf/Codeium) to build agent-first IDE **Antigravity**; 100,000+ Google engineers dogfooding pre-release models; balancing native harness co-training with third-party compatibility (`OpenCode`, `Hermes`, `OpenClaw`) |
 | `22:27` – `25:21` | TPU Vertical Integration & Gemma Co-Design | Planning a chip generation ahead with in-house TPU teams; shared post-training stack from cloud to edge; Pixel/Android battery co-design and **Gemma 3n PLE (Per-Layer Embeddings)** vs. server-side MoE |
 | `25:22` – `26:05` | Sandbox Hardening ("FelonyBench") & CPU Infra | Multi-day frontier RL security and why Google's Borg/Kubernetes-hardened sandboxes prevent escapes; the industry-wide **CPU shortage** for agentic RL |
@@ -109,9 +109,16 @@ Omar outlines Google's major investment in **Kaggle** as an open, reproducible b
 - **12-Month Ambition**: Scaling to **1,000–10,000 diverse real-world benchmarks** spanning finance, legal, and vertical agent workflows;
 - **Emerging Format**: Moving beyond static leaderboards toward **post-training competitions—where models post-train other models**, directly touching automated R&D / RSI workflows.
 
-### 5.4 "Model Whisperers" & Distilling Writing Style / Vibes
-- **Why Eval Creation Remains Human-Taste Driven**: Attempting to fully automate eval generation (e.g., a `create-eval` skill) typically yields tasks that either trivially pass or permanently fail—missing the razor-thin boundary of *"almost failing with one solvable bug"* that stays durable against rapid scaling. Both Melvin and Omar credit rare **"model whisperers"** (heavy power users with sharp intuition for failure modes) as the best benchmark designers.
-- **Injecting Preference Without Losing RL Rigor**: Vibes and stylistic preferences represent real user value. Melvin emphasizes distilling widely shared user preferences directly into post-training—pointing to **Gemini's distinct, cleaner third writing style** (contrasting with Claude and OpenAI's styles) as a deliberate product differentiator.
+### 5.4 "Model Whisperers" & Human Taste in Eval Design
+- **Why Eval Creation Remains Human-Taste Driven**: Attempting to fully automate eval generation (e.g., Swyx's `create-eval` skill experiment) typically yields tasks that either trivially pass or permanently fail—missing the razor-thin boundary of *"almost failing with one solvable bug"* that stays durable against rapid scaling.
+- **Intuition from Heavy Daily Users**: Both Melvin and Omar credit rare **"model whisperers"**—heavy power users who deeply internalize model failure modes and can spot real-world regressions within hours of a launch—as the best benchmark designers.
+
+### 5.5 Combining Preference Learning (DPO) with Capability RL (`16:34–17:49`)
+This segment directly addresses one of modern post-training's central tensions:
+- **The Core Tension (DPO Subjective Preferences vs. Verifiable Capability RL)**: After Swyx notes how much feedback inside Google's **Trusted Testers** group is anecdotal and vibes-based, Alessio asks Melvin how a post-training RL org balances two distinct regimes: **DPO / preference optimization** (subjective interaction qualities—*how does the model respond? Is it warm? Is it direct?*) vs. **concrete RL on verifiable tasks and benchmark proxies**.
+- **Melvin Johnson's Answer — User Preference Is Signal to Be Distilled, Not Noise**:
+  > *"We are trying to strike that balance—we have to find interesting ways of bringing these preferences into the training regime. Somebody likes something, that is a real preference, and that's a real user. And if lots of users like certain aspects, we need to find a way to distill that back into the model. So it is a critical part of what we train on. It's not just the RL environments with the capability requirements, but **how do you inject the preference into that?**"*
+- **Concrete Outcome — Gemini's "Third Writing Style"**: Melvin points to writing style as a prime example: alongside Claude's style and OpenAI's style, **Gemini deliberately cultivated a simpler, cleaner "third writing style"** by distilling broadly shared user preferences directly alongside capability RL.
 
 ---
 
