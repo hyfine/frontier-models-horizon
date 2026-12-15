@@ -1,8 +1,9 @@
 # Gemini 4 后训练与前沿回归之路：Melvin Johnson & Omar Sanseviero 访谈技术讲解报告
 
 <p align="center">
+  <a href="gemini-4-post-training-interview-deep-dive.en.md">English</a> ·
+  <b>简体中文</b> ·
   <a href="../README.zh-CN.md">← 返回中文主页</a> ·
-  <a href="../README.md">English README</a> ·
   <a href="https://www.youtube.com/watch?v=RxhG9QCs7bI">YouTube 访谈视频 ↗</a> ·
   <a href="https://aitinkerers.org/explore/topics/episodes/593-how-google-deepmind-post-trains-gemini-4-melvin-johnson-omar-sanseviero/transcript">完整英文文字稿 ↗</a>
 </p>

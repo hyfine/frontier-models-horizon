@@ -48,7 +48,7 @@
 
 > **专题深度报告：**
 > - [**DeepSeek-V4.1-Flash-1214 深度解析（`docs/deepseek-v4.1-flash-1214-deep-dive.md`）**](docs/deepseek-v4.1-flash-1214-deep-dive.md) —— 全面拆解英伟达+昇腾 950DT 联合训练、并行工具调用、CUA（OSWorld 83.3*）、三代纵向对比、**40 层 2,294 张量逐层权重剖析**、RSI 飞轮、国产算力、系统性风险政策及对 NVIDIA/AMD 与 OpenAI/Anthropic 的全球冲击。
-> - [**Gemini 4 后训练访谈技术讲解报告（`docs/gemini-4-post-training-interview-deep-dive.md`）**](docs/gemini-4-post-training-interview-deep-dive.md) —— 深度梳理 Google DeepMind 后训练 VP **Melvin Johnson** 与 Head of DX **Omar Sanseviero** 访谈全文：后训练三维质量观、Frontier Code 可合并性、RL Grader 与 Kaggle 评测转型、10 万+ Antigravity 内部 Dogfood、TPU/Gemma PLE 软硬协同、沙箱安全与 Gemini Decisions API 置信度校准。
+> - [**Gemini 4 后训练访谈技术讲解报告（`中文`）**](docs/gemini-4-post-training-interview-deep-dive.md)（[`English`](docs/gemini-4-post-training-interview-deep-dive.en.md)）—— 深度梳理 Google DeepMind 后训练 VP **Melvin Johnson** 与 Head of DX **Omar Sanseviero** 访谈全文：后训练三维质量观、Frontier Code 可合并性、RL Grader 与 Kaggle 评测转型、10 万+ Antigravity 内部 Dogfood、TPU/Gemma PLE 软硬协同、沙箱安全与 Gemini Decisions API 置信度校准。
 
 ---
 
