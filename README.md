@@ -11,9 +11,9 @@
 <!-- AUTO:BADGES:START -->
 <p align="center">
   <a href="https://github.com/hyfine/frontier-models-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/frontier-models-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
-  <img src="https://img.shields.io/badge/snapshot-2026--12--14-0b7e8c?style=flat" alt="Snapshot 2026-12-14">
-  <img src="https://img.shields.io/badge/milestones-287-1e40af?style=flat" alt="287 milestones">
-  <img src="https://img.shields.io/badge/open_weights-136-047857?style=flat" alt="136 open-weight nodes">
+  <img src="https://img.shields.io/badge/snapshot-2026--12--15-0b7e8c?style=flat" alt="Snapshot 2026-12-15">
+  <img src="https://img.shields.io/badge/milestones-288-1e40af?style=flat" alt="288 milestones">
+  <img src="https://img.shields.io/badge/open_weights-137-047857?style=flat" alt="137 open-weight nodes">
   <img src="https://img.shields.io/badge/RSI-18_audited-b45309?style=flat" alt="18 RSI audits">
   <img src="https://img.shields.io/badge/license-CC_BY_4.0_%2F_MIT-475569?style=flat" alt="License CC BY 4.0 / MIT">
 </p>
@@ -21,15 +21,15 @@
 
 <p align="center">
   <strong>From 117M dense pretraining to 2.8T sparse MoE, gated Loop Transformers, million-token hybrid attention, and hardware-codesigned serving.</strong><br>
-  <em>An evidence-grounded bilingual atlas &amp; interactive observatory of frontier LLMs (2018 – 2026-12-14).</em>
+  <em>An evidence-grounded bilingual atlas &amp; interactive observatory of frontier LLMs (2018 – 2026-12-15).</em>
 </p>
 
 <p align="center">
   <a href="https://hyfine.github.io/frontier-models-horizon/"><strong>Open Interactive Observatory →</strong></a> ·
-  <a href="CATALOG.md">Master Catalog (287 Releases)</a> ·
+  <a href="CATALOG.md">Master Catalog (288 Releases)</a> ·
+  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 Deep Dive (40-Layer Weight Forensics)</a> ·
   <a href="docs/architecture-deep-dive.en.md">Architecture Deep Dive</a> ·
   <a href="docs/trends-2026.en.md">2026–2027 Trends</a> ·
-  <a href="EVIDENCE.md">Evidence Rules</a> ·
   <a href="#autonomous-daily-updates--refactoring-ai-skill">AI Auto-Update Skill</a>
 </p>
 
@@ -43,15 +43,18 @@
 
 Tracking frontier LLMs in late 2026 is distorted by four recurring traps: **API list prices** hide 6× output-verbosity differences; **"open weights"** conflates MIT/Apache-2.0 with MaaS-restricted or promised-but-unreleased models; **parameter counts** mix active backbone FLOPs with 300B+ static n-gram/Engram tables; and **agent harness edits** get marketed as recursive weight self-training.
 
-**Frontier Models Horizon** indexes **13 core frontier lineages** (`287` verified release milestones from GPT-1 in June 2018 through GPT-6.3 Astra on December 11, 2026), **3 late-2026 emerging frontier entrants** (Amazon Ergo 1.0, StepFun Step 5, and Thinking Machines Inkling 2), **18 audited RSI systems**, and **363 primary-source references** — driven by one machine-validated data catalog powering static Markdown, deterministic SVGs, and a zero-dependency bilingual web observatory.
+**Frontier Models Horizon** indexes **13 core frontier lineages** (`288` verified release milestones from GPT-1 in June 2018 through DeepSeek-V4.1-Flash-1214 on December 14, 2026), **3 late-2026 emerging frontier entrants** (Amazon Ergo 1.0, StepFun Step 5, and Thinking Machines Inkling 2), **18 audited RSI systems**, and **365 primary-source references** — driven by one machine-validated data catalog powering static Markdown, deterministic SVGs, and a zero-dependency bilingual web observatory.
+
+> **New Standalone Model Deep Dive:** Read [**DeepSeek-V4.1-Flash-1214 Deep Dive (`docs/deepseek-v4.1-flash-1214-deep-dive.md`)**](docs/deepseek-v4.1-flash-1214-deep-dive.md) — covering NVIDIA + Huawei Ascend 950DT joint training, parallel tool calling, CUA (`OSWorld 83.3*`), 3-version vertical comparison (`base` / `1017` / `1214`), cross-model benchmarks, and **exact FP32-dequantized 40-layer weight forensics across 2,294 tensors**.
 
 ---
 
-## Frontier Pulse · November 14 – December 14, 2026
+## Frontier Pulse · November 15 – December 15, 2026
 
 <!-- AUTO:PULSE:START -->
 | Date | Lineage | Milestone | Verified Specs &amp; Why It Matters |
 |---|---|---|---|
+| **2026-12-14** | **DeepSeek** | [**DeepSeek-V4.1-Flash-1214**](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | MIT 552B (+196B Engram) / 8B-16B CED update jointly trained on NVIDIA GPUs + Huawei Ascend 950DT. Cuts DeepSWE E2E wall-clock time 70%, jumps to 61.1 on Terminal-Bench 4.1 (+21.9), 46.5 on TB Science (+35.2), 13.1 on SWE-sweep, 83.3* on OSWorld V2.1, and 3.57× Ascend kernel speedup. |
 | **2026-12-11** | **OpenAI** | [**GPT-6.3 Astra**](https://openai.com/index/introducing-gpt-6-3-astra/) | Replaces GPT-6.2 Astra at the same $8/$40 rate while adding native audio+video input and 24-hour Persistent autonomous reasoning (78.5% on open math research). Hits 64.0 on AA v5.0.2 at $6.13/task & 12.5 min (4.3× cheaper per task than Fable 5.2). |
 | **2026-12-05** | **Tencent Hy** | [**Tencent Hy4 Final Weights Live on HF Under Tencent Hy License 1.0**](https://huggingface.co/tencent/Hy4) | Final Hy4, Hy4-FP8, and Hy4 base weights (770B/49B + 3.3B 5-layer DFly2, 1M ctx) are live on Hugging Face under Tencent Hy License 1.0—Apache-2.0 derived, but requiring a separate license for MaaS >$50M revenue or >100M MAU (internal use exempt). |
 | **2026-12-04** | **Qwen** | [**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35B/3B active multimodal MoE (+20B Per-Layer N-gram Embedding + 2B MTP; 56.8B stored), 1M native context, 40 layers = 10×(3 Gated DeltaNet + 1 QSA). Scores 25.0 on AA v5 at $0.55/task (#1 open-weight <150B); API $0.06/$0.36. |
@@ -106,7 +109,7 @@ Read the full mathematical &amp; systems breakdown in [docs/architecture-deep-di
 [![Dual-panel scaling trajectory (2018-2026) and Artificial Analysis Intelligence Index v5.0.2 Intelligence versus Cost per Task Pareto frontier as of December 14, 2026.](assets/trajectory-frontier.svg)](https://hyfine.github.io/frontier-models-horizon/#benchmarks)
 
 <!-- AUTO:BENCHMARKS:START -->
-| Lineage | Evaluated Configuration (AA v5.0.2, 2026-12-14) | Score | $/Task | Min/Task ↓ | API $/1M (In/Out) | Open Weights |
+| Lineage | Evaluated Configuration (AA v5.0.2, 2026-12-15) | Score | $/Task | Min/Task ↓ | API $/1M (In/Out) | Open Weights |
 |---|---|---:|---:|---:|---|---|
 | **Anthropic** | Claude Fable 5.2 (Max, Default Fallback) | **64.8** | $26.54 | 40.9 | `$8 / $40` | Closed / Pending |
 | **OpenAI** | GPT-6.3 Astra (Max) | **64.0** | $6.13 | 12.5 | `$8 / $40` | Closed / Pending |

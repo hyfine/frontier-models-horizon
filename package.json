@@ -1,6 +1,6 @@
 {
   "name": "frontier-models-horizon",
-  "version": "2026.12.14",
+  "version": "2026.12.15",
   "private": true,
   "type": "module",
   "description": "Evidence-grounded bilingual atlas & interactive observatory of frontier LLMs (2018–2026), zero external runtime or build dependencies.",

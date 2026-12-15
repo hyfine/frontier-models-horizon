@@ -7632,5 +7632,33 @@
       "openai-log",
       "aa-gpt-6-3-astra"
     ]
+  },
+  {
+    "id": "deepseek-v4-1-flash-1214",
+    "family": "deepseek",
+    "date": "2026-12-14",
+    "datePrecision": "day",
+    "name": "DeepSeek-V4.1-Flash-1214",
+    "nameZh": "DeepSeek-V4.1-Flash-1214",
+    "parameters": "Backbone 552B (+196B Engram + ViT/DSpark = 763B stored); Prefill 8B / Decode 16B",
+    "parametersZh": "骨干 552B（+196B Engram + ViT/DSpark 共 763B 存储）；预填 8B / 解码 16B",
+    "architecture": "MoE + CED + CSA2 + Engram + DSpark",
+    "architectureZh": "MoE + CED + CSA2 + Engram + DSpark",
+    "archType": "Hybrid-MoE",
+    "context": "1,048,576; max out 384K",
+    "contextZh": "1,048,576；最大输出 384K",
+    "has1M": true,
+    "access": "Open weights (MIT) + API ($0.15/$0.60 off-peak, $0.30/$1.20 peak)",
+    "accessZh": "开放权重 MIT + API（谷 $0.15/$0.60，峰 $0.30/$1.20）",
+    "isOpen": true,
+    "feature": "Major post-training refresh jointly trained on NVIDIA GPUs + Huawei Ascend 950DT: parallel tool calling cuts DeepSWE wall-clock time 70%, Terminal-Bench 4.1 61.1 (+21.9), TB Science 46.5 (+35.2), SWE-sweep 13.1, OSWorld V2.1 83.3*, THU-ResearchMath 65.7, and 3.57× Ascend 950DT kernel speedup.",
+    "featureZh": "英伟达 GPU + 华为昇腾 950DT 联合训练后训练大升级：并行工具调用将 DeepSWE 端到端耗时降 70%，Terminal-Bench 4.1 达 61.1（+21.9）、TB Science 46.5（+35.2）、SWE-sweep 13.1、OSWorld V2.1 83.3*、THU-ResearchMath 65.7，昇腾 950DT 内部算子加速比达 3.57×。",
+    "evidenceNote": "Same V4.1 config.json; re-sharded 32 ViT blocks across shards 3–34; upgraded encoding.py anti-injection & 8 grounding tokens + chat_template multimodal tool_result. AA v5.0.2 independent run pending as of Dec 15.",
+    "evidenceNoteZh": "沿用 V4.1 架构配置；32 层 ViT 重排并共置至 shard 3–34；升级 encoding.py 防注入与 8 个视觉 Grounding 标记。截至 12-15 独立 AA v5.0.2 分数待测。",
+    "sources": [
+      "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "gh:deepseek-ai/deepseek-recipe",
+      "deepseek-log"
+    ]
   }
 ]

@@ -1,6 +1,14 @@
-export const pulseWindow = { from: '2026-11-14', through: '2026-12-14' };
+export const pulseWindow = { from: '2026-11-15', through: '2026-12-15' };
 
 export const latestPulse = [
+  {
+    date: '2026-12-14', family: 'DeepSeek', badge: 'MIT · CUA · 950DT',
+    title: 'DeepSeek-V4.1-Flash-1214: Parallel Tool Calling, OSWorld 83.3* & Ascend 950DT Co-Training',
+    titleZh: 'DeepSeek-V4.1-Flash-1214：并行工具调用、OSWorld 83.3* 与昇腾 950DT 联合训练',
+    detail: 'MIT 552B (+196B Engram) / 8B-16B CED update jointly trained on NVIDIA GPUs + Huawei Ascend 950DT. Cuts DeepSWE E2E wall-clock time 70%, jumps to 61.1 on Terminal-Bench 4.1 (+21.9), 46.5 on TB Science (+35.2), 13.1 on SWE-sweep, 83.3* on OSWorld V2.1, and 3.57× Ascend kernel speedup.',
+    detailZh: 'MIT 开源 552B（+196B Engram）/ 8B-16B CED 重大升级，由英伟达 GPU 与华为昇腾 950DT 联合训练。并行工具调用将 DeepSWE 耗时直降 70%，Terminal-Bench 4.1 达 61.1（+21.9）、TB Science 46.5、SWE-sweep 13.1、OSWorld V2.1 83.3*，昇腾 950DT 算子加速比 3.57×。',
+    urls: ['https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214', 'https://github.com/deepseek-ai/deepseek-recipe']
+  },
   {
     date: '2026-12-11', family: 'OpenAI', badge: 'AA #2 · 64.0',
     title: 'GPT-6.3 Astra: Native Audio/Video, 24h Persistent Mode & AA 64.0',
@@ -229,7 +237,7 @@ export const trends = [
 ];
 
 export const rsiData = {
-  asOf: '2026-12-14',
+  asOf: '2026-12-15',
   principles: [
     {
       en: 'Ask first: what actually updated? Model weights (θ), agent harness (H), data/reward/task distribution (D), or R&D workflow (R)? Longer thinking or more tool calls are NOT weight training.',

@@ -2506,38 +2506,52 @@
     "code": "S358"
   },
   {
+    "id": "hf:deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "title": "deepseek-ai / DeepSeek-V4.1-Flash-1214",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "kind": "Model Card",
+    "code": "S359"
+  },
+  {
+    "id": "gh:deepseek-ai/deepseek-recipe",
+    "title": "deepseek-ai / deepseek-recipe",
+    "url": "https://github.com/deepseek-ai/deepseek-recipe",
+    "kind": "Official Repo",
+    "code": "S360"
+  },
+  {
     "id": "amazon-ergo",
     "title": "Introducing Amazon Ergo (About Amazon)",
     "url": "https://www.aboutamazon.com/amazon-ergo",
     "kind": "Official Announcement",
-    "code": "S359"
+    "code": "S361"
   },
   {
     "id": "step5-eval",
     "title": "Step 5 vs Kimi K3.1 Pro AA v5 Analysis",
     "url": "https://www.openlux.ai/ai-news/397",
     "kind": "Independent Analysis",
-    "code": "S360"
+    "code": "S362"
   },
   {
     "id": "hf:thinkingmachines/Inkling-2-Small",
     "title": "thinkingmachines / Inkling-2-Small",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
     "kind": "Model Card",
-    "code": "S361"
+    "code": "S363"
   },
   {
     "id": "hf:thinkingmachines/Inkling-2-Mini",
     "title": "thinkingmachines / Inkling-2-Mini",
     "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
     "kind": "Model Card",
-    "code": "S362"
+    "code": "S364"
   },
   {
     "id": "aa-method",
     "title": "AA Intelligence Index v5 Methodology",
     "url": "https://artificialanalysis.ai/methodology/intelligence-benchmarking",
     "kind": "Independent Eval",
-    "code": "S363"
+    "code": "S365"
   }
 ]

@@ -452,7 +452,7 @@ export function renderSwimlanesSVG(startYear = 2023) {
     'claude-2': 'C2', 'claude-3-5-sonnet': '3.5S', 'claude-4': 'C4', 'claude-fable-5-2': 'Fable 5.2',
     'gemini-1': '1.0', 'gemini-1-5-pro': '1.5', 'gemini-2-5-ga': '2.5', 'gemini-4-neon': '4 Neon',
     'llama-2': 'L2', 'llama-3-1': '3.1', 'llama-4-maverick': 'L4', 'muse-wonder': 'Wonder',
-    'deepseek-v2': 'V2', 'deepseek-r1': 'R1', 'deepseek-v4': 'V4', 'deepseek-v4-1-flash-1017': 'V4.1',
+    'deepseek-v2': 'V2', 'deepseek-r1': 'R1', 'deepseek-v4': 'V4', 'deepseek-v4-1-flash-1214': 'V4.1-1214',
     'qwen2': 'Q2', 'qwen3': 'Q3', 'qwen3-8-max': '3.8', 'qwen4-max': 'Q4-Max', 'qwen4-35b-a3b': '35B-A3B',
     'glm4-9b': 'G4', 'glm4-5': '4.5', 'glm5': 'G5', 'glm-5-4': '5.4 Loop',
     'minimax-text01': 'T01', 'minimax-m2': 'M2', 'minimax-m3': 'M3', 'minimax-m4': 'M4',

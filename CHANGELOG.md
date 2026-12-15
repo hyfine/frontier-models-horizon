@@ -2,6 +2,12 @@
 
 All notable dataset, architectural, and tooling updates to **Frontier Models Horizon** are documented in this file.
 
+## [2026.12.15] — 2026-12-15
+
+### Added
+- **Standalone Deep Dive:** Added [`docs/deepseek-v4.1-flash-1214-deep-dive.md`](docs/deepseek-v4.1-flash-1214-deep-dive.md) and data-driven weight-forensics chart [`assets/deepseek-v41-1214-weight-diff.svg`](assets/deepseek-v41-1214-weight-diff.svg) covering `DeepSeek-V4.1-Flash-1214` (NVIDIA + Huawei Ascend 950DT joint training, parallel tool calling, CUA `OSWorld V2.1 83.3*`, RSI-Infra & Ascend Kernel benchmarks), 3-version vertical comparison (`V4.1-Flash` / `1017` / `1214`), horizontal frontier comparison, and exact FP32-dequantized 40-layer weight comparison (`1017` vs `1214`) across 2,294 tensors + 32 Engram hash-table slices.
+- **Catalog Snapshot (`2026-12-15`):** Added `DeepSeek-V4.1-Flash-1214` (`2026-12-14`, MIT) as milestone #288 and updated DeepSeek lineage flagship & Frontier Pulse.
+
 ## [2026.12.14] — 2026-12-14
 
 ### Added — Frontier Releases, Entrants & Papers

@@ -1,7 +1,7 @@
 # Evidence Policy & Verification Ledger
 
-**Snapshot date:** `2026-12-14`  
-**Scope:** 13 core frontier LLM lineages (`287` verified release milestones, 2018–2026) + 3 late-2026 emerging frontier entrants (`Amazon Ergo 1.0`, `StepFun Step 5`, `Thinking Machines Inkling 2`) + `18` audited RSI systems.
+**Snapshot date:** `2026-12-15`  
+**Scope:** 13 core frontier LLM lineages (`288` verified release milestones, 2018–2026) + 3 late-2026 emerging frontier entrants (`Amazon Ergo 1.0`, `StepFun Step 5`, `Thinking Machines Inkling 2`) + `18` audited RSI systems.
 
 ## 1. Epistemic Principles
 

@@ -1,10 +1,10 @@
 # Frontier Models Horizon — Complete Master Catalog
 
-> **Snapshot date:** `2026-12-14` · **13 Core Lineages** · **287 Verified Release Milestones** · **3 Late-2026 Frontier Entrants** · **18 Audited RSI Systems**
+> **Snapshot date:** `2026-12-15` · **13 Core Lineages** · **288 Verified Release Milestones** · **3 Late-2026 Frontier Entrants** · **18 Audited RSI Systems**
 >
 > Generated automatically from [`data/catalog.mjs`](data/catalog.mjs) and [`data/models-seed.json`](data/models-seed.json). Open the [Interactive Observatory](https://hyfine.github.io/frontier-models-horizon/) for live filtering, timeline replay, and bilingual EN/中文 switching.
 
-## 1. AA Intelligence Index v5.0.2 Snapshot (2026-12-14)
+## 1. AA Intelligence Index v5.0.2 Snapshot (2026-12-15)
 
 | Lineage | Evaluated Configuration | AA v5.0.2 | $/Task | Min/Task ↓ | API $/1M (In/Out) | Open Weights | Notes |
 |---|---|---:|---:|---:|---|---|---|
@@ -23,7 +23,7 @@
 | Amazon ★ | Amazon Ergo 1.0 (Dec 1) | 38.0 | $1.65 | 14.2 | $1/$3 | Yes | #1 US open-weight (1.1T/55B), >400 tok/s Trainium3 / 2,200 tok/s Trainium3SR |
 | xAI / Grok | Grok 4.7 (Xhigh) | 35.0 | $7.77 | 24.8 | N/A | No | 500K coding & knowledge work flagship |
 | Tencent Hunyuan | Tencent Hy4 | 34.6 | $1.03 | 13.6 | $0.9/$2.7 | Yes | 770B/49B multimodal MoE + CLI/GUI; final HF weights use Tencent Hy License 1.0 (MaaS cap) |
-| DeepSeek | DeepSeek-V4.1-Flash-1017 (Max) | 33.0 | $0.60 | 13.0 | $0.15/$0.6 | Yes | MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader |
+| DeepSeek | DeepSeek-V4.1-Flash-1017 (Max) | 33.0 | $0.60 | 13.0 | $0.15/$0.6 | Yes | MIT 552B MoE (8B/16B CED); Dec 14 V4.1-Flash-1214 AA v5.0.2 run pending |
 | Thinking Machines ★ | Inkling 2 Small | 31.0 | $1.18 | 19.3 | $0.3/$1 | Yes | Apache-2.0 594B/17B multimodal MoE (NVFP4 ~394GB); sibling Inkling 2 Mini is 26.4B Looped MoE |
 | Xiaomi MiMo | MiMo-V2.6-Pro | 30.0 | $0.26 | 37.8 | $0.435/$0.87 | Yes | Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal |
 | Mistral AI | Mistral Large 4 (High) | 26.0 | $2.06 | 18.0 | $0.7/$2.1 | Yes | 1T/52B 1M-ctx open weights (Mistral Ecosystem MaaS-restricted license) |
@@ -37,7 +37,7 @@
 | 2026-11-30 | StepFun | **Step 5** | 600B / 27B active | Multimodal Sparse MoE | 1M-class; max out 64K (up to 60 images + video URL) | Proprietary API ($1.00/$2.70; open weights promised) | 40.4 | Fastest high-intelligence frontier model in its tier: AA v5.0.2 score 40.4 in just 8.1 min/task (109 tok/s, 4.3× faster per task than Kimi K3.1 Pro) with native image+video input. |
 | 2026-11-12 | Thinking Machines Lab | **Inkling 2 (Small & Mini)** | Small: 594B / 17B active · Mini: 26.4B / 3.4B active (Looped 3×) | Small: 48L Local/Global MoE · Mini: 24L Looped MoE (48 eff. passes) | 1M native (Text + Image) | Open weights (Apache-2.0 on HF) + Tinker ($0.30/$1.00) | 31 | Apache-2.0 open-weight multimodal MoE line: Inkling 2 Small (594B/17B, NVFP4 ~394GB, AA 31.0 at $1.18/task) + Nov 20 Inkling 2 Mini (26.4B/3.4B 3-pass Looped MoE in ~20GB, AA 20.0). |
 
-## 3. All 13 Core Lineages (287 Verified Milestones)
+## 3. All 13 Core Lineages (288 Verified Milestones)
 
 ### OpenAI — `GPT · o-series · gpt-oss` (42 milestones)
 
@@ -197,11 +197,11 @@
 | 2026-10-15 | **Muse Spark Open** | 816B / 42B | Multimodal MoE | 1M | Open weights (Muse Model License) | 816B/42B natively multimodal MoE open weights under Muse Model License (1M ctx). *(Note: Muse Model License (custom commercial terms, not Llama or Apache-2.0).)* | [S325](https://research.meta.ai/blog/muse-spark-open) |
 | 2026-11-09 | **Muse Ember** | Undisclosed | Undisclosed | 1M; max out 512K | Meta Model API | High-frequency agent execution tier ($0.10/$0.50, 1M ctx, 512K out) trained with Wonder Full. | [S338](https://research.meta.ai/blog/muse-ember) |
 
-### DeepSeek — `V-series · R1 · Coder` (23 milestones)
+### DeepSeek — `V-series · R1 · Coder` (24 milestones)
 
-- **Thesis:** Systems-first open-weight engineering: fine-grained MoE, MLA, GRPO, DSA/CSA2 sparse attention, Engram memory, and asymmetric prefill/decode CED.
-- **Best evaluated for:** MIT self-hosting, input-heavy long-context coding agents, and open inference-system research.
-- **Key caution:** V4.1-Flash activates 8B in prefill and 16B in decode—never collapse into one number. 552B backbone excludes 196B Engram table; V4.1-Pro remains unannounced.
+- **Thesis:** Systems-first MIT open-weight engineering: fine-grained MoE, MLA, GRPO, CSA2 (890 B/tok KV), Engram memory, asymmetric CED (8B/16B), and parallel-tool CUA agents.
+- **Best evaluated for:** MIT self-hosting, parallel-tool coding & desktop CUA agents (V4.1-Flash-1214), and ultra-low-KV (2.3 GB @ 1M) inference systems.
+- **Key caution:** V4.1-Flash activates 8B in prefill and 16B in decode; 552B backbone excludes 196B Engram + ~15B ViT/DSpark (763B stored, 510 GB on disk). Independent AA v5.0.2 run for 1214 is still pending.
 
 | Date | Model | Parameters (Total/Active) | Architecture | Context | Access / License | Key Feature | Sources |
 |---|---|---|---|---|---|---|---|
@@ -228,6 +228,7 @@
 | 2026-08-31 | **DeepSeek-V4-Flash-Vision-Exp** | 284B languageBackbone / 13B | MoE | 1M | Vision experimental open weights | Experimental vision-understanding branch built on V4-Flash. | [S307](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-Vision-Exp) [S093](https://api-docs.deepseek.com/updates/) |
 | 2026-09-10 | **DeepSeek-V4.1-Flash** | Backbone 552B; Prefill 8B / Decode 16B | MoE + CED | 1M | Open weights (MIT) | 552B MoE with asymmetric CED (8B prefill / 16B decode), CSA2, FP4 KV, Engram, and native vision. | [S312](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash) [S093](https://api-docs.deepseek.com/updates/) |
 | 2026-10-17 | **DeepSeek-V4.1-Flash-1017** | Backbone 552B; Prefill 8B / Decode 16B | MoE + CED | 1M | Open weights (MIT) | Cost-optimized post-training refresh: AA v5.0.2 score 33.0 at $0.60/task & 13.0 min. | [S326](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017) [S093](https://api-docs.deepseek.com/updates/) |
+| 2026-12-14 | **DeepSeek-V4.1-Flash-1214** | Backbone 552B (+196B Engram + ViT/DSpark = 763B stored); Prefill 8B / Decode 16B | MoE + CED + CSA2 + Engram + DSpark | 1,048,576; max out 384K | Open weights (MIT) + API ($0.15/$0.60 off-peak, $0.30/$1.20 peak) | Major post-training refresh jointly trained on NVIDIA GPUs + Huawei Ascend 950DT: parallel tool calling cuts DeepSWE wall-clock time 70%, Terminal-Bench 4.1 61.1 (+21.9), TB Science 46.5 (+35.2), SWE-sweep 13.1, OSWorld V2.1 83.3*, THU-ResearchMath 65.7, and 3.57× Ascend 950DT kernel speedup. *(Note: Same V4.1 config.json; re-sharded 32 ViT blocks across shards 3–34; upgraded encoding.py anti-injection & 8 grounding tokens + chat_template multimodal tool_result. AA v5.0.2 independent run pending as of Dec 15.)* | [S359](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) [S360](https://github.com/deepseek-ai/deepseek-recipe) [S093](https://api-docs.deepseek.com/updates/) |
 
 ### Qwen (Alibaba) — `Qwen · QwQ · Coder · VL/Omni` (37 milestones)
 
@@ -443,7 +444,7 @@
 | 2026-08-12 | **Grok 4.6** | Undisclosed | Undisclosed | ~500K API | API / product | Upgraded complex coding, self-verification, and safeguards. | [S301](https://x.ai/news/grok-4-6) |
 | 2026-09-21 | **Grok 4.7 / Fast Service Tier** | Undisclosed | Undisclosed | 500K (AA endpoint) | API / product | Larger base + long-horizon RL flagship (500K ctx; AA v5.0.1 score 35 at xhigh; Fast is a serving tier). | [S313](https://x.ai/news/grok-4-7) [S126](https://artificialanalysis.ai/leaderboards/models) |
 
-## 4. Primary Sources Index (363 References)
+## 4. Primary Sources Index (365 References)
 
 - **S001** · Official Announcement · [improving-language-understanding-with-unsupervised-learning / ](https://openai.com/index/improving-language-understanding-with-unsupervised-learning/)
 - **S002** · Official Announcement · [better-language-models / ](https://openai.com/index/better-language-models/)
@@ -803,8 +804,10 @@
 - **S356** · Official Announcement · [introducing-gpt-6-3-astra / ](https://openai.com/index/introducing-gpt-6-3-astra/)
 - **S357** · Official Docs · [gpt-6.3-astra](https://developers.openai.com/api/docs/models/gpt-6.3-astra)
 - **S358** · Independent Eval · [Artificial Analysis: GPT-6.3 Astra](https://artificialanalysis.ai/models/gpt-6-3-astra)
-- **S359** · Official Announcement · [Introducing Amazon Ergo (About Amazon)](https://www.aboutamazon.com/amazon-ergo)
-- **S360** · Independent Analysis · [Step 5 vs Kimi K3.1 Pro AA v5 Analysis](https://www.openlux.ai/ai-news/397)
-- **S361** · Model Card · [thinkingmachines / Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small)
-- **S362** · Model Card · [thinkingmachines / Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
-- **S363** · Independent Eval · [AA Intelligence Index v5 Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)
+- **S359** · Model Card · [deepseek-ai / DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+- **S360** · Official Repo · [deepseek-ai / deepseek-recipe](https://github.com/deepseek-ai/deepseek-recipe)
+- **S361** · Official Announcement · [Introducing Amazon Ergo (About Amazon)](https://www.aboutamazon.com/amazon-ergo)
+- **S362** · Independent Analysis · [Step 5 vs Kimi K3.1 Pro AA v5 Analysis](https://www.openlux.ai/ai-news/397)
+- **S363** · Model Card · [thinkingmachines / Inkling-2-Small](https://huggingface.co/thinkingmachines/Inkling-2-Small)
+- **S364** · Model Card · [thinkingmachines / Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+- **S365** · Independent Eval · [AA Intelligence Index v5 Methodology](https://artificialanalysis.ai/methodology/intelligence-benchmarking)

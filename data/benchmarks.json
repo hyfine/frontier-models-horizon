@@ -1,7 +1,7 @@
 {
   "title": "Artificial Analysis Intelligence Index",
   "version": "5.0.2",
-  "asOf": "2026-12-14",
+  "asOf": "2026-12-15",
   "sources": [
     "aa-board",
     "aa-method",
@@ -223,8 +223,8 @@
       "priceIn": 0.15,
       "priceOut": 0.6,
       "open": true,
-      "note": "MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader",
-      "noteZh": "MIT 552B MoE（预填 8B / 解码 16B 非对称 CED）；$0.60/任务高能效标杆"
+      "note": "MIT 552B MoE (8B/16B CED); Dec 14 V4.1-Flash-1214 AA v5.0.2 run pending",
+      "noteZh": "MIT 552B MoE（8B/16B 非对称 CED）；12-14 新版 1214 尚待 AA v5.0.2 实测"
     },
     {
       "family": "entrant-tm",

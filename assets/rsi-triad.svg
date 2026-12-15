@@ -15,7 +15,7 @@
     @media(prefers-reduced-motion:reduce){.pulse{display:none}}
   </style>
   <rect width="1132" height="540" rx="18" fill="url(#rsi-bg)"/>
-  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  18 AUDITED SYSTEMS (2026-12-14)</text>
+  <text class="mono" x="28" y="34" font-size="13" fill="#7ec4cf" letter-spacing="2">RSI VERIFICATION BOUNDARY  /  18 AUDITED SYSTEMS (2026-12-15)</text>
   <text x="28" y="70" font-size="28" font-weight="750">Tool Use Is Not Self-Training: Separate θ, R, and H</text>
   <text class="muted" x="28" y="94" font-size="13">Self-grading alone correlates near zero with held-out gains (Aspire: 1/30 retained). Every claim must name what updated.</text>
 

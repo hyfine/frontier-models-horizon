@@ -11,9 +11,9 @@
 <!-- AUTO:BADGES:START -->
 <p align="center">
   <a href="https://github.com/hyfine/frontier-models-horizon/actions/workflows/validate.yml"><img src="https://github.com/hyfine/frontier-models-horizon/actions/workflows/validate.yml/badge.svg" alt="Validate CI"></a>
-  <img src="https://img.shields.io/badge/snapshot-2026--12--14-0b7e8c?style=flat" alt="Snapshot 2026-12-14">
-  <img src="https://img.shields.io/badge/核验节点-287-1e40af?style=flat" alt="287 milestones">
-  <img src="https://img.shields.io/badge/开放权重-136-047857?style=flat" alt="136 open-weight nodes">
+  <img src="https://img.shields.io/badge/snapshot-2026--12--15-0b7e8c?style=flat" alt="Snapshot 2026-12-15">
+  <img src="https://img.shields.io/badge/核验节点-288-1e40af?style=flat" alt="288 milestones">
+  <img src="https://img.shields.io/badge/开放权重-137-047857?style=flat" alt="137 open-weight nodes">
   <img src="https://img.shields.io/badge/RSI-18_audited-b45309?style=flat" alt="18 RSI audits">
   <img src="https://img.shields.io/badge/license-CC_BY_4.0_%2F_MIT-475569?style=flat" alt="License CC BY 4.0 / MIT">
 </p>
@@ -21,15 +21,15 @@
 
 <p align="center">
   <strong>从 117M 稠密预训练到 2.8T 稀疏 MoE、门控 Loop Transformer、百万窗口线性-稀疏混合注意力与异构芯片软硬协同。</strong><br>
-  <em>一座一手来源驱动的中英双语前沿大模型全景图谱与交互式观测站（2018 — 2026-12-14）。</em>
+  <em>一座一手来源驱动的中英双语前沿大模型全景图谱与交互式观测站（2018 — 2026-12-15）。</em>
 </p>
 
 <p align="center">
   <a href="https://hyfine.github.io/frontier-models-horizon/?lang=zh"><strong>打开交互式观测站（中文）→</strong></a> ·
-  <a href="CATALOG.md">287 节点完整总表</a> ·
+  <a href="CATALOG.md">288 节点完整总表</a> ·
+  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 深度解析（含 40 层权重法医对比）</a> ·
   <a href="docs/architecture-deep-dive.zh-CN.md">架构深度精讲</a> ·
   <a href="docs/trends-2026.zh-CN.md">2026–2027 趋势研判</a> ·
-  <a href="EVIDENCE.md">证据与口径规范</a> ·
   <a href="#ai-skill-自动日常更新与重构">AI 自动更新 Skill</a>
 </p>
 
@@ -43,15 +43,18 @@
 
 跟踪 2026 年底的前沿大模型极易踩进四个认知陷阱：**只看 API Token 单价**却忽略输出长度导致的 6 倍账单差；**把“开放权重”混为一谈**而忽略 MIT/Apache-2.0、商业 MaaS 限制条款与“承诺即将开放”的本质区别；**把总参数与静态 Engram/n-gram 查表混算**；以及**把 Agent 框架改造误当作模型权重自我递归训练（RSI）**。
 
-**Frontier Models Horizon（前沿大模型视界）** 以单一可校验数据源驱动，系统整理 **13 个核心前沿系列**（从 2018 年 6 月 GPT-1 至 2026 年 12 月 11 日 GPT-6.3 Astra 共 **287 个核验发版节点**）、**3 个 2026 年底新晋前沿势力**（Amazon Ergo 1.0、阶跃星辰 Step 5 与 Thinking Machines Inkling 2）、**18 项 RSI 实证审计**与 **363 条一手来源**，同时提供零依赖双语交互网页与高清动静态图谱。
+**Frontier Models Horizon（前沿大模型视界）** 以单一可校验数据源驱动，系统整理 **13 个核心前沿系列**（从 2018 年 6 月 GPT-1 至 2026 年 12 月 14 日 DeepSeek-V4.1-Flash-1214 共 **288 个核验发版节点**）、**3 个 2026 年底新晋前沿势力**（Amazon Ergo 1.0、阶跃星辰 Step 5 与 Thinking Machines Inkling 2）、**18 项 RSI 实证审计**与 **365 条一手来源**，同时提供零依赖双语交互网页与高清动静态图谱。
+
+> **重磅单模型深度解析：** 阅读 [**DeepSeek-V4.1-Flash-1214 深度解析（`docs/deepseek-v4.1-flash-1214-deep-dive.md`）**](docs/deepseek-v4.1-flash-1214-deep-dive.md) —— 全面拆解英伟达+昇腾 950DT 联合训练、并行工具调用、CUA（OSWorld 83.3*）、三代版本纵向对比、前沿横向评测，以及**实测 2,294 个反量化张量的 40 层逐层权重法医分析**。
 
 ---
 
-## 前沿脉搏 · 2026 年 11 月 14 日 — 12 月 14 日
+## 前沿脉搏 · 2026 年 11 月 15 日 — 12 月 15 日
 
 <!-- AUTO:PULSE:START -->
 | 日期 | 系列 | 重磅节点 | 核心规格与格局意义 |
 |---|---|---|---|
+| **2026-12-14** | **DeepSeek** | [**DeepSeek-V4.1-Flash-1214**](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) | MIT 开源 552B（+196B Engram）/ 8B-16B CED 重大升级，由英伟达 GPU 与华为昇腾 950DT 联合训练。并行工具调用将 DeepSWE 耗时直降 70%，Terminal-Bench 4.1 达 61.1（+21.9）、TB Science 46.5、SWE-sweep 13.1、OSWorld V2.1 83.3*，昇腾 950DT 算子加速比 3.57×。 |
 | **2026-12-11** | **OpenAI** | [**GPT-6.3 Astra**](https://openai.com/index/introducing-gpt-6-3-astra/) | 保持 $8/$40 定价取代 GPT-6.2 Astra，首次在 Astra 线加入原生音视频与最长 24 小时 Persistent 持久自主模式（开放数学研究题解率 78.5%）。AA v5.0.2 达 64.0 分，单任务仅 $6.13 / 12.5 分钟（比 Fable 5.2 省 4.3 倍）。 |
 | **2026-12-05** | **Tencent Hy** | [**腾讯 Hy4 最终开放权重上线 HF**](https://huggingface.co/tencent/Hy4) | Hy4、Hy4-FP8 与基座最终权重（770B/49B + 3.3B DFly2）正式上线 Hugging Face，但许可由预览版 Apache-2.0 变更为 Tencent Hy License 1.0（商业 MaaS 营收超 5000 万美元或产品超 1 亿 MAU 需另行授权，内部自用免许可）。 |
 | **2026-12-04** | **Qwen** | [**Qwen4-35B-A3B**](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 35B/3B 激活原生文图视频 MoE（另含 20B 分层 n-gram 与 2B MTP，实存 56.8B）、1M 原生窗口、40 层采用 3:1 Gated DeltaNet/QSA。AA v5 达 25.0 分（$0.55/任务，150B 以下开放第一），API 仅 $0.06/$0.36。 |
@@ -106,7 +109,7 @@
 [![2018–2026 上下文扩展轨迹与 2026-12-14 AA Intelligence Index v5.0.2 智能度×单任务成本帕累托前沿图。](assets/trajectory-frontier.svg)](https://hyfine.github.io/frontier-models-horizon/?lang=zh#benchmarks)
 
 <!-- AUTO:BENCHMARKS:START -->
-| 系列 | 评测配置（AA v5.0.2，2026-12-14） | 分数 | 美元/任务 | 分钟/任务 ↓ | API 单价（入/出） | 开放权重 |
+| 系列 | 评测配置（AA v5.0.2，2026-12-15） | 分数 | 美元/任务 | 分钟/任务 ↓ | API 单价（入/出） | 开放权重 |
 |---|---|---:|---:|---:|---|---|
 | **Anthropic** | Claude Fable 5.2 (Max, Default Fallback) | **64.8** | $26.54 | 40.9 | `$8 / $40` | 闭源 / 待发 |
 | **OpenAI** | GPT-6.3 Astra (Max) | **64.0** | $6.13 | 12.5 | `$8 / $40` | 闭源 / 待发 |

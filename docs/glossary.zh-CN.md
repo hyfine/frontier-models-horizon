@@ -2,7 +2,7 @@
 
 <p align="center"><a href="glossary.en.md">English</a> · <b>简体中文</b> · <a href="../README.zh-CN.md">← 返回中文主页</a></p>
 
-> 由 [`data/insights.mjs`](../data/insights.mjs) 自动同步生成（共 20 条核心术语 · 截至 `2026-12-14`）。
+> 由 [`data/insights.mjs`](../data/insights.mjs) 自动同步生成（共 20 条核心术语 · 截至 `2026-12-15`）。
 
 | 英文术语 | 中文译名 | 核心工程含义 |
 |---|---|---|

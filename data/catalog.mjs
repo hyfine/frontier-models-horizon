@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
 
-export const asOf = '2026-12-14';
+export const asOf = '2026-12-15';
 
 export const methodology = {
   en: [
-    'Scope: 13 core frontier model families spanning general language, reasoning, coding, native multimodal understanding, and gated research branches from each lineage’s origin (2018) through 2026-12-14, plus a dedicated Emerging Frontier Entrants spotlight (Amazon Ergo 1.0, StepFun Step 5, Thinking Machines Inkling 2) and a separate RSI Training track.',
+    'Scope: 13 core frontier model families spanning general language, reasoning, coding, native multimodal understanding, and gated research branches from each lineage’s origin (2018) through 2026-12-15, plus a dedicated Emerging Frontier Entrants spotlight (Amazon Ergo 1.0, StepFun Step 5, Thinking Machines Inkling 2) and a separate RSI Training track.',
     'Consolidation: Same-day size variants and Base/Instruct pairs are grouped cleanly; quantization formats, regional mirrors, and silent server snapshots are excluded. Pure image/video generators, pure TTS/ASR, embeddings, and rerankers remain outside the main general-LLM lineage count.',
     'Dates & precision: Official announcements or first public availability dates take precedence. API vs. product, preview vs. GA, and announcement vs. open-weight release are tracked distinctly. YYYY-MM and YYYY denote verified month/year precision—never fabricated as the 1st of the month. Hugging Face repo creation timestamps are never treated as release dates.',
     'Parameters: B = billion, T = trillion. Sparse MoE models always list Total / Active parameters per token. Undisclosed proprietary counts and architectures are explicitly marked "Undisclosed"—never estimated from rumors.',
@@ -15,7 +15,7 @@ export const methodology = {
     'Evidence tiers: Every record cites primary vendor announcements, official changelogs, model cards, arXiv technical reports, or independent evaluations. Missing entries are marked N/A—never zero-filled or mixed with vendor self-reported scores.'
   ],
   zh: [
-    '范围：覆盖 13 个核心前沿模型系列（2018 起至 2026-12-14）的通用语言、推理、代码、原生多模态与受控研究分支，另设“2026 年底新晋前沿势力”专栏（Amazon Ergo 1.0、StepFun Step 5、Thinking Machines Inkling 2）与独立 RSI 训练专题，不混计主线节点。',
+    '范围：覆盖 13 个核心前沿模型系列（2018 起至 2026-12-15）的通用语言、推理、代码、原生多模态与受控研究分支，另设“2026 年底新晋前沿势力”专栏（Amazon Ergo 1.0、StepFun Step 5、Thinking Machines Inkling 2）与独立 RSI 训练专题，不混计主线节点。',
     '归并口径：合并同日同代尺寸变体与 Base/Instruct 配对；不逐一罗列量化格式、镜像或静默修订。纯文生图/视频、纯语音、Embedding 与 Reranker 不计入通用语言主线。',
     '日期与精度：以官方公告或首次对外可用日为准；区分 API 与产品、预览与 GA、公告日与开权重日。YYYY-MM/YYYY 明确表示仅核实到月/年，绝不伪造月初；不使用 Hugging Face 建仓时间充当发布日。',
     '参数口径：B=十亿，T=万亿；MoE 必须同时标明总参数与每 token 激活量。未公开的闭源参数与架构统一标注“未公开”，绝不引用网络传闻估算。',
@@ -192,25 +192,25 @@ export const families = [
   },
   {
     id: 'deepseek', name: 'DeepSeek', nameZh: 'DeepSeek', series: 'V-series · R1 · Coder',
-    color: '#4c59cf', compare: 'deepseek-v4-1-flash-1017', originYear: 2023, region: 'CN',
-    thesis: 'Systems-first open-weight engineering: fine-grained MoE, MLA, GRPO, DSA/CSA2 sparse attention, Engram memory, and asymmetric prefill/decode CED.',
-    thesisZh: '系统协同驱动的 MIT 开放路线：细粒度 MoE、MLA、GRPO、CSA2 稀疏注意力、Engram 与预填/解码非对称激活 CED。',
+    color: '#4c59cf', compare: 'deepseek-v4-1-flash-1214', originYear: 2023, region: 'CN',
+    thesis: 'Systems-first MIT open-weight engineering: fine-grained MoE, MLA, GRPO, CSA2 (890 B/tok KV), Engram memory, asymmetric CED (8B/16B), and parallel-tool CUA agents.',
+    thesisZh: '系统协同驱动的 MIT 开放路线：细粒度 MoE、MLA、GRPO、CSA2（890 B/tok 极简 KV）、Engram、非对称 CED（8B/16B）与并行工具 CUA Agent。',
     evolution: [
       'DeepSeekMoE, GRPO (DeepSeekMath), and MLA (V2) redefined open-weight KV and RL efficiency.',
       'V3 (671B/37B FP8 + MTP) and R1 (MIT pure-RL reasoning) reshaped the entire open reasoning landscape.',
-      'V4 introduced CSA/HCA & mHC; V4.1-Flash pioneered asymmetric CED (8B prefill / 16B decode on 552B MoE), FP4 KV, Engram, and $0.60/task AA efficiency.'
+      'V4.1-Flash pioneered CED (8B prefill / 16B decode), CSA2 FP4 KV, & Engram; Dec 14 V4.1-Flash-1214 (jointly trained on NVIDIA + Ascend 950DT) added parallel tool calling, OSWorld 83.3* CUA, and Terminal-Bench 4.1 61.1.'
     ],
     evolutionZh: [
       'DeepSeekMoE、GRPO 与 V2 的 MLA 彻底改写了开放模型的 KV 缓存与强化学习效率。',
       'V3（FP8 + MTP）与 R1（MIT 纯 RL 推理）引领全球开源推理浪潮。',
-      'V4 引入 CSA/HCA 与 mHC；V4.1-Flash 首创非对称 CED（预填 8B / 解码 16B）、FP4 KV 与 Engram，以 $0.60/任务刷新能效边界。'
+      'V4.1-Flash 首创非对称 CED（8B/16B）、CSA2 FP4 KV 与 Engram；12-14 发布的 V4.1-Flash-1214（英伟达+昇腾 950DT 联合训练）借并行工具调用与 CUA 将 Terminal-Bench 4.1 提至 61.1、OSWorld 提至 83.3*。'
     ],
-    caution: 'V4.1-Flash activates 8B in prefill and 16B in decode—never collapse into one number. 552B backbone excludes 196B Engram table; V4.1-Pro remains unannounced.',
-    cautionZh: 'V4.1 预填 8B 与解码 16B 属于不同阶段不可合并；552B 骨干口径与 196B Engram 分开记录；V4.1-Pro 尚未发布。',
-    use: 'MIT self-hosting, input-heavy long-context coding agents, and open inference-system research.',
-    useZh: 'MIT 自由部署、输入密集型百万上下文代码 Agent 及推理系统底层研究。',
-    comparison: ['Open weights (MIT)', 'Text + Image → Text', 'Ultra-low KV & serving cost', 'Prefill 8B vs Decode 16B split'],
-    comparisonZh: ['开放权重 MIT', '图文 → 文本', '极低 KV 与推理成本', '预填与解码激活量分阶段计算']
+    caution: 'V4.1-Flash activates 8B in prefill and 16B in decode; 552B backbone excludes 196B Engram + ~15B ViT/DSpark (763B stored, 510 GB on disk). Independent AA v5.0.2 run for 1214 is still pending.',
+    cautionZh: 'V4.1 预填 8B 与解码 16B 分阶段计算；552B 骨干不含 196B Engram 与 ViT/DSpark（完整存储 763B / 510 GB）；1214 版本尚待独立 AA v5.0.2 评测。',
+    use: 'MIT self-hosting, parallel-tool coding & desktop CUA agents (V4.1-Flash-1214), and ultra-low-KV (2.3 GB @ 1M) inference systems.',
+    useZh: 'MIT 自由部署、并行工具编程与桌面操作 CUA Agent（V4.1-Flash-1214）及极致低 KV（1M 仅 2.3 GB）推理集群。',
+    comparison: ['Open weights (MIT)', 'Text + Image → Text (CUA)', '2.3GB 1M KV & parallel tools', '510GB total disk incl. 196B Engram'],
+    comparisonZh: ['开放权重 MIT', '图文 → 文本（强化 CUA）', '1M 仅 2.3GB KV / 并行工具', '含 196B Engram 磁盘共 510GB']
   },
   {
     id: 'qwen', name: 'Qwen (Alibaba)', nameZh: '通义千问 Qwen', series: 'Qwen · QwQ · Coder · VL/Omni',
@@ -468,7 +468,7 @@ export const benchmarks = {
     { family: 'entrant-amazon', label: 'Amazon ★', model: 'Amazon Ergo 1.0 (Dec 1)', score: 38.0, cost: 1.65, timeMinutes: 14.2, priceIn: 1.0, priceOut: 3.0, open: true, entrant: true, note: '#1 US open-weight (1.1T/55B), >400 tok/s Trainium3 / 2,200 tok/s Trainium3SR', noteZh: '美国开放权重第一（1.1T/55B），Trainium3 400+ tok/s / SRAM 芯片 2,200 tok/s' },
     { family: 'xai', label: 'xAI / Grok', model: 'Grok 4.7 (Xhigh)', score: 35.0, cost: 7.77, timeMinutes: 24.8, priceIn: null, priceOut: null, open: false, note: '500K coding & knowledge work flagship', noteZh: '500K 长程编码与专业知识工作旗舰' },
     { family: 'hunyuan', label: 'Tencent Hunyuan', model: 'Tencent Hy4', score: 34.6, cost: 1.03, timeMinutes: 13.6, priceIn: 0.9, priceOut: 2.7, open: true, note: '770B/49B multimodal MoE + CLI/GUI; final HF weights use Tencent Hy License 1.0 (MaaS cap)', noteZh: '770B/49B 多模态 MoE + 电脑操作；最终权重改用 Tencent Hy License 1.0' },
-    { family: 'deepseek', label: 'DeepSeek', model: 'DeepSeek-V4.1-Flash-1017 (Max)', score: 33.0, cost: 0.60, timeMinutes: 13.0, priceIn: 0.15, priceOut: 0.6, open: true, note: 'MIT 552B MoE (8B prefill / 16B decode CED); $0.60/task value leader', noteZh: 'MIT 552B MoE（预填 8B / 解码 16B 非对称 CED）；$0.60/任务高能效标杆' },
+    { family: 'deepseek', label: 'DeepSeek', model: 'DeepSeek-V4.1-Flash-1017 (Max)', score: 33.0, cost: 0.60, timeMinutes: 13.0, priceIn: 0.15, priceOut: 0.6, open: true, note: 'MIT 552B MoE (8B/16B CED); Dec 14 V4.1-Flash-1214 AA v5.0.2 run pending', noteZh: 'MIT 552B MoE（8B/16B 非对称 CED）；12-14 新版 1214 尚待 AA v5.0.2 实测' },
     { family: 'entrant-tm', label: 'Thinking Machines ★', model: 'Inkling 2 Small', score: 31.0, cost: 1.18, timeMinutes: 19.3, priceIn: 0.3, priceOut: 1.0, open: true, entrant: true, note: 'Apache-2.0 594B/17B multimodal MoE (NVFP4 ~394GB); sibling Inkling 2 Mini is 26.4B Looped MoE', noteZh: '纯 Apache-2.0 594B/17B 多模态 MoE（NVFP4 约 394GB）；同系 Mini 为 26.4B 三轮循环 MoE' },
     { family: 'mimo', label: 'Xiaomi MiMo', model: 'MiMo-V2.6-Pro', score: 30.0, cost: 0.26, timeMinutes: 37.8, priceIn: 0.435, priceOut: 0.87, open: true, note: 'Lowest $/task ($0.26) in snapshot; MIT 1.02T/42B natively omnimodal', noteZh: '榜单最低单任务成本（$0.26）；MIT 1.02T/42B 原生全模态' },
     { family: 'mistral', label: 'Mistral AI', model: 'Mistral Large 4 (High)', score: 26.0, cost: 2.06, timeMinutes: 18.0, priceIn: 0.7, priceOut: 2.1, open: true, note: '1T/52B 1M-ctx open weights (Mistral Ecosystem MaaS-restricted license)', noteZh: '1T/52B 百万窗口开放权重（限制商业 MaaS 托管）' },

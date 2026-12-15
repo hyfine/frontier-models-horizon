@@ -2,7 +2,7 @@
 
 <p align="center"><b>English</b> · <a href="glossary.zh-CN.md">简体中文</a> · <a href="../README.md">← Back to Overview</a></p>
 
-> Generated automatically from [`data/insights.mjs`](../data/insights.mjs) (20 core terms · as of `2026-12-14`).
+> Generated automatically from [`data/insights.mjs`](../data/insights.mjs) (20 core terms · as of `2026-12-15`).
 
 | Term | Chinese | Concise Technical Definition |
 |---|---|---|
