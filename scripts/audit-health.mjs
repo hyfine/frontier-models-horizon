@@ -1,4 +1,4 @@
-import { access, readFile } from 'node:fs/promises';
+import { access, readdir, readFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { asOf, sourceAliases, models, entrants, benchmarks, sources } from '../data/catalog.mjs';
@@ -68,6 +68,22 @@ for (const rel of mdFiles) {
     } catch {
       issues.push(`Broken relative link in ${rel} -> ${target}`);
     }
+  }
+}
+
+// 3.5 Verify all assets/*.svg files are well-formed XML (catch unescaped &, NaN, malformed roots)
+const assetFiles = await readdir(resolve(rootDir, 'assets'));
+for (const fname of assetFiles.filter(f => f.endsWith('.svg')).sort()) {
+  const svg = await readFile(resolve(rootDir, 'assets', fname), 'utf8');
+  const trimmed = svg.trim();
+  if (!trimmed.startsWith('<svg ') || !trimmed.endsWith('</svg>')) {
+    issues.push(`Malformed SVG root in assets/${fname}`);
+  }
+  if (/\bNaN\b|\bundefined\b/.test(trimmed)) {
+    issues.push(`Found NaN/undefined in assets/${fname}`);
+  }
+  if (/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/.test(trimmed)) {
+    issues.push(`Unescaped ampersand (&) in assets/${fname}`);
   }
 }
 
