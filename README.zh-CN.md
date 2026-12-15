@@ -27,7 +27,8 @@
 <p align="center">
   <a href="https://hyfine.github.io/frontier-models-horizon/?lang=zh"><strong>打开交互式观测站（中文）→</strong></a> ·
   <a href="CATALOG.md">288 节点完整总表</a> ·
-  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 深度解析（含 40 层权重剖析）</a> ·
+  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 深度解析</a> ·
+  <a href="docs/gemini-4-post-training-interview-deep-dive.md">Gemini 4 后训练访谈技术报告</a> ·
   <a href="docs/architecture-deep-dive.zh-CN.md">架构深度精讲</a> ·
   <a href="docs/trends-2026.zh-CN.md">2026–2027 趋势研判</a> ·
   <a href="#ai-skill-自动日常更新与重构">AI 自动更新 Skill</a>
@@ -45,7 +46,9 @@
 
 **Frontier Models Horizon（前沿大模型视界）** 以单一可校验数据源驱动，系统整理 **13 个核心前沿系列**（从 2018 年 6 月 GPT-1 至 2026 年 12 月 14 日 DeepSeek-V4.1-Flash-1214 共 **288 个核验发版节点**）、**3 个 2026 年底新晋前沿势力**（Amazon Ergo 1.0、阶跃星辰 Step 5 与 Thinking Machines Inkling 2）、**18 项 RSI 实证审计**与 **365 条一手来源**，同时提供零依赖双语交互网页与高清动静态图谱。
 
-> **重磅单模型深度解析：** 阅读 [**DeepSeek-V4.1-Flash-1214 深度解析（`docs/deepseek-v4.1-flash-1214-deep-dive.md`）**](docs/deepseek-v4.1-flash-1214-deep-dive.md) —— 全面拆解英伟达+昇腾 950DT 联合训练、并行工具调用、CUA（OSWorld 83.3*）、三代版本纵向对比、前沿横向评测，以及**实测 2,294 个反量化张量的 40 层逐层权重剖析**。
+> **专题深度报告：**
+> - [**DeepSeek-V4.1-Flash-1214 深度解析（`docs/deepseek-v4.1-flash-1214-deep-dive.md`）**](docs/deepseek-v4.1-flash-1214-deep-dive.md) —— 全面拆解英伟达+昇腾 950DT 联合训练、并行工具调用、CUA（OSWorld 83.3*）、三代纵向对比、**40 层 2,294 张量逐层权重剖析**、RSI 飞轮、国产算力、系统性风险政策及对 NVIDIA/AMD 与 OpenAI/Anthropic 的全球冲击。
+> - [**Gemini 4 后训练访谈技术讲解报告（`docs/gemini-4-post-training-interview-deep-dive.md`）**](docs/gemini-4-post-training-interview-deep-dive.md) —— 深度梳理 Google DeepMind 后训练 VP **Melvin Johnson** 与 Head of DX **Omar Sanseviero** 访谈全文：后训练三维质量观、Frontier Code 可合并性、RL Grader 与 Kaggle 评测转型、10 万+ Antigravity 内部 Dogfood、TPU/Gemma PLE 软硬协同、沙箱安全与 Gemini Decisions API 置信度校准。
 
 ---
 

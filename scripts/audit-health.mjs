@@ -43,6 +43,7 @@ const mdFiles = [
   'docs/architecture-deep-dive.en.md',
   'docs/architecture-deep-dive.zh-CN.md',
   'docs/deepseek-v4.1-flash-1214-deep-dive.md',
+  'docs/gemini-4-post-training-interview-deep-dive.md',
   'docs/trends-2026.en.md',
   'docs/trends-2026.zh-CN.md',
   'docs/glossary.en.md',

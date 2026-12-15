@@ -27,7 +27,8 @@
 <p align="center">
   <a href="https://hyfine.github.io/frontier-models-horizon/"><strong>Open Interactive Observatory →</strong></a> ·
   <a href="CATALOG.md">Master Catalog (288 Releases)</a> ·
-  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 Deep Dive (40-Layer Weight Analysis)</a> ·
+  <a href="docs/deepseek-v4.1-flash-1214-deep-dive.md">DeepSeek-V4.1-Flash-1214 Deep Dive</a> ·
+  <a href="docs/gemini-4-post-training-interview-deep-dive.md">Gemini 4 Post-Training Interview Report (中文)</a> ·
   <a href="docs/architecture-deep-dive.en.md">Architecture Deep Dive</a> ·
   <a href="docs/trends-2026.en.md">2026–2027 Trends</a> ·
   <a href="#autonomous-daily-updates--refactoring-ai-skill">AI Auto-Update Skill</a>
@@ -45,7 +46,9 @@ Tracking frontier LLMs in late 2026 is distorted by four recurring traps: **API 
 
 **Frontier Models Horizon** indexes **13 core frontier lineages** (`288` verified release milestones from GPT-1 in June 2018 through DeepSeek-V4.1-Flash-1214 on December 14, 2026), **3 late-2026 emerging frontier entrants** (Amazon Ergo 1.0, StepFun Step 5, and Thinking Machines Inkling 2), **18 audited RSI systems**, and **365 primary-source references** — driven by one machine-validated data catalog powering static Markdown, deterministic SVGs, and a zero-dependency bilingual web observatory.
 
-> **New Standalone Model Deep Dive:** Read [**DeepSeek-V4.1-Flash-1214 Deep Dive (`docs/deepseek-v4.1-flash-1214-deep-dive.md`)**](docs/deepseek-v4.1-flash-1214-deep-dive.md) — covering NVIDIA + Huawei Ascend 950DT joint training, parallel tool calling, CUA (`OSWorld 83.3*`), 3-version vertical comparison (`base` / `1017` / `1214`), cross-model benchmarks, and **exact FP32-dequantized 40-layer weight analysis across 2,294 tensors**.
+> **Featured Deep Dives:**
+> - [**DeepSeek-V4.1-Flash-1214 Deep Dive (`docs/deepseek-v4.1-flash-1214-deep-dive.md`)**](docs/deepseek-v4.1-flash-1214-deep-dive.md) — NVIDIA + Ascend 950DT joint training, parallel tool calling, CUA (`OSWorld 83.3*`), 3-version comparison, **40-layer weight analysis across 2,294 tensors**, RSI flywheel, domestic silicon, Systemic Risk Policy, and global impact on NVIDIA/AMD & OpenAI/Anthropic.
+> - [**Gemini 4 Post-Training Interview Deep Dive (`docs/gemini-4-post-training-interview-deep-dive.md`)**](docs/gemini-4-post-training-interview-deep-dive.md) — Chinese technical breakdown of the Latent Space interview with Google DeepMind VP of Post-Training **Melvin Johnson** & Head of DX **Omar Sanseviero** (Frontier Code mergeability, RL graders & Kaggle benchmarks, 100K+ Antigravity dogfooding, TPU/Gemma PLE co-design, sandbox hardening, and Gemini Decisions API + calibration).
 
 ---
 
